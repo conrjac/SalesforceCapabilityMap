@@ -10,7 +10,11 @@ p {
 }
 
 h1 {
-    font-size: 14px;
+    font-size: 20px;
+}
+
+h2 {
+    font-size: 16px;
 }
 
 .header {
@@ -34,6 +38,7 @@ h1 {
 .maincontainer {
     display: grid;
     /* grid-template-columns: auto auto auto auto auto;*/
+    grid-template-columns: repeat(5, 1fr);
     grid-template-areas:
         'channels channels channels channels channels'
         'aiandiot aiandiot aiandiot aiandiot aiandiot'
@@ -51,24 +56,34 @@ h1 {
     padding: 5px;
     border-radius: 3px;
     box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px 0px;
+    display: inline;
+    align-items: center;
+    /* Aligns text and image vertically */
+    gap: 10px;
+    /* Adds spacing between text and image */
 }
 
 .subcontainer>h1 {
-    text-align: center;
-    margin-top: -40px;
-    margin-left: 1px;
+    text-align: left;
+    margin-top: 5px;
+    margin-left: 5px;
 }
 
 .subcontainer>img {
-    height: 40px;
-    position: relative;
-    display: inline;
-    text-align: left;
+    height: 30px;
+    /* Adjust image size */
+}
+
+.subcontainer>h1,
+img {
+    display: inline-block;
+    vertical-align: middle;
 }
 
 .fullwidth {
     display: grid;
-    grid-template-columns: auto auto auto auto auto auto;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-areas: auto auto auto auto auto auto;
 }
 
 .mainitem {

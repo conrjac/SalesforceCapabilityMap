@@ -22,3 +22,19 @@ _Example of Functional Capability Map Components:_
 You can preview the current version, from this repository using the following link 👉 [Live Demo](https://conrjac.github.io/SalesforceCapabilityMap/)
 
 If you have any ideas how I can improve this, or if I've made any mistakes, then please [raise an issue](https://github.com/conrjac/SalesforceCapabilityMap/issues/new).
+
+## Editing the map
+
+All capabilities live in `data.json`. Each section has an `id` (its place in the grid in `style.css`), a `title`, a `color`, and either `items` or `groups` of items. Each item has a `name`, a `url` (a Salesforce Help search by default; replace it with a direct article link when you have one) and optionally `"new": true` to show the New badge.
+
+Check the data before you commit:
+
+```bash
+node check-data.mjs
+```
+
+The page loads `data.json` with `fetch`, so open it over http rather than as a local file:
+
+```bash
+python3 -m http.server
+```

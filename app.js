@@ -86,6 +86,8 @@ fetch('data.json')
   .then((r) => r.json())
   .then((d) => {
     render(d);
+    // the sections did not exist when the browser tried to follow a #section link, so scroll now
+    if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
     $('search').addEventListener('input', filter);
     $('onlynew').addEventListener('change', filter);
     $('print').addEventListener('click', () => window.print());

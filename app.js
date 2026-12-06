@@ -1,9 +1,21 @@
 // Renders data.json into the map. fetch() needs http(s): open via GitHub Pages or a local server, not file://.
+const $ = (id) => document.getElementById(id);
 const el = (tag, cls, text) => {
   const e = document.createElement(tag);
   if (cls) e.className = cls;
   if (text) e.textContent = text;
   return e;
+};
+
+const icon = (name) => {
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('class', 'icon');
+  svg.setAttribute('aria-hidden', 'true');
+  const use = document.createElementNS(ns, 'use');
+  use.setAttribute('href', `icons.svg#${name}`);
+  svg.append(use);
+  return svg;
 };
 
 const item = (i) => {
@@ -22,14 +34,16 @@ const list = (items, wide) => {
 };
 
 const render = ({ updated, sections }) => {
-  document.getElementById('updated').textContent = updated;
-  const map = document.getElementById('map');
+  const map = $('map');
   let layer;
   for (const s of sections) {
     if (s.layer !== layer) map.append(el('h2', 'layer', (layer = s.layer)));
     const sec = el('section', s.wide ? 'subcontainer wide' : 'subcontainer');
+    sec.id = s.id;
     sec.style.setProperty('--c', s.color);
-    sec.append(el('h3', 'title', s.title));
+    const title = el('h3', 'title', s.title);
+    title.prepend(icon(s.icon));
+    sec.append(title);
     if (s.groups) {
       const g = el('div', 'items fullwidth');
       for (const grp of s.groups) {
@@ -42,28 +56,40 @@ const render = ({ updated, sections }) => {
       sec.append(list(s.items, s.wide));
     }
     map.append(sec);
+
+    const chip = el('a', 'chip', s.title);
+    chip.href = `#${s.id}`;
+    chip.style.setProperty('--c', s.color);
+    chip.prepend(icon(s.icon));
+    $('nav').append(chip);
   }
+  const items = document.querySelectorAll('.item');
+  $('stats').textContent = `${items.length} capabilities · ${sections.length} areas · ${document.querySelectorAll('.item .badge').length} new`;
+  $('updated').textContent = updated;
 };
 
-const search = () => {
-  const q = document.getElementById('search').value.trim().toLowerCase();
+const filter = () => {
+  const q = $('search').value.trim().toLowerCase();
+  const onlyNew = $('onlynew').checked;
   const items = document.querySelectorAll('.item');
   let hits = 0;
   for (const a of items) {
-    const hit = !q || a.firstChild.textContent.toLowerCase().includes(q);
+    const hit = (!q || a.firstChild.textContent.toLowerCase().includes(q)) && (!onlyNew || !!a.querySelector('.badge'));
     a.classList.toggle('dim', !hit);
     a.classList.toggle('match', !!q && hit);
     hits += hit;
   }
-  document.getElementById('count').textContent = q ? `${hits} of ${items.length}` : '';
+  $('count').textContent = q || onlyNew ? `${hits} of ${items.length}` : '';
 };
 
 fetch('data.json')
   .then((r) => r.json())
   .then((d) => {
     render(d);
-    document.getElementById('search').addEventListener('input', search);
+    $('search').addEventListener('input', filter);
+    $('onlynew').addEventListener('change', filter);
+    $('print').addEventListener('click', () => window.print());
   })
   .catch(() => {
-    document.getElementById('map').textContent = 'Could not load data.json. Open this page over http(s), not as a local file.';
+    $('map').textContent = 'Could not load data.json. Open this page over http(s), not as a local file.';
   });

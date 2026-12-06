@@ -5,6 +5,7 @@
       "id": "channels",
       "title": "Channels",
       "layer": "Customer channels",
+      "icon": "radio-tower",
       "color": "#d6336c",
       "wide": true,
       "items": [
@@ -38,7 +39,8 @@
       "id": "marketing",
       "title": "Marketing",
       "layer": "Business capabilities",
-      "color": "#e0702a",
+      "icon": "megaphone",
+      "color": "#b55b22",
       "wide": false,
       "items": [
         {
@@ -117,7 +119,8 @@
       "id": "sales",
       "title": "Sales",
       "layer": "Business capabilities",
-      "color": "#3f9b2b",
+      "icon": "trending-up",
+      "color": "#368525",
       "wide": false,
       "items": [
         {
@@ -185,6 +188,7 @@
       "id": "commerce",
       "title": "Commerce",
       "layer": "Business capabilities",
+      "icon": "shopping-cart",
       "color": "#6a4bd8",
       "wide": false,
       "items": [
@@ -256,6 +260,7 @@
       "id": "service",
       "title": "Service",
       "layer": "Business capabilities",
+      "icon": "headset",
       "color": "#c2416f",
       "wide": false,
       "items": [
@@ -321,7 +326,8 @@
       "id": "engagement",
       "title": "Engagement",
       "layer": "Business capabilities",
-      "color": "#b89a10",
+      "icon": "users",
+      "color": "#8a730c",
       "wide": false,
       "items": [
         {
@@ -373,6 +379,7 @@
       "id": "industries",
       "title": "Industries",
       "layer": "Business capabilities",
+      "icon": "factory",
       "color": "#8e44d6",
       "wide": true,
       "groups": [
@@ -538,7 +545,8 @@
       "id": "aiandiot",
       "title": "AI and IOT",
       "layer": "AI",
-      "color": "#2f80b7",
+      "icon": "cpu",
+      "color": "#2d7aae",
       "wide": true,
       "items": [
         {
@@ -645,7 +653,8 @@
       "id": "aiforce",
       "title": "AIforce",
       "layer": "AI",
-      "color": "#d97757",
+      "icon": "sparkles",
+      "color": "#ae5f46",
       "wide": true,
       "items": [
         {
@@ -684,7 +693,8 @@
       "id": "data360",
       "title": "Data 360",
       "layer": "Data, platform and ecosystem",
-      "color": "#0090c8",
+      "icon": "database",
+      "color": "#007dae",
       "wide": false,
       "items": [
         {
@@ -748,7 +758,8 @@
       "id": "analytics",
       "title": "Analytics",
       "layer": "Data, platform and ecosystem",
-      "color": "#0e9f9f",
+      "icon": "chart-column",
+      "color": "#0b8282",
       "wide": false,
       "items": [
         {
@@ -804,6 +815,7 @@
       "id": "appsecosystem",
       "title": "App Ecosystem",
       "layer": "Data, platform and ecosystem",
+      "icon": "layout-grid",
       "color": "#8a2a2a",
       "wide": false,
       "items": [
@@ -853,6 +865,7 @@
       "id": "support",
       "title": "Support",
       "layer": "Data, platform and ecosystem",
+      "icon": "life-buoy",
       "color": "#a3239f",
       "wide": false,
       "items": [
@@ -922,7 +935,8 @@
       "id": "platform",
       "title": "Platform",
       "layer": "Data, platform and ecosystem",
-      "color": "#3b7fae",
+      "icon": "layers",
+      "color": "#397aa7",
       "wide": true,
       "items": [
         {
@@ -1043,6 +1057,7 @@
       "id": "integration",
       "title": "Integration",
       "layer": "Data, platform and ecosystem",
+      "icon": "plug",
       "color": "#4a4a4a",
       "wide": true,
       "items": [

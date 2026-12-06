@@ -10,17 +10,23 @@
   <body>
     <header class="header">
       <h1>Salesforce Functional Capability Map</h1>
-      <div class="tools">
-        <input id="search" type="search" placeholder="Search capabilities" aria-label="Search capabilities" />
-        <span id="count" aria-live="polite"></span>
-        <span class="legend"><span class="badge">New</span> released in the last year</span>
-      </div>
+      <p class="tagline">A high-level view of what the Salesforce platform can do, grouped by business function rather than by product.</p>
+      <p class="stats"><span id="stats"></span> · Last updated <span id="updated"></span></p>
+      <nav id="nav" class="nav" aria-label="Jump to section"></nav>
     </header>
+    <div class="tools">
+      <input id="search" type="search" placeholder="Search capabilities" aria-label="Search capabilities" />
+      <label><input id="onlynew" type="checkbox" /> Show only <span class="badge">New</span></label>
+      <span id="count" aria-live="polite"></span>
+      <button id="print" type="button">Print</button>
+      <a href="https://github.com/conrjac/SalesforceCapabilityMap/issues/new">Suggest a capability</a>
+    </div>
     <main class="maincontainer" id="map"></main>
     <footer class="footer">
       <p>
-        Created by Connor Jackson - Last Updated: <span id="updated"></span> -
-        <a href="https://github.com/conrjac/SalesforceCapabilityMap">View on GitHub</a>
+        Created by Connor Jackson -
+        <a href="https://github.com/conrjac/SalesforceCapabilityMap">View on GitHub</a> -
+        Icons by <a href="https://lucide.dev">Lucide</a>
       </p>
     </footer>
   </body>

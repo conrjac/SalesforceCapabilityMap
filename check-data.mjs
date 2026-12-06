@@ -3,13 +3,21 @@ import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 
 const { updated, sections } = JSON.parse(readFileSync(new URL('data.json', import.meta.url)));
+const icons = readFileSync(new URL('icons.svg', import.meta.url), 'utf8');
 assert.ok(updated, 'updated is missing');
 const seen = new Map();
 for (const s of sections) {
   assert.match(s.id, /^[a-z0-9]+$/, `bad section id ${s.id}`);
   assert.ok(s.layer, `${s.id} has no layer`);
+  assert.ok(icons.includes(`id="${s.icon}"`), `${s.id} icon "${s.icon}" is not in icons.svg`);
   assert.equal(typeof s.wide, 'boolean', `${s.id} needs wide: true or false`);
   assert.match(s.color, /^#[0-9a-f]{6}$/i, `bad colour in ${s.id}`);
+  const lum = (i) => {
+    const v = parseInt(s.color.slice(i, i + 2), 16) / 255;
+    return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4;
+  };
+  const contrast = 1.05 / (0.2126 * lum(1) + 0.7152 * lum(3) + 0.0722 * lum(5) + 0.05);
+  assert.ok(contrast >= 4.5, `${s.id} colour ${s.color} is too light for text on white (${contrast.toFixed(2)}:1, needs 4.5)`);
   const items = s.groups ? s.groups.flatMap((g) => g.items.map((i) => ({ ...i, where: `${s.id}/${g.title}` }))) : s.items.map((i) => ({ ...i, where: s.id }));
   assert.ok(items.length, `${s.id} has no items`);
   for (const i of items) {

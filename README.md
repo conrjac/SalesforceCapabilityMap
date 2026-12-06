@@ -29,13 +29,14 @@ You can preview the current version, from this repository using the following li
 - **New badges** mark capabilities Salesforce released in the last year.
 - **Documentation links** - click any capability to open a Salesforce Help search for it in a new tab.
 - **Works on phones** - the grid collapses to a single column on small screens.
+- **Header** with live counts, jump-to-section buttons, a "Show only New" filter, a Print button and a link to suggest a capability.
 - **Prints cleanly** on A3 landscape, without the search bar and with sections kept whole.
 
 If you have any ideas how I can improve this, or if I've made any mistakes, then please [raise an issue](https://github.com/conrjac/SalesforceCapabilityMap/issues/new).
 
 ## Editing the map
 
-All capabilities live in `data.json`. Sections appear in the order they are listed. Each section has an `id`, a `title`, a `layer` (the heading it sits under), a `color`, `wide` (true to span the full width) and either `items` or `groups` of items. Each item has a `name`, a `url` (a Salesforce Help search by default; replace it with a direct article link when you have one) and optionally `"new": true` to show the New badge.
+All capabilities live in `data.json`. Sections appear in the order they are listed. Each section has an `id`, a `title`, a `layer` (the heading it sits under), an `icon` (a symbol id in `icons.svg`, taken from [Lucide](https://lucide.dev)), a `color`, `wide` (true to span the full width) and either `items` or `groups` of items. Each item has a `name`, a `url` (a Salesforce Help search by default; replace it with a direct article link when you have one) and optionally `"new": true` to show the New badge.
 
 Check the data before you commit:
 

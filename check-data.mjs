@@ -4,10 +4,13 @@ import assert from 'node:assert/strict';
 
 const { updated, sections } = JSON.parse(readFileSync(new URL('data.json', import.meta.url)));
 const icons = readFileSync(new URL('icons.svg', import.meta.url), 'utf8');
+const index = readFileSync(new URL('index.html', import.meta.url), 'utf8');
 assert.ok(updated, 'updated is missing');
 const seen = new Map();
 for (const s of sections) {
   assert.match(s.id, /^[a-z0-9]+$/, `bad section id ${s.id}`);
+  // section ids become element ids, so they must not clash with the ones in index.html
+  assert.ok(!index.includes(`id="${s.id}"`), `section id ${s.id} clashes with an id in index.html`);
   assert.ok(s.layer, `${s.id} has no layer`);
   assert.ok(icons.includes(`id="${s.icon}"`), `${s.id} icon "${s.icon}" is not in icons.svg`);
   assert.equal(typeof s.wide, 'boolean', `${s.id} needs wide: true or false`);
@@ -24,7 +27,7 @@ for (const s of sections) {
     assert.ok(i.name, `item without name in ${i.where}`);
     assert.match(i.url, /^https:\/\//, `${i.name} needs an https url`);
     const key = i.name.toLowerCase();
-    assert.ok(!seen.has(key) || s.groups, `"${i.name}" is in both ${seen.get(key)} and ${i.where}`);
+    assert.ok(!seen.has(key), `"${i.name}" is in both ${seen.get(key)} and ${i.where}`);
     seen.set(key, i.where);
   }
 }

@@ -146,7 +146,7 @@ h1 {
     border-radius: 6px;
     box-shadow: rgba(0, 0, 0, 0.16) 0 1px 4px 0;
     padding: 13px 8px 8px;
-    scroll-margin-top: 70px;
+    scroll-margin-top: 110px; /* clears the sticky toolbar, which wraps to two lines on phones */
 }
 
 .title {
@@ -273,5 +273,13 @@ h4 {
     .item,
     .mainitem {
         print-color-adjust: exact;
+    }
+
+    .item.dim {
+        opacity: 1;
+    }
+
+    .item.match {
+        outline: none;
     }
 }

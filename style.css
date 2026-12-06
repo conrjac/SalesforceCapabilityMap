@@ -41,9 +41,10 @@ h2 {
     grid-template-areas:
         'channels channels channels channels channels'
         'aiandiot aiandiot aiandiot aiandiot aiandiot'
+        'aiforce aiforce aiforce aiforce aiforce'
         'industries industries industries industries industries'
         'marketing sales commerce service engagement'
-        'analytics analytics appsecosystem support platform'
+        'data360 analytics appsecosystem support platform'
         'integration integration integration integration integration';
     gap: 10px;
     padding: 5px;
@@ -107,6 +108,11 @@ img {
     background-color: rgba(117, 170, 206, 0.80);
 }
 
+.aiforce {
+    grid-area: aiforce;
+    background-color: rgba(217, 119, 87, 0.8);
+}
+
 .industries {
     grid-area: industries;
     background-color: rgba(188, 127, 253, 0.931);
@@ -135,6 +141,11 @@ img {
 .engagement {
     grid-area: engagement;
     background-color: rgb(247, 247, 179, 0.8);
+}
+
+.data360 {
+    grid-area: data360;
+    background-color: rgba(0, 161, 224, 0.8);
 }
 
 .analytics {

@@ -37,7 +37,6 @@ h2 {
 
 .maincontainer {
     display: grid;
-    /* grid-template-columns: auto auto auto auto auto;*/
     grid-template-columns: repeat(5, 1fr);
     grid-template-areas:
         'channels channels channels channels channels'
@@ -56,11 +55,6 @@ h2 {
     padding: 5px;
     border-radius: 3px;
     box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px 0px;
-    display: inline;
-    align-items: center;
-    /* Aligns text and image vertically */
-    gap: 10px;
-    /* Adds spacing between text and image */
 }
 
 .subcontainer>h1 {
@@ -83,7 +77,6 @@ img {
 .fullwidth {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
-    grid-template-areas: auto auto auto auto auto auto;
 }
 
 .mainitem {
@@ -102,28 +95,6 @@ img {
     margin: 2px;
     text-align: center;
     border-radius: 3px;
-}
-
-.disabled {
-    text-decoration: line-through;
-    background-color: rgba(21, 21, 21, 0.5) !important;
-    border: 1px solid rgba(21, 21, 21, 0.5) !important;
-}
-
-.red {
-    background-color: red !important;
-}
-
-.amber {
-    background-color: orange !important;
-}
-
-.green {
-    background-color: green !important;
-}
-
-.items>div>p {
-    text-transform: capitalize;
 }
 
 .channels {
@@ -189,4 +160,20 @@ img {
 .integration {
     grid-area: integration;
     background-color: white;
+}
+
+@media (max-width: 800px) {
+    .maincontainer {
+        grid-template-columns: 1fr;
+        grid-template-areas: none;
+        margin: 0;
+    }
+
+    .maincontainer>.subcontainer {
+        grid-area: auto;
+    }
+
+    .fullwidth {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }

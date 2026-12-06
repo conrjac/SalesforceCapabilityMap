@@ -21,6 +21,8 @@ _Example of Functional Capability Map Components:_
 
 You can preview the current version, from this repository using the following link 👉 [Live Demo](https://conrjac.github.io/SalesforceCapabilityMap/)
 
+[![Salesforce Functional Capability Map: header with section shortcuts, search toolbar and capability cards grouped by layer](docs/screenshot.jpg)](https://conrjac.github.io/SalesforceCapabilityMap/)
+
 ## Features
 
 - **15 capability areas**, from Channels and AI through Sales, Service, Commerce, Data 360 and Analytics to Platform and Integration, plus an Industries section grouped by sector.

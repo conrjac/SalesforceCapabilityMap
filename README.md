@@ -21,11 +21,21 @@ _Example of Functional Capability Map Components:_
 
 You can preview the current version, from this repository using the following link 👉 [Live Demo](https://conrjac.github.io/SalesforceCapabilityMap/)
 
+## Features
+
+- **15 capability areas**, from Channels and AI through Sales, Service, Commerce, Data 360 and Analytics to Platform and Integration, plus an Industries section grouped by sector.
+- **AIforce row** covering Salesforce's 2026 AI surfaces: Claudeforce (Salesforce in Claude), Slackforce, Agentforce Coworker and Headless 360.
+- **Search** - type in the box at the top to highlight matching capabilities and see how many match.
+- **New badges** mark capabilities Salesforce released in the last year.
+- **Documentation links** - click any capability to open a Salesforce Help search for it in a new tab.
+- **Works on phones** - the grid collapses to a single column on small screens.
+- **Prints cleanly** on A3 landscape, without the search bar and with sections kept whole.
+
 If you have any ideas how I can improve this, or if I've made any mistakes, then please [raise an issue](https://github.com/conrjac/SalesforceCapabilityMap/issues/new).
 
 ## Editing the map
 
-All capabilities live in `data.json`. Each section has an `id` (its place in the grid in `style.css`), a `title`, a `color`, and either `items` or `groups` of items. Each item has a `name`, a `url` (a Salesforce Help search by default; replace it with a direct article link when you have one) and optionally `"new": true` to show the New badge.
+All capabilities live in `data.json`. Sections appear in the order they are listed. Each section has an `id`, a `title`, a `layer` (the heading it sits under), a `color`, `wide` (true to span the full width) and either `items` or `groups` of items. Each item has a `name`, a `url` (a Salesforce Help search by default; replace it with a direct article link when you have one) and optionally `"new": true` to show the New badge.
 
 Check the data before you commit:
 

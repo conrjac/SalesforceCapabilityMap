@@ -7,6 +7,8 @@ assert.ok(updated, 'updated is missing');
 const seen = new Map();
 for (const s of sections) {
   assert.match(s.id, /^[a-z0-9]+$/, `bad section id ${s.id}`);
+  assert.ok(s.layer, `${s.id} has no layer`);
+  assert.equal(typeof s.wide, 'boolean', `${s.id} needs wide: true or false`);
   assert.match(s.color, /^#[0-9a-f]{6}$/i, `bad colour in ${s.id}`);
   const items = s.groups ? s.groups.flatMap((g) => g.items.map((i) => ({ ...i, where: `${s.id}/${g.title}` }))) : s.items.map((i) => ({ ...i, where: s.id }));
   assert.ok(items.length, `${s.id} has no items`);

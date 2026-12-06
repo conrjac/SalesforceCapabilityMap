@@ -23,23 +23,25 @@ const list = (items, wide) => {
 
 const render = ({ updated, sections }) => {
   document.getElementById('updated').textContent = updated;
+  const map = document.getElementById('map');
+  let layer;
   for (const s of sections) {
-    const sec = el('section', 'subcontainer');
-    sec.style.gridArea = s.id;
+    if (s.layer !== layer) map.append(el('h2', 'layer', (layer = s.layer)));
+    const sec = el('section', s.wide ? 'subcontainer wide' : 'subcontainer');
     sec.style.setProperty('--c', s.color);
-    sec.append(el('h2', '', s.title));
+    sec.append(el('h3', 'title', s.title));
     if (s.groups) {
       const g = el('div', 'items fullwidth');
       for (const grp of s.groups) {
         const m = el('div', 'mainitem');
-        m.append(el('h3', '', grp.title), list(grp.items));
+        m.append(el('h4', '', grp.title), list(grp.items));
         g.append(m);
       }
       sec.append(g);
     } else {
       sec.append(list(s.items, s.wide));
     }
-    document.getElementById('map').append(sec);
+    map.append(sec);
   }
 };
 

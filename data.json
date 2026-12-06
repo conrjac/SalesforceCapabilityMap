@@ -4,6 +4,7 @@
     {
       "id": "channels",
       "title": "Channels",
+      "layer": "Customer channels",
       "color": "#d6336c",
       "wide": true,
       "items": [
@@ -34,145 +35,336 @@
       ]
     },
     {
-      "id": "aiandiot",
-      "title": "AI and IOT",
-      "color": "#2f80b7",
-      "wide": true,
+      "id": "marketing",
+      "title": "Marketing",
+      "layer": "Business capabilities",
+      "color": "#e0702a",
+      "wide": false,
       "items": [
         {
-          "name": "Agentforce",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agentforce&t=allResultsTab"
+          "name": "Lead Generation",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Lead%20Generation&t=allResultsTab"
         },
         {
-          "name": "Marketing Intelligence",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Marketing%20Intelligence&t=allResultsTab"
+          "name": "Website Integration",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Website%20Integration&t=allResultsTab"
         },
         {
-          "name": "Connected Assets",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Connected%20Assets&t=allResultsTab"
+          "name": "Drip Marketing",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Drip%20Marketing&t=allResultsTab"
         },
         {
-          "name": "Large Scale Ingestion",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Large%20Scale%20Ingestion&t=allResultsTab"
+          "name": "Campaign Management",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Campaign%20Management&t=allResultsTab"
         },
         {
-          "name": "Rules Based Actions",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Rules%20Based%20Actions&t=allResultsTab"
+          "name": "Campaign Testing",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Campaign%20Testing&t=allResultsTab"
         },
         {
-          "name": "Predictive Insight",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Predictive%20Insight&t=allResultsTab"
+          "name": "Email Marketing",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Email%20Marketing&t=allResultsTab"
         },
         {
-          "name": "Analytics and Reporting",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Analytics%20and%20Reporting&t=allResultsTab"
+          "name": "Social Media Marketing",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Social%20Media%20Marketing&t=allResultsTab"
         },
         {
-          "name": "Sales AI",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Sales%20AI&t=allResultsTab"
+          "name": "Customer Interactions",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Customer%20Interactions&t=allResultsTab"
         },
         {
-          "name": "Service AI",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Service%20AI&t=allResultsTab"
+          "name": "Campaign Optimization",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Campaign%20Optimization&t=allResultsTab"
         },
         {
-          "name": "Marketing AI",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Marketing%20AI&t=allResultsTab"
+          "name": "Marketing Automation",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Marketing%20Automation&t=allResultsTab"
         },
         {
-          "name": "Community AI",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Community%20AI&t=allResultsTab"
+          "name": "Mobile Messaging",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Mobile%20Messaging&t=allResultsTab"
         },
         {
-          "name": "Commerce AI",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Commerce%20AI&t=allResultsTab"
+          "name": "Digital Advertising",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Digital%20Advertising&t=allResultsTab"
         },
         {
-          "name": "Job-Ready Agents",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Job-Ready%20Agents&t=allResultsTab",
+          "name": "Customer Segmentation",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Customer%20Segmentation&t=allResultsTab"
+        },
+        {
+          "name": "Content Management",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Content%20Management&t=allResultsTab"
+        },
+        {
+          "name": "Journey Management",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Journey%20Management&t=allResultsTab"
+        },
+        {
+          "name": "Marketing Goals Agent",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Marketing%20Goals%20Agent&t=allResultsTab",
           "new": true
         },
         {
-          "name": "Long-Horizon Agents",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Long-Horizon%20Agents&t=allResultsTab",
-          "new": true
-        },
-        {
-          "name": "Multi-Agent Orchestration",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Multi-Agent%20Orchestration&t=allResultsTab",
-          "new": true
-        },
-        {
-          "name": "Koa CRM Reasoning Model",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Koa%20CRM%20Reasoning%20Model&t=allResultsTab",
-          "new": true
-        },
-        {
-          "name": "AI Skills",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=AI%20Skills&t=allResultsTab",
-          "new": true
-        },
-        {
-          "name": "Prompt Builder",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Prompt%20Builder&t=allResultsTab",
-          "new": true
-        },
-        {
-          "name": "Agent Optimizer",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agent%20Optimizer&t=allResultsTab",
-          "new": true
-        },
-        {
-          "name": "Agent Observability and Testing",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agent%20Observability%20and%20Testing&t=allResultsTab",
-          "new": true
-        },
-        {
-          "name": "Agentforce Voice",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agentforce%20Voice&t=allResultsTab",
-          "new": true
-        },
-        {
-          "name": "Agent Script",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agent%20Script&t=allResultsTab",
+          "name": "Agentic Segmentation and Activation",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agentic%20Segmentation%20and%20Activation&t=allResultsTab",
           "new": true
         }
       ]
     },
     {
-      "id": "aiforce",
-      "title": "AIforce",
-      "color": "#d97757",
-      "wide": true,
+      "id": "sales",
+      "title": "Sales",
+      "layer": "Business capabilities",
+      "color": "#3f9b2b",
+      "wide": false,
       "items": [
         {
-          "name": "Claudeforce (Salesforce in Claude)",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Claudeforce%20%28Salesforce%20in%20Claude%29&t=allResultsTab",
+          "name": "Lead Management",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Lead%20Management&t=allResultsTab"
+        },
+        {
+          "name": "Opportunity / Pipeline Mgmt",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Opportunity%20/%20Pipeline%20Mgmt&t=allResultsTab"
+        },
+        {
+          "name": "Account Management",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Account%20Management&t=allResultsTab"
+        },
+        {
+          "name": "Contact Management",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Contact%20Management&t=allResultsTab"
+        },
+        {
+          "name": "Configure, Price, Quote",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Configure%2C%20Price%2C%20Quote&t=allResultsTab"
+        },
+        {
+          "name": "Social Network Integration",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Social%20Network%20Integration&t=allResultsTab"
+        },
+        {
+          "name": "Partner Management",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Partner%20Management&t=allResultsTab"
+        },
+        {
+          "name": "High Velocity Sales",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=High%20Velocity%20Sales&t=allResultsTab"
+        },
+        {
+          "name": "Product Management",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Product%20Management&t=allResultsTab"
+        },
+        {
+          "name": "Territory Management",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Territory%20Management&t=allResultsTab"
+        },
+        {
+          "name": "Forecasting",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Forecasting&t=allResultsTab"
+        },
+        {
+          "name": "Sales Workspace",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Sales%20Workspace&t=allResultsTab",
           "new": true
         },
         {
-          "name": "Salesforce Skills for Claude",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Salesforce%20Skills%20for%20Claude&t=allResultsTab",
+          "name": "AI Sales Development Agent",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=AI%20Sales%20Development%20Agent&t=allResultsTab",
           "new": true
         },
         {
-          "name": "Slackforce (Salesforce in Slack)",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Slackforce%20%28Salesforce%20in%20Slack%29&t=allResultsTab",
+          "name": "Revenue Management",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Revenue%20Management&t=allResultsTab",
+          "new": true
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "title": "Commerce",
+      "layer": "Business capabilities",
+      "color": "#6a4bd8",
+      "wide": false,
+      "items": [
+        {
+          "name": "B2B Commerce",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=B2B%20Commerce&t=allResultsTab"
+        },
+        {
+          "name": "B2C Commerce",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=B2C%20Commerce&t=allResultsTab"
+        },
+        {
+          "name": "D2C Commerce",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=D2C%20Commerce&t=allResultsTab"
+        },
+        {
+          "name": "Storefront Management",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Storefront%20Management&t=allResultsTab"
+        },
+        {
+          "name": "Product Catalogue Management",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Product%20Catalogue%20Management&t=allResultsTab"
+        },
+        {
+          "name": "Pricing and Promotions",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Pricing%20and%20Promotions&t=allResultsTab"
+        },
+        {
+          "name": "Search and Merchandising",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Search%20and%20Merchandising&t=allResultsTab"
+        },
+        {
+          "name": "Cart and Checkout",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Cart%20and%20Checkout&t=allResultsTab"
+        },
+        {
+          "name": "Payments",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Payments&t=allResultsTab"
+        },
+        {
+          "name": "Order Management",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Order%20Management&t=allResultsTab"
+        },
+        {
+          "name": "Omni-Channel Inventory",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Omni-Channel%20Inventory&t=allResultsTab"
+        },
+        {
+          "name": "Shipping Management",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Shipping%20Management&t=allResultsTab"
+        },
+        {
+          "name": "Personalisation and Recommendations",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Personalisation%20and%20Recommendations&t=allResultsTab"
+        },
+        {
+          "name": "Agentic Commerce Search",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agentic%20Commerce%20Search&t=allResultsTab",
           "new": true
         },
         {
-          "name": "Agentforce Coworker",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agentforce%20Coworker&t=allResultsTab",
+          "name": "Shopper Agent",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Shopper%20Agent&t=allResultsTab",
+          "new": true
+        }
+      ]
+    },
+    {
+      "id": "service",
+      "title": "Service",
+      "layer": "Business capabilities",
+      "color": "#c2416f",
+      "wide": false,
+      "items": [
+        {
+          "name": "Case and Incident Mgmt",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Case%20and%20Incident%20Mgmt&t=allResultsTab"
+        },
+        {
+          "name": "Phone Integration",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Phone%20Integration&t=allResultsTab"
+        },
+        {
+          "name": "Knowledgebase",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Knowledgebase&t=allResultsTab"
+        },
+        {
+          "name": "Live Website Chat",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Live%20Website%20Chat&t=allResultsTab"
+        },
+        {
+          "name": "Social Networks Integration",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Social%20Networks%20Integration&t=allResultsTab"
+        },
+        {
+          "name": "Omni-Channel Routing",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Omni-Channel%20Routing&t=allResultsTab"
+        },
+        {
+          "name": "Macro Automation",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Macro%20Automation&t=allResultsTab"
+        },
+        {
+          "name": "Asset Management",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Asset%20Management&t=allResultsTab"
+        },
+        {
+          "name": "Field Service",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Field%20Service&t=allResultsTab"
+        },
+        {
+          "name": "Agentforce Contact Center",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agentforce%20Contact%20Center&t=allResultsTab",
           "new": true
         },
         {
-          "name": "Headless 360 (MCP, API, CLI)",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Headless%20360%20%28MCP%2C%20API%2C%20CLI%29&t=allResultsTab",
+          "name": "Service Rep Assistant",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Service%20Rep%20Assistant&t=allResultsTab",
           "new": true
         },
         {
-          "name": "Headless Experience Layer",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Headless%20Experience%20Layer&t=allResultsTab",
+          "name": "AI Customer Service Agent",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=AI%20Customer%20Service%20Agent&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "Autonomous Scheduling with Voice",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Autonomous%20Scheduling%20with%20Voice&t=allResultsTab",
+          "new": true
+        }
+      ]
+    },
+    {
+      "id": "engagement",
+      "title": "Engagement",
+      "layer": "Business capabilities",
+      "color": "#b89a10",
+      "wide": false,
+      "items": [
+        {
+          "name": "Self-Service Community",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Self-Service%20Community&t=allResultsTab"
+        },
+        {
+          "name": "Merchant Communities",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Merchant%20Communities&t=allResultsTab"
+        },
+        {
+          "name": "Plus Community",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Plus%20Community&t=allResultsTab"
+        },
+        {
+          "name": "ISV Community",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=ISV%20Community&t=allResultsTab"
+        },
+        {
+          "name": "User Community",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=User%20Community&t=allResultsTab"
+        },
+        {
+          "name": "CMS",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=CMS&t=allResultsTab"
+        },
+        {
+          "name": "Mass Collaboration (Slack)",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Mass%20Collaboration%20%28Slack%29&t=allResultsTab"
+        },
+        {
+          "name": "Slackbot",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Slackbot&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "Slack Code",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Slack%20Code&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "Slack Frontline",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Slack%20Frontline&t=allResultsTab",
           "new": true
         }
       ]
@@ -180,6 +372,7 @@
     {
       "id": "industries",
       "title": "Industries",
+      "layer": "Business capabilities",
       "color": "#8e44d6",
       "wide": true,
       "groups": [
@@ -342,331 +535,147 @@
       ]
     },
     {
-      "id": "marketing",
-      "title": "Marketing",
-      "color": "#e0702a",
-      "wide": false,
+      "id": "aiandiot",
+      "title": "AI and IOT",
+      "layer": "AI",
+      "color": "#2f80b7",
+      "wide": true,
       "items": [
         {
-          "name": "Lead Generation",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Lead%20Generation&t=allResultsTab"
+          "name": "Agentforce",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agentforce&t=allResultsTab"
         },
         {
-          "name": "Website Integration",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Website%20Integration&t=allResultsTab"
+          "name": "Marketing Intelligence",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Marketing%20Intelligence&t=allResultsTab"
         },
         {
-          "name": "Drip Marketing",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Drip%20Marketing&t=allResultsTab"
+          "name": "Connected Assets",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Connected%20Assets&t=allResultsTab"
         },
         {
-          "name": "Campaign Management",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Campaign%20Management&t=allResultsTab"
+          "name": "Large Scale Ingestion",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Large%20Scale%20Ingestion&t=allResultsTab"
         },
         {
-          "name": "Campaign Testing",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Campaign%20Testing&t=allResultsTab"
+          "name": "Rules Based Actions",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Rules%20Based%20Actions&t=allResultsTab"
         },
         {
-          "name": "Email Marketing",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Email%20Marketing&t=allResultsTab"
+          "name": "Predictive Insight",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Predictive%20Insight&t=allResultsTab"
         },
         {
-          "name": "Social Media Marketing",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Social%20Media%20Marketing&t=allResultsTab"
+          "name": "Analytics and Reporting",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Analytics%20and%20Reporting&t=allResultsTab"
         },
         {
-          "name": "Customer Interactions",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Customer%20Interactions&t=allResultsTab"
+          "name": "Sales AI",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Sales%20AI&t=allResultsTab"
         },
         {
-          "name": "Campaign Optimization",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Campaign%20Optimization&t=allResultsTab"
+          "name": "Service AI",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Service%20AI&t=allResultsTab"
         },
         {
-          "name": "Marketing Automation",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Marketing%20Automation&t=allResultsTab"
+          "name": "Marketing AI",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Marketing%20AI&t=allResultsTab"
         },
         {
-          "name": "Mobile Messaging",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Mobile%20Messaging&t=allResultsTab"
+          "name": "Community AI",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Community%20AI&t=allResultsTab"
         },
         {
-          "name": "Digital Advertising",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Digital%20Advertising&t=allResultsTab"
+          "name": "Commerce AI",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Commerce%20AI&t=allResultsTab"
         },
         {
-          "name": "Customer Segmentation",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Customer%20Segmentation&t=allResultsTab"
-        },
-        {
-          "name": "Content Management",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Content%20Management&t=allResultsTab"
-        },
-        {
-          "name": "Journey Management",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Journey%20Management&t=allResultsTab"
-        },
-        {
-          "name": "Marketing Goals Agent",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Marketing%20Goals%20Agent&t=allResultsTab",
+          "name": "Job-Ready Agents",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Job-Ready%20Agents&t=allResultsTab",
           "new": true
         },
         {
-          "name": "Agentic Segmentation and Activation",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agentic%20Segmentation%20and%20Activation&t=allResultsTab",
+          "name": "Long-Horizon Agents",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Long-Horizon%20Agents&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "Multi-Agent Orchestration",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Multi-Agent%20Orchestration&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "Koa CRM Reasoning Model",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Koa%20CRM%20Reasoning%20Model&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "AI Skills",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=AI%20Skills&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "Prompt Builder",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Prompt%20Builder&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "Agent Optimizer",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agent%20Optimizer&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "Agent Observability and Testing",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agent%20Observability%20and%20Testing&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "Agentforce Voice",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agentforce%20Voice&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "Agent Script",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agent%20Script&t=allResultsTab",
           "new": true
         }
       ]
     },
     {
-      "id": "sales",
-      "title": "Sales",
-      "color": "#3f9b2b",
-      "wide": false,
+      "id": "aiforce",
+      "title": "AIforce",
+      "layer": "AI",
+      "color": "#d97757",
+      "wide": true,
       "items": [
         {
-          "name": "Lead Management",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Lead%20Management&t=allResultsTab"
-        },
-        {
-          "name": "Opportunity / Pipeline Mgmt",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Opportunity%20/%20Pipeline%20Mgmt&t=allResultsTab"
-        },
-        {
-          "name": "Account Management",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Account%20Management&t=allResultsTab"
-        },
-        {
-          "name": "Contact Management",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Contact%20Management&t=allResultsTab"
-        },
-        {
-          "name": "Configure, Price, Quote",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Configure%2C%20Price%2C%20Quote&t=allResultsTab"
-        },
-        {
-          "name": "Social Network Integration",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Social%20Network%20Integration&t=allResultsTab"
-        },
-        {
-          "name": "Partner Management",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Partner%20Management&t=allResultsTab"
-        },
-        {
-          "name": "High Velocity Sales",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=High%20Velocity%20Sales&t=allResultsTab"
-        },
-        {
-          "name": "Product Management",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Product%20Management&t=allResultsTab"
-        },
-        {
-          "name": "Territory Management",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Territory%20Management&t=allResultsTab"
-        },
-        {
-          "name": "Forecasting",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Forecasting&t=allResultsTab"
-        },
-        {
-          "name": "Sales Workspace",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Sales%20Workspace&t=allResultsTab",
+          "name": "Claudeforce (Salesforce in Claude)",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Claudeforce%20%28Salesforce%20in%20Claude%29&t=allResultsTab",
           "new": true
         },
         {
-          "name": "AI Sales Development Agent",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=AI%20Sales%20Development%20Agent&t=allResultsTab",
+          "name": "Salesforce Skills for Claude",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Salesforce%20Skills%20for%20Claude&t=allResultsTab",
           "new": true
         },
         {
-          "name": "Revenue Management",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Revenue%20Management&t=allResultsTab",
-          "new": true
-        }
-      ]
-    },
-    {
-      "id": "commerce",
-      "title": "Commerce",
-      "color": "#6a4bd8",
-      "wide": false,
-      "items": [
-        {
-          "name": "B2B Commerce",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=B2B%20Commerce&t=allResultsTab"
-        },
-        {
-          "name": "B2C Commerce",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=B2C%20Commerce&t=allResultsTab"
-        },
-        {
-          "name": "D2C Commerce",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=D2C%20Commerce&t=allResultsTab"
-        },
-        {
-          "name": "Storefront Management",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Storefront%20Management&t=allResultsTab"
-        },
-        {
-          "name": "Product Catalogue Management",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Product%20Catalogue%20Management&t=allResultsTab"
-        },
-        {
-          "name": "Pricing and Promotions",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Pricing%20and%20Promotions&t=allResultsTab"
-        },
-        {
-          "name": "Search and Merchandising",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Search%20and%20Merchandising&t=allResultsTab"
-        },
-        {
-          "name": "Cart and Checkout",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Cart%20and%20Checkout&t=allResultsTab"
-        },
-        {
-          "name": "Payments",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Payments&t=allResultsTab"
-        },
-        {
-          "name": "Order Management",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Order%20Management&t=allResultsTab"
-        },
-        {
-          "name": "Omni-Channel Inventory",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Omni-Channel%20Inventory&t=allResultsTab"
-        },
-        {
-          "name": "Shipping Management",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Shipping%20Management&t=allResultsTab"
-        },
-        {
-          "name": "Personalisation and Recommendations",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Personalisation%20and%20Recommendations&t=allResultsTab"
-        },
-        {
-          "name": "Agentic Commerce Search",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agentic%20Commerce%20Search&t=allResultsTab",
+          "name": "Slackforce (Salesforce in Slack)",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Slackforce%20%28Salesforce%20in%20Slack%29&t=allResultsTab",
           "new": true
         },
         {
-          "name": "Shopper Agent",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Shopper%20Agent&t=allResultsTab",
-          "new": true
-        }
-      ]
-    },
-    {
-      "id": "service",
-      "title": "Service",
-      "color": "#c2416f",
-      "wide": false,
-      "items": [
-        {
-          "name": "Case and Incident Mgmt",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Case%20and%20Incident%20Mgmt&t=allResultsTab"
-        },
-        {
-          "name": "Phone Integration",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Phone%20Integration&t=allResultsTab"
-        },
-        {
-          "name": "Knowledgebase",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Knowledgebase&t=allResultsTab"
-        },
-        {
-          "name": "Live Website Chat",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Live%20Website%20Chat&t=allResultsTab"
-        },
-        {
-          "name": "Social Networks Integration",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Social%20Networks%20Integration&t=allResultsTab"
-        },
-        {
-          "name": "Omni-Channel Routing",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Omni-Channel%20Routing&t=allResultsTab"
-        },
-        {
-          "name": "Macro Automation",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Macro%20Automation&t=allResultsTab"
-        },
-        {
-          "name": "Asset Management",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Asset%20Management&t=allResultsTab"
-        },
-        {
-          "name": "Field Service",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Field%20Service&t=allResultsTab"
-        },
-        {
-          "name": "Agentforce Contact Center",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agentforce%20Contact%20Center&t=allResultsTab",
+          "name": "Agentforce Coworker",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agentforce%20Coworker&t=allResultsTab",
           "new": true
         },
         {
-          "name": "Service Rep Assistant",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Service%20Rep%20Assistant&t=allResultsTab",
+          "name": "Headless 360 (MCP, API, CLI)",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Headless%20360%20%28MCP%2C%20API%2C%20CLI%29&t=allResultsTab",
           "new": true
         },
         {
-          "name": "AI Customer Service Agent",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=AI%20Customer%20Service%20Agent&t=allResultsTab",
-          "new": true
-        },
-        {
-          "name": "Autonomous Scheduling with Voice",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Autonomous%20Scheduling%20with%20Voice&t=allResultsTab",
-          "new": true
-        }
-      ]
-    },
-    {
-      "id": "engagement",
-      "title": "Engagement",
-      "color": "#b89a10",
-      "wide": false,
-      "items": [
-        {
-          "name": "Self-Service Community",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Self-Service%20Community&t=allResultsTab"
-        },
-        {
-          "name": "Merchant Communities",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Merchant%20Communities&t=allResultsTab"
-        },
-        {
-          "name": "Plus Community",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Plus%20Community&t=allResultsTab"
-        },
-        {
-          "name": "ISV Community",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=ISV%20Community&t=allResultsTab"
-        },
-        {
-          "name": "User Community",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=User%20Community&t=allResultsTab"
-        },
-        {
-          "name": "CMS",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=CMS&t=allResultsTab"
-        },
-        {
-          "name": "Mass Collaboration (Slack)",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Mass%20Collaboration%20%28Slack%29&t=allResultsTab"
-        },
-        {
-          "name": "Slackbot",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Slackbot&t=allResultsTab",
-          "new": true
-        },
-        {
-          "name": "Slack Code",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Slack%20Code&t=allResultsTab",
-          "new": true
-        },
-        {
-          "name": "Slack Frontline",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Slack%20Frontline&t=allResultsTab",
+          "name": "Headless Experience Layer",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Headless%20Experience%20Layer&t=allResultsTab",
           "new": true
         }
       ]
@@ -674,6 +683,7 @@
     {
       "id": "data360",
       "title": "Data 360",
+      "layer": "Data, platform and ecosystem",
       "color": "#0090c8",
       "wide": false,
       "items": [
@@ -737,6 +747,7 @@
     {
       "id": "analytics",
       "title": "Analytics",
+      "layer": "Data, platform and ecosystem",
       "color": "#0e9f9f",
       "wide": false,
       "items": [
@@ -792,6 +803,7 @@
     {
       "id": "appsecosystem",
       "title": "App Ecosystem",
+      "layer": "Data, platform and ecosystem",
       "color": "#8a2a2a",
       "wide": false,
       "items": [
@@ -840,6 +852,7 @@
     {
       "id": "support",
       "title": "Support",
+      "layer": "Data, platform and ecosystem",
       "color": "#a3239f",
       "wide": false,
       "items": [
@@ -908,8 +921,9 @@
     {
       "id": "platform",
       "title": "Platform",
+      "layer": "Data, platform and ecosystem",
       "color": "#3b7fae",
-      "wide": false,
+      "wide": true,
       "items": [
         {
           "name": "AI Tooling",
@@ -1028,6 +1042,7 @@
     {
       "id": "integration",
       "title": "Integration",
+      "layer": "Data, platform and ecosystem",
       "color": "#4a4a4a",
       "wide": true,
       "items": [

@@ -10,20 +10,35 @@ h1 {
     margin: 20px 0 10px;
 }
 
-h2 {
+.title {
     font-size: 20px;
     margin: 0 0 8px;
     color: var(--c);
 }
 
-h3 {
+h4 {
     font-size: 15px;
     margin: 4px 0 6px;
 }
 
+.layer {
+    grid-column: 1 / -1;
+    margin: 10px 0 0;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #666;
+}
+
 .header {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: #f3f3f3;
     text-align: center;
-    padding: 0 20px;
+    padding: 0 20px 10px;
+    box-shadow: 0 1px 0 #ddd;
 }
 
 .tools {
@@ -51,18 +66,17 @@ h3 {
 
 .maincontainer {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    grid-template-areas:
-        'channels channels channels channels channels'
-        'aiandiot aiandiot aiandiot aiandiot aiandiot'
-        'aiforce aiforce aiforce aiforce aiforce'
-        'industries industries industries industries industries'
-        'marketing sales commerce service engagement'
-        'data360 analytics appsecosystem support platform'
-        'integration integration integration integration integration';
+    /* at most 5 cards per row; fewer on narrow screens */
+    grid-template-columns: repeat(auto-fill, minmax(max(240px, 18%), 1fr));
     align-items: start;
     gap: 10px;
-    margin: 20px;
+    max-width: 1600px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.wide {
+    grid-column: 1 / -1;
 }
 
 .subcontainer {
@@ -129,13 +143,11 @@ h3 {
 
 @media (max-width: 800px) {
     .maincontainer {
-        grid-template-columns: 1fr;
-        grid-template-areas: none;
-        margin: 10px;
+        padding: 0 10px;
     }
 
-    .maincontainer>.subcontainer {
-        grid-area: auto !important;
+    h1 {
+        font-size: 26px;
     }
 
     .fullwidth {
@@ -155,6 +167,11 @@ h3 {
 
     .tools {
         display: none;
+    }
+
+    .header {
+        position: static;
+        box-shadow: none;
     }
 
     .maincontainer {

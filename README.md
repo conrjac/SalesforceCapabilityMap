@@ -35,7 +35,7 @@ If you have any ideas how I can improve this, or if I've made any mistakes, then
 
 ## Editing the map
 
-All capabilities live in `data.json`. Each section has an `id` (its place in the grid in `style.css`), a `title`, a `color`, and either `items` or `groups` of items. Each item has a `name`, a `url` (a Salesforce Help search by default; replace it with a direct article link when you have one) and optionally `"new": true` to show the New badge.
+All capabilities live in `data.json`. Sections appear in the order they are listed. Each section has an `id`, a `title`, a `layer` (the heading it sits under), a `color`, `wide` (true to span the full width) and either `items` or `groups` of items. Each item has a `name`, a `url` (a Salesforce Help search by default; replace it with a direct article link when you have one) and optionally `"new": true` to show the New badge.
 
 Check the data before you commit:
 

@@ -1,38 +1,52 @@
 body {
     background: #f3f3f3;
-    display: grid;
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
-}
-
-p {
-    font-size: 11px;
     margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #1a1a1a;
 }
 
 h1 {
-    font-size: 20px;
+    font-size: 32px;
+    margin: 20px 0 10px;
 }
 
 h2 {
-    font-size: 16px;
+    font-size: 20px;
+    margin: 0 0 8px;
+    color: var(--c);
+}
+
+h3 {
+    font-size: 15px;
+    margin: 4px 0 6px;
 }
 
 .header {
-    margin: 10px;
+    text-align: center;
+    padding: 0 20px;
 }
 
-.header>h1 {
-    font-size: 32px;
-    text-align: center;
+.tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+}
+
+#search {
+    font: inherit;
+    padding: 6px 10px;
+    width: min(320px, 100%);
+    border: 1px solid #999;
+    border-radius: 4px;
 }
 
 .footer {
-    margin: 10px;
-}
-
-.footer>p {
-    font-size: 9px;
     text-align: center;
+    font-size: 12px;
+    margin: 10px;
 }
 
 .maincontainer {
@@ -46,33 +60,17 @@ h2 {
         'marketing sales commerce service engagement'
         'data360 analytics appsecosystem support platform'
         'integration integration integration integration integration';
+    align-items: start;
     gap: 10px;
-    padding: 5px;
     margin: 20px;
 }
 
 .subcontainer {
-    background-color: rgba(255, 255, 255, 0.8);
-    padding: 5px;
-    border-radius: 3px;
-    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px 0px;
-}
-
-.subcontainer>h1 {
-    text-align: left;
-    margin-top: 5px;
-    margin-left: 5px;
-}
-
-.subcontainer>img {
-    height: 30px;
-    /* Adjust image size */
-}
-
-.subcontainer>h1,
-img {
-    display: inline-block;
-    vertical-align: middle;
+    background: #fff;
+    border-top: 5px solid var(--c);
+    border-radius: 4px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0 1px 4px 0;
+    padding: 8px;
 }
 
 .fullwidth {
@@ -81,110 +79,97 @@ img {
 }
 
 .mainitem {
-    background-color: rgb(203, 182, 219);
-    border: 1px solid rgba(0, 0, 0, 0.8);
-    padding: 2px;
+    align-self: start;
+    background: color-mix(in srgb, var(--c) 10%, #fff);
+    border: 1px solid color-mix(in srgb, var(--c) 40%, #fff);
+    border-radius: 4px;
     margin: 2px;
+    padding: 2px;
     text-align: center;
-    border-radius: 3px;
 }
 
 .item {
-    background-color: rgba(255, 255, 255);
-    border: 1px solid rgba(0, 0, 0, 0.8);
-    padding: 2px;
+    display: block;
+    background: color-mix(in srgb, var(--c) 6%, #fff);
+    border: 1px solid color-mix(in srgb, var(--c) 45%, #fff);
+    border-radius: 4px;
     margin: 2px;
+    padding: 3px 4px;
     text-align: center;
+    font-size: 13px;
+    color: inherit;
+    text-decoration: none;
+}
+
+.item:hover,
+.item:focus-visible {
+    border-color: var(--c);
+    text-decoration: underline;
+}
+
+.badge {
+    display: inline-block;
+    margin-left: 4px;
+    padding: 0 4px;
     border-radius: 3px;
+    background: #0b5cab;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 600;
+    vertical-align: 1px;
 }
 
-.channels {
-    grid-area: channels;
-    background-color: pink;
+.item.dim {
+    opacity: 0.25;
 }
 
-.aiandiot {
-    grid-area: aiandiot;
-    background-color: rgba(117, 170, 206, 0.80);
-}
-
-.aiforce {
-    grid-area: aiforce;
-    background-color: rgba(217, 119, 87, 0.8);
-}
-
-.industries {
-    grid-area: industries;
-    background-color: rgba(188, 127, 253, 0.931);
-}
-
-.marketing {
-    grid-area: marketing;
-    background-color: rgba(230, 128, 61, 0.8);
-}
-
-.sales {
-    grid-area: sales;
-    background-color: rgba(146, 231, 120, 0.8);
-}
-
-.commerce {
-    grid-area: commerce;
-    background-color: #8a69eccc;
-}
-
-.service {
-    grid-area: service;
-    background-color: rgb(216, 105, 151, 0.8);
-}
-
-.engagement {
-    grid-area: engagement;
-    background-color: rgb(247, 247, 179, 0.8);
-}
-
-.data360 {
-    grid-area: data360;
-    background-color: rgba(0, 161, 224, 0.8);
-}
-
-.analytics {
-    grid-area: analytics;
-    background-color: rgb(14, 175, 175, 0.8);
-}
-
-.appsecosystem {
-    grid-area: appsecosystem;
-    background-color: rgb(110, 24, 24, 0.8);
-}
-
-.support {
-    grid-area: support;
-    background-color: rgb(173, 7, 173, 0.8);
-}
-
-.platform {
-    grid-area: platform;
-    background-color: rgb(83, 154, 196, 0.8);
-}
-
-.integration {
-    grid-area: integration;
-    background-color: white;
+.item.match {
+    outline: 2px solid #0b5cab;
 }
 
 @media (max-width: 800px) {
     .maincontainer {
         grid-template-columns: 1fr;
         grid-template-areas: none;
-        margin: 0;
+        margin: 10px;
     }
 
     .maincontainer>.subcontainer {
-        grid-area: auto;
+        grid-area: auto !important;
     }
 
     .fullwidth {
         grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media print {
+    @page {
+        size: A3 landscape;
+        margin: 8mm;
+    }
+
+    body {
+        background: #fff;
+    }
+
+    .tools {
+        display: none;
+    }
+
+    .maincontainer {
+        margin: 0;
+    }
+
+    .subcontainer {
+        box-shadow: none;
+        border: 1px solid #ccc;
+        border-top: 5px solid var(--c);
+        break-inside: avoid;
+    }
+
+    .item,
+    .mainitem {
+        print-color-adjust: exact;
     }
 }

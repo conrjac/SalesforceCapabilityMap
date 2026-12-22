@@ -1,0 +1,21 @@
+name: Capability change
+description: Add, rename or correct a capability
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Capability name
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source link
+    validations:
+      required: true

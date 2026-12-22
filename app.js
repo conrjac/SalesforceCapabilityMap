@@ -19,6 +19,20 @@ const icon = (name) => {
 };
 
 const byName = new Map(); // name -> [item, help link]
+const slug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const openFromHash = () => {
+  const s = location.hash.match(/^#card=(.+)$/)?.[1];
+  const found = s && [...byName.values()].find(([i]) => slug(i.name) === s);
+  if (found) showCard(...found);
+};
+window.addEventListener('hashchange', openFromHash);
+// a "New" badge and a check both go out of date (check-links.mjs reports them too)
+const days = (date) => (Date.now() - Date.parse(date)) / 86400000;
+$('card').addEventListener('close', () => history.replaceState(null, '', location.pathname + location.search));
+$('card-copy').addEventListener('click', async () => {
+  await navigator.clipboard.writeText(location.href);
+  $('card-copy').textContent = 'Copied';
+});
 
 // sets a link from the data file, hiding it when there is none or it is not https
 const link = (id, url) => {
@@ -45,13 +59,15 @@ const showCard = (i, href) => {
   $('card-licence').hidden = !i.pricing;
   link('card-source', i.source);
   $('card-verified').textContent = i.verified
-    ? `Checked ${i.verified} against a Salesforce page.`
+    ? `Checked ${i.verified} against a Salesforce page.${days(i.verified) > 90 ? ' This may be out of date.' : ''}`
     : 'Not checked against a Salesforce page. Summary written for this map.';
   $('card-title').textContent = i.name;
   $('card-desc').textContent = i.desc;
   $('card-caps').replaceChildren(...i.caps.map((c) => el('li', '', c)));
   $('card-help').href = href;
   $('card-trailhead').href = `https://trailhead.salesforce.com/search?keywords=${encodeURIComponent(i.name)}`;
+  history.replaceState(null, '', `#card=${slug(i.name)}`);
+  $('card-copy').textContent = 'Copy link';
   if (!$('card').open) $('card').showModal();
   $('card').scrollTop = 0;
 };
@@ -69,7 +85,7 @@ const item = (i) => {
     e.preventDefault();
     showCard(i, a.href);
   });
-  if (i.new) a.append(el('span', 'badge', 'New'));
+  if (i.new && days(i.new) <= 365) a.append(el('span', 'badge', 'New'));
   if (['Beta', 'Pilot', 'Announced'].includes(i.status)) a.append(el('span', 'tag', i.status));
   a.dataset.search = `${i.name} ${i.former ?? ''}`.toLowerCase();
   byName.set(i.name, [i, a.href]);
@@ -137,6 +153,7 @@ fetch('data.json')
     render(d);
     // the sections did not exist when the browser tried to follow a #section link, so scroll now
     if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    openFromHash();
     $('search').addEventListener('input', filter);
     $('onlynew').addEventListener('change', filter);
     $('print').addEventListener('click', () => window.print());

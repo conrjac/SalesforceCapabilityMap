@@ -41,7 +41,9 @@
             "Mobile Messaging",
             "Mobile Applications"
           ],
-          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+          "source": "https://www.salesforce.com/sales/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Email Integration",
@@ -58,7 +60,9 @@
             "Email",
             "Case and Incident Mgmt"
           ],
-          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+          "source": "https://www.salesforce.com/sales/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Telephony Call Centre",
@@ -75,7 +79,9 @@
             "Phone Integration",
             "Agentforce Contact Center"
           ],
-          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+          "source": "https://www.salesforce.com/service/contact-center/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Social Media",
@@ -137,7 +143,9 @@
             "Campaign Management"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/b2b-automation/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Website Integration",
@@ -173,7 +181,9 @@
             "Journey Management"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/b2b-automation/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Campaign Management",
@@ -191,7 +201,9 @@
             "Marketing Analytics"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/agentic-marketing/ai-marketing-agents/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Campaign Testing",
@@ -227,7 +239,9 @@
             "Content Management"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/sales/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Social Media Marketing",
@@ -281,7 +295,9 @@
             "Campaign Management"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/agentic-marketing/ai-marketing-agents/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Marketing Automation",
@@ -299,7 +315,9 @@
             "Lead Management"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/b2b-automation/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Mobile Messaging",
@@ -317,7 +335,9 @@
             "Mobile"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/engagement/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Digital Advertising",
@@ -335,7 +355,9 @@
             "Real-Time Data Activation"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Customer Segmentation",
@@ -353,7 +375,9 @@
             "Unified Customer Profile"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/engagement/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Content Management",
@@ -371,7 +395,9 @@
             "Email Marketing"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Journey Management",
@@ -389,12 +415,14 @@
             "Mobile Messaging"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/engagement/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Marketing Goals Agent",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Marketing%20Goals%20Agent&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "AI agent that works towards a stated marketing goal, proposing and adjusting activity to reach it.",
           "caps": [
             "Goal definition",
@@ -408,12 +436,14 @@
             "Agentforce"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/agentic-marketing/ai-marketing-agents/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Agentic Segmentation and Activation",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agentic%20Segmentation%20and%20Activation&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Builds audiences from business goals and activates them with AI. Salesforce expects beta of goal-based segmentation in February 2027.",
           "caps": [
             "Goal-based segmentation",
@@ -434,7 +464,7 @@
         {
           "name": "Campaign Agent",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Campaign%20Agent&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-22",
           "desc": "Marketing Cloud Next agent that plans, builds and runs goal-driven campaigns and adapts them to customer behaviour.",
           "caps": [
             "Campaign planning from goals",
@@ -455,7 +485,7 @@
         {
           "name": "Palmata",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Palmata&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-22",
           "desc": "Marketing Cloud tool showing how AI answers describe and recommend a brand, and where competitors win.",
           "caps": [
             "AI answer visibility",
@@ -499,7 +529,9 @@
             "Opportunity / Pipeline Mgmt"
           ],
           "doc": "https://www.salesforce.com/sales/",
-          "pricing": "https://www.salesforce.com/sales/pricing/"
+          "pricing": "https://www.salesforce.com/sales/pricing/",
+          "source": "https://www.salesforce.com/sales/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Opportunity / Pipeline Mgmt",
@@ -517,7 +549,9 @@
             "Account Management"
           ],
           "doc": "https://www.salesforce.com/sales/",
-          "pricing": "https://www.salesforce.com/sales/pricing/"
+          "pricing": "https://www.salesforce.com/sales/pricing/",
+          "source": "https://www.salesforce.com/sales/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Account Management",
@@ -535,7 +569,9 @@
             "Opportunity / Pipeline Mgmt"
           ],
           "doc": "https://www.salesforce.com/sales/",
-          "pricing": "https://www.salesforce.com/sales/pricing/"
+          "pricing": "https://www.salesforce.com/sales/pricing/",
+          "source": "https://www.salesforce.com/sales/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Contact Management",
@@ -553,7 +589,9 @@
             "Customer Interactions"
           ],
           "doc": "https://www.salesforce.com/sales/",
-          "pricing": "https://www.salesforce.com/sales/pricing/"
+          "pricing": "https://www.salesforce.com/sales/pricing/",
+          "source": "https://www.salesforce.com/sales/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Configure, Price, Quote",
@@ -572,7 +610,9 @@
           ],
           "former": "Salesforce CPQ",
           "doc": "https://www.salesforce.com/sales/revenue-lifecycle-management/",
-          "pricing": "https://www.salesforce.com/sales/revenue-lifecycle-management/pricing/"
+          "pricing": "https://www.salesforce.com/sales/revenue-lifecycle-management/pricing/",
+          "source": "https://www.salesforce.com/sales/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Social Network Integration",
@@ -608,7 +648,9 @@
             "Lead Management"
           ],
           "doc": "https://www.salesforce.com/sales/",
-          "pricing": "https://www.salesforce.com/sales/pricing/"
+          "pricing": "https://www.salesforce.com/sales/pricing/",
+          "source": "https://www.salesforce.com/sales/",
+          "verified": "2026-12-22"
         },
         {
           "name": "High Velocity Sales",
@@ -663,7 +705,9 @@
             "Geo Data Mapping"
           ],
           "doc": "https://www.salesforce.com/sales/",
-          "pricing": "https://www.salesforce.com/sales/pricing/"
+          "pricing": "https://www.salesforce.com/sales/pricing/",
+          "source": "https://www.salesforce.com/sales/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Forecasting",
@@ -681,12 +725,14 @@
             "Predictive Insight"
           ],
           "doc": "https://www.salesforce.com/sales/",
-          "pricing": "https://www.salesforce.com/sales/pricing/"
+          "pricing": "https://www.salesforce.com/sales/pricing/",
+          "source": "https://www.salesforce.com/sales/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Sales Workspace",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Sales%20Workspace&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "A single working view where sellers see priorities and act on them.",
           "caps": [
             "Prioritised tasks",
@@ -700,12 +746,14 @@
             "Agentforce Coworker"
           ],
           "doc": "https://www.salesforce.com/sales/",
-          "pricing": "https://www.salesforce.com/sales/pricing/"
+          "pricing": "https://www.salesforce.com/sales/pricing/",
+          "source": "https://www.salesforce.com/sales/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "AI Sales Development Agent",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=AI%20Sales%20Development%20Agent&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "AI agent that engages prospects, answers product questions, handles objections and books meetings.",
           "caps": [
             "Autonomous prospect outreach",
@@ -719,12 +767,14 @@
             "High Velocity Sales"
           ],
           "doc": "https://www.salesforce.com/sales/",
-          "pricing": "https://www.salesforce.com/sales/pricing/"
+          "pricing": "https://www.salesforce.com/sales/pricing/",
+          "source": "https://www.salesforce.com/sales/ai-sales-agent/outbound",
+          "verified": "2026-12-22"
         },
         {
           "name": "Revenue Management",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Revenue%20Management&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Pricing, quoting, contracting and billing across channels, marketed as Revenue Cloud.",
           "caps": [
             "Quote-to-cash",
@@ -769,7 +819,9 @@
             "Pricing and Promotions"
           ],
           "doc": "https://www.salesforce.com/commerce/",
-          "pricing": "https://www.salesforce.com/commerce/pricing/"
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/commerce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "B2C Commerce",
@@ -787,7 +839,9 @@
             "Cart and Checkout"
           ],
           "doc": "https://www.salesforce.com/commerce/",
-          "pricing": "https://www.salesforce.com/commerce/pricing/"
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/commerce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "D2C Commerce",
@@ -805,7 +859,9 @@
             "Storefront Management"
           ],
           "doc": "https://www.salesforce.com/commerce/",
-          "pricing": "https://www.salesforce.com/commerce/pricing/"
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/commerce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Storefront Management",
@@ -823,7 +879,9 @@
             "Search and Merchandising"
           ],
           "doc": "https://www.salesforce.com/commerce/",
-          "pricing": "https://www.salesforce.com/commerce/pricing/"
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/commerce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Product Catalogue Management",
@@ -895,7 +953,9 @@
             "Shipping Management"
           ],
           "doc": "https://www.salesforce.com/commerce/",
-          "pricing": "https://www.salesforce.com/commerce/pricing/"
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/commerce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Payments",
@@ -913,7 +973,9 @@
             "Order Management"
           ],
           "doc": "https://www.salesforce.com/commerce/",
-          "pricing": "https://www.salesforce.com/commerce/pricing/"
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/commerce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Order Management",
@@ -931,7 +993,9 @@
             "Shipping Management"
           ],
           "doc": "https://www.salesforce.com/commerce/",
-          "pricing": "https://www.salesforce.com/commerce/pricing/"
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/commerce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Omni-Channel Inventory",
@@ -949,7 +1013,9 @@
             "B2C Commerce"
           ],
           "doc": "https://www.salesforce.com/commerce/",
-          "pricing": "https://www.salesforce.com/commerce/pricing/"
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/commerce/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Shipping Management",
@@ -985,12 +1051,14 @@
             "Shopper Agent"
           ],
           "doc": "https://www.salesforce.com/commerce/",
-          "pricing": "https://www.salesforce.com/commerce/pricing/"
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/commerce/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Agentic Commerce Search",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agentic%20Commerce%20Search&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Lets shoppers discover and compare products through AI search and conversation.",
           "caps": [
             "Natural-language search",
@@ -1011,7 +1079,7 @@
         {
           "name": "Shopper Agent",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Shopper%20Agent&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Salesforce's shopper agent (Carter) that answers questions, compares products and summarises reviews.",
           "caps": [
             "Shopping questions and answers",
@@ -1055,7 +1123,9 @@
             "Knowledgebase"
           ],
           "doc": "https://www.salesforce.com/service/",
-          "pricing": "https://www.salesforce.com/service/pricing/"
+          "pricing": "https://www.salesforce.com/service/pricing/",
+          "source": "https://www.salesforce.com/service/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Phone Integration",
@@ -1073,7 +1143,9 @@
             "Agentforce Voice"
           ],
           "doc": "https://www.salesforce.com/service/",
-          "pricing": "https://www.salesforce.com/service/pricing/"
+          "pricing": "https://www.salesforce.com/service/pricing/",
+          "source": "https://www.salesforce.com/service/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Knowledgebase",
@@ -1091,7 +1163,9 @@
             "Tableau Knowledge"
           ],
           "doc": "https://www.salesforce.com/service/",
-          "pricing": "https://www.salesforce.com/service/pricing/"
+          "pricing": "https://www.salesforce.com/service/pricing/",
+          "source": "https://www.salesforce.com/service/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Live Website Chat",
@@ -1109,7 +1183,9 @@
             "Omni-Channel Routing"
           ],
           "doc": "https://www.salesforce.com/service/",
-          "pricing": "https://www.salesforce.com/service/pricing/"
+          "pricing": "https://www.salesforce.com/service/pricing/",
+          "source": "https://www.salesforce.com/service/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Social Networks Integration",
@@ -1145,7 +1221,9 @@
             "Agentforce Contact Center"
           ],
           "doc": "https://www.salesforce.com/service/",
-          "pricing": "https://www.salesforce.com/service/pricing/"
+          "pricing": "https://www.salesforce.com/service/pricing/",
+          "source": "https://www.salesforce.com/service/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Macro Automation",
@@ -1181,7 +1259,9 @@
             "Vehicle and Asset Management"
           ],
           "doc": "https://www.salesforce.com/service/",
-          "pricing": "https://www.salesforce.com/service/pricing/"
+          "pricing": "https://www.salesforce.com/service/pricing/",
+          "source": "https://www.salesforce.com/service/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Field Service",
@@ -1200,12 +1280,14 @@
           ],
           "former": "Field Service Lightning",
           "doc": "https://www.salesforce.com/service/field-service-management/",
-          "pricing": "https://www.salesforce.com/service/field-service-management/pricing/"
+          "pricing": "https://www.salesforce.com/service/field-service-management/pricing/",
+          "source": "https://www.salesforce.com/service/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Agentforce Contact Center",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agentforce%20Contact%20Center&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Contact centre capability combining channels, routing, AI agents and CRM data.",
           "caps": [
             "Call routing",
@@ -1219,12 +1301,14 @@
             "Agentforce Voice"
           ],
           "doc": "https://www.salesforce.com/service/contact-center/",
-          "pricing": "https://www.salesforce.com/service/contact-center/"
+          "pricing": "https://www.salesforce.com/service/contact-center/",
+          "source": "https://www.salesforce.com/service/contact-center/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Service Rep Assistant",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Service%20Rep%20Assistant&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "AI assistance that helps service representatives resolve cases.",
           "caps": [
             "Suggested replies",
@@ -1238,12 +1322,14 @@
             "Knowledgebase"
           ],
           "doc": "https://www.salesforce.com/service/",
-          "pricing": "https://www.salesforce.com/service/pricing/"
+          "pricing": "https://www.salesforce.com/service/pricing/",
+          "source": "https://www.salesforce.com/service/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "AI Customer Service Agent",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=AI%20Customer%20Service%20Agent&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "AI agent giving always-on support and resolving routine requests.",
           "caps": [
             "24/7 self-service",
@@ -1257,12 +1343,14 @@
             "Agentforce"
           ],
           "doc": "https://www.salesforce.com/service/",
-          "pricing": "https://www.salesforce.com/service/pricing/"
+          "pricing": "https://www.salesforce.com/service/pricing/",
+          "source": "https://www.salesforce.com/service/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Autonomous Scheduling with Voice",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Autonomous%20Scheduling%20with%20Voice&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "AI voice agent that books and changes appointments by phone.",
           "caps": [
             "Voice booking",
@@ -1304,7 +1392,9 @@
             "CMS"
           ],
           "former": "Community Cloud",
-          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+          "source": "https://www.salesforce.com/service/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Merchant Communities",
@@ -1393,7 +1483,9 @@
             "Content Management",
             "Knowledgebase"
           ],
-          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+          "source": "https://www.salesforce.com/commerce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Mass Collaboration (Slack)",
@@ -1416,7 +1508,7 @@
         {
           "name": "Slackbot",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Slackbot&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Slack's AI assistant that answers questions and helps complete work.",
           "caps": [
             "Ask questions of work content",
@@ -1437,7 +1529,7 @@
         {
           "name": "Slack Code",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Slack%20Code&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "AI coding assistance brought into Slack conversations.",
           "caps": [
             "Code tasks from a channel",
@@ -1456,7 +1548,7 @@
         {
           "name": "Slack Frontline",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Slack%20Frontline&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Slack experience aimed at frontline and deskless workers.",
           "caps": [
             "Mobile-first communication",
@@ -1503,7 +1595,9 @@
                 "Dealer Performance Management"
               ],
               "doc": "https://www.salesforce.com/automotive/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/automotive/",
+              "verified": "2026-12-22"
             },
             {
               "name": "Vehicle and Asset Management",
@@ -1521,7 +1615,9 @@
                 "Connected Assets"
               ],
               "doc": "https://www.salesforce.com/automotive/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/automotive/",
+              "verified": "2026-12-22"
             },
             {
               "name": "Stakeholder Management",
@@ -1575,7 +1671,9 @@
                 "Partner Management"
               ],
               "doc": "https://www.salesforce.com/automotive/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/automotive/",
+              "verified": "2026-12-22"
             }
           ]
         },
@@ -1616,7 +1714,9 @@
                 "Medication Management"
               ],
               "doc": "https://www.salesforce.com/healthcare/cloud/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/healthcare/cloud/",
+              "verified": "2026-12-22"
             },
             {
               "name": "Therapy Management",
@@ -1652,12 +1752,14 @@
                 "Care Coordination"
               ],
               "doc": "https://www.salesforce.com/healthcare/cloud/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/healthcare/cloud/",
+              "verified": "2026-12-22"
             },
             {
               "name": "Life Sciences Visit Logging",
               "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Health%20Life%20Sciences%20Visit%20Logging&t=allResultsTab",
-              "new": true,
+              "new": "2026-12-06",
               "desc": "Records field representatives' visits with healthcare professionals.",
               "caps": [
                 "Fast visit capture",
@@ -1694,7 +1796,9 @@
                 "Engagement"
               ],
               "doc": "https://www.salesforce.com/financial-services/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/financial-services/",
+              "verified": "2026-12-22"
             },
             {
               "name": "Insurance",
@@ -1712,12 +1816,14 @@
                 "Business Rules Engine"
               ],
               "doc": "https://www.salesforce.com/financial-services/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/financial-services/",
+              "verified": "2026-12-22"
             },
             {
               "name": "Claims Service (FNOL)",
               "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Financial%20Services%20Claims%20Service%20%28FNOL%29&t=allResultsTab",
-              "new": true,
+              "new": "2026-12-06",
               "desc": "Captures first notice of loss and starts the claim.",
               "caps": [
                 "Guided claim intake",
@@ -1749,7 +1855,9 @@
                 "Engagement"
               ],
               "doc": "https://www.salesforce.com/financial-services/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/financial-services/",
+              "verified": "2026-12-22"
             }
           ]
         },
@@ -1772,7 +1880,9 @@
                 "Outcome Management"
               ],
               "doc": "https://www.salesforce.com/nonprofit/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/nonprofit/",
+              "verified": "2026-12-22"
             },
             {
               "name": "Program Management",
@@ -1790,7 +1900,9 @@
                 "Benefit Management"
               ],
               "doc": "https://www.salesforce.com/nonprofit/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/nonprofit/",
+              "verified": "2026-12-22"
             },
             {
               "name": "Outcome Management",
@@ -1890,7 +2002,7 @@
             {
               "name": "Missionforce Foundry",
               "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Missionforce%20Foundry&t=allResultsTab",
-              "new": true,
+              "new": "2026-12-22",
               "desc": "Sovereign platform for government and regulated organisations to build apps, agents and their own models.",
               "caps": [
                 "Own model training",
@@ -2073,7 +2185,9 @@
                 "Intelligent Context"
               ],
               "doc": "https://www.salesforce.com/industries/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/healthcare/cloud/",
+              "verified": "2026-12-22"
             },
             {
               "name": "Intelligent Form Reader",
@@ -2212,7 +2326,9 @@
             "AI Accelerator",
             "Sales AI"
           ],
-          "pricing": "https://www.salesforce.com/agentforce/pricing/"
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/data/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Analytics and Reporting",
@@ -2247,7 +2363,9 @@
             "AI Sales Development Agent"
           ],
           "former": "Sales Cloud Einstein",
-          "pricing": "https://www.salesforce.com/agentforce/pricing/"
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Service AI",
@@ -2265,7 +2383,9 @@
             "Omni-Channel Routing"
           ],
           "former": "Service Cloud Einstein",
-          "pricing": "https://www.salesforce.com/agentforce/pricing/"
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Marketing AI",
@@ -2283,7 +2403,9 @@
             "Email Marketing"
           ],
           "former": "Marketing Cloud Einstein",
-          "pricing": "https://www.salesforce.com/agentforce/pricing/"
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Community AI",
@@ -2318,12 +2440,14 @@
             "Shopper Agent"
           ],
           "former": "Commerce Cloud Einstein",
-          "pricing": "https://www.salesforce.com/agentforce/pricing/"
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Job-Ready Agents",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Job-Ready%20Agents&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Purpose-built agents for roles such as sales, service and HR with prebuilt actions.",
           "caps": [
             "Job-specific subagents",
@@ -2336,12 +2460,14 @@
             "Agentforce",
             "AI Skills"
           ],
-          "pricing": "https://www.salesforce.com/agentforce/pricing/"
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Long-Horizon Agents",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Long-Horizon%20Agents&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Agents that pursue goals over days and weeks with human oversight.",
           "caps": [
             "Retained context",
@@ -2362,7 +2488,7 @@
         {
           "name": "Multi-Agent Orchestration",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Multi-Agent%20Orchestration&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Coordinates specialised agents to work as a team.",
           "caps": [
             "Task delegation",
@@ -2383,7 +2509,7 @@
         {
           "name": "Koa CRM Reasoning Model",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Koa%20CRM%20Reasoning%20Model&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Salesforce's first CRM reasoning model, built on NVIDIA Nemotron. In pilot, with general availability expected in winter 2026 for US regions.",
           "caps": [
             "CRM-specific reasoning",
@@ -2403,7 +2529,7 @@
         {
           "name": "AI Skills",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=AI%20Skills&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Reusable capabilities that AI teammates such as Coworker can apply.",
           "caps": [
             "Skill creation",
@@ -2424,7 +2550,7 @@
         {
           "name": "Prompt Builder",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Prompt%20Builder&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Creates and manages reusable prompt templates grounded in CRM data.",
           "caps": [
             "Prompt templates",
@@ -2437,12 +2563,14 @@
             "AI Skills",
             "Agentforce"
           ],
-          "pricing": "https://www.salesforce.com/agentforce/pricing/"
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Agent Optimizer",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agent%20Optimizer&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Analyses agent performance and recommends tuning.",
           "caps": [
             "Bottleneck detection",
@@ -2463,7 +2591,7 @@
         {
           "name": "Agent Observability and Testing",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agent%20Observability%20and%20Testing&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Tests agents before release and monitors them afterwards.",
           "caps": [
             "Test cases at scale",
@@ -2484,7 +2612,7 @@
         {
           "name": "Agentforce Voice",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agentforce%20Voice&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Lets Agentforce agents hold spoken conversations.",
           "caps": [
             "Natural voice conversations",
@@ -2505,7 +2633,7 @@
         {
           "name": "Agent Script",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agent%20Script&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "A way to define agent behaviour with precise control for reliable results.",
           "caps": [
             "Deterministic steps",
@@ -2526,7 +2654,7 @@
         {
           "name": "Agent Identity",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agent%20Identity&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-22",
           "desc": "Gives each AI agent its own identity with scoped access.",
           "caps": [
             "Per-agent identity",
@@ -2546,7 +2674,7 @@
         {
           "name": "Agent Memory",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agent%20Memory&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-22",
           "desc": "Shared, governed memory on Data 360 so agents retain facts and learnings.",
           "caps": [
             "Persistent memory",
@@ -2566,7 +2694,7 @@
         {
           "name": "Intelligent Context",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Intelligent%20Context&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-22",
           "desc": "Data 360 capability that prepares unstructured content so agents can use it.",
           "caps": [
             "Document processing",
@@ -2586,7 +2714,7 @@
         {
           "name": "Context Assembly",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Context%20Assembly&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-22",
           "desc": "Part of Agent Memory that gathers only the data, knowledge and memory a task needs.",
           "caps": [
             "Task-specific context",
@@ -2606,7 +2734,7 @@
         {
           "name": "Agent Tracing",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agent%20Tracing&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-22",
           "desc": "Beta feature showing the individual tool calls an agent makes.",
           "caps": [
             "Step-by-step trace",
@@ -2636,7 +2764,7 @@
         {
           "name": "Claudeforce (Salesforce in Claude)",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Claudeforce%20%28Salesforce%20in%20Claude%29&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Brings live Salesforce data and prebuilt skills into Claude.",
           "caps": [
             "CRM work from Claude",
@@ -2656,7 +2784,7 @@
         {
           "name": "Salesforce Skills for Claude",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Salesforce%20Skills%20for%20Claude&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Prebuilt Salesforce skills that run in Claude.",
           "caps": [
             "Sales tasks",
@@ -2674,7 +2802,7 @@
         {
           "name": "Slackforce (Salesforce in Slack)",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Slackforce%20%28Salesforce%20in%20Slack%29&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Salesforce data, apps and agents used directly in Slack.",
           "caps": [
             "Records in conversations",
@@ -2693,7 +2821,7 @@
         {
           "name": "Agentforce Coworker",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agentforce%20Coworker&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "AI teammate inside Salesforce that knows the business context.",
           "caps": [
             "Ask and act from search",
@@ -2713,7 +2841,7 @@
         {
           "name": "Headless Toolkit (MCP, API, CLI)",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Headless%20Toolkit%20%28MCP%2C%20API%2C%20CLI%29&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Lets third-party agents, apps and custom interfaces use Salesforce without its standard UI.",
           "caps": [
             "Salesforce MCP Server",
@@ -2735,7 +2863,7 @@
         {
           "name": "Headless Experience Layer",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Headless%20Experience%20Layer&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Embeds interactive Salesforce experiences in AI apps.",
           "caps": [
             "Interactive widgets",
@@ -2755,7 +2883,7 @@
         {
           "name": "ChatGPTforce (Salesforce in ChatGPT)",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=ChatGPTforce%20%28Salesforce%20in%20ChatGPT%29&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-22",
           "desc": "Salesforce and OpenAI integration bringing Salesforce into ChatGPT through a plugin.",
           "caps": [
             "CRM data and actions in ChatGPT",
@@ -2775,7 +2903,7 @@
         {
           "name": "Geminiforce (Salesforce in Gemini)",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Geminiforce%20%28Salesforce%20in%20Gemini%29&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-22",
           "desc": "Connects Salesforce, Slack and Tableau to Google's Gemini. The Salesforce plugin is in beta.",
           "caps": [
             "CRM work from Gemini",
@@ -2795,7 +2923,7 @@
         {
           "name": "Copilotforce (Salesforce in Microsoft Copilot)",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Copilotforce%20%28Salesforce%20in%20Microsoft%20Copilot%29&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-22",
           "desc": "Brings Salesforce into Microsoft Copilot and Teams. Salesforce in Copilot is in public preview.",
           "caps": [
             "CRM work from Copilot",
@@ -2825,7 +2953,7 @@
         {
           "name": "Data Ingestion and Zero Copy",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Data%20Ingestion%20and%20Zero%20Copy&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Brings data into Data 360, or queries it where it lives.",
           "caps": [
             "Prebuilt connectors",
@@ -2839,12 +2967,14 @@
             "Large Scale Ingestion"
           ],
           "doc": "https://www.salesforce.com/data/",
-          "pricing": "https://www.salesforce.com/data/pricing/"
+          "pricing": "https://www.salesforce.com/data/pricing/",
+          "source": "https://www.salesforce.com/data/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Data Harmonisation",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Data%20Harmonisation&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Maps data from different sources to a common model.",
           "caps": [
             "Data mapping",
@@ -2858,12 +2988,14 @@
             "FHIR Clinical Data Model"
           ],
           "doc": "https://www.salesforce.com/data/",
-          "pricing": "https://www.salesforce.com/data/pricing/"
+          "pricing": "https://www.salesforce.com/data/pricing/",
+          "source": "https://www.salesforce.com/data/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Identity Resolution",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Identity%20Resolution&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Matches records that refer to the same person or organisation.",
           "caps": [
             "Match rules",
@@ -2877,12 +3009,14 @@
             "Data Harmonisation"
           ],
           "doc": "https://www.salesforce.com/data/",
-          "pricing": "https://www.salesforce.com/data/pricing/"
+          "pricing": "https://www.salesforce.com/data/pricing/",
+          "source": "https://www.salesforce.com/data/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Unified Customer Profile",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Unified%20Customer%20Profile&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "A single profile assembled from all connected sources.",
           "caps": [
             "360-degree view",
@@ -2896,12 +3030,14 @@
             "Customer Segmentation"
           ],
           "doc": "https://www.salesforce.com/data/",
-          "pricing": "https://www.salesforce.com/data/pricing/"
+          "pricing": "https://www.salesforce.com/data/pricing/",
+          "source": "https://www.salesforce.com/data/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Calculated Insights",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Calculated%20Insights&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Defines metrics computed across Data 360 data.",
           "caps": [
             "Lifetime value and scores",
@@ -2920,7 +3056,7 @@
         {
           "name": "Real-Time Data Activation",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Real-Time%20Data%20Activation&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Acts on data as it arrives and sends it to other systems.",
           "caps": [
             "Real-time triggers",
@@ -2934,12 +3070,14 @@
             "Personalisation and Recommendations"
           ],
           "doc": "https://www.salesforce.com/data/",
-          "pricing": "https://www.salesforce.com/data/pricing/"
+          "pricing": "https://www.salesforce.com/data/pricing/",
+          "source": "https://www.salesforce.com/data/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Unstructured Data and Vector Search",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Unstructured%20Data%20and%20Vector%20Search&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Indexes documents and other unstructured content for AI retrieval.",
           "caps": [
             "Vector and hybrid search",
@@ -2958,7 +3096,7 @@
         {
           "name": "Data Governance",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Data%20Governance&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Controls who can access and use data.",
           "caps": [
             "Classification and tagging",
@@ -2972,12 +3110,14 @@
             "Salesforce Catalog"
           ],
           "doc": "https://www.salesforce.com/data/",
-          "pricing": "https://www.salesforce.com/data/pricing/"
+          "pricing": "https://www.salesforce.com/data/pricing/",
+          "source": "https://www.salesforce.com/data/governance/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Data 360 MCP Server",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Data%20360%20MCP%20Server&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Exposes Data 360 to AI tools through the Model Context Protocol.",
           "caps": [
             "Data access for agents",
@@ -2996,7 +3136,7 @@
         {
           "name": "Informatica Data Management",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Informatica%20Data%20Management&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Enterprise data management from Informatica, now part of Salesforce.",
           "caps": [
             "Data integration",
@@ -3017,7 +3157,7 @@
         {
           "name": "Headless Data Management",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Headless%20Data%20Management&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-22",
           "desc": "Informatica data management that agents and developers can drive without its UI.",
           "caps": [
             "Agentic data workflows",
@@ -3037,7 +3177,7 @@
         {
           "name": "Salesforce Catalog",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Salesforce%20Catalog&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-22",
           "desc": "Data 360 catalogue that helps people and agents find and understand business data.",
           "caps": [
             "Data discovery",
@@ -3117,7 +3257,9 @@
             "Campaign Management"
           ],
           "doc": "https://www.salesforce.com/analytics/",
-          "pricing": "https://www.salesforce.com/analytics/pricing/"
+          "pricing": "https://www.salesforce.com/analytics/pricing/",
+          "source": "https://www.salesforce.com/analytics/tableau-next/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Security and Auditing Analytics",
@@ -3171,7 +3313,9 @@
             "Reporting and Analytics"
           ],
           "doc": "https://www.salesforce.com/analytics/",
-          "pricing": "https://www.salesforce.com/analytics/pricing/"
+          "pricing": "https://www.salesforce.com/analytics/pricing/",
+          "source": "https://www.salesforce.com/analytics/tableau-next/",
+          "verified": "2026-12-22"
         },
         {
           "name": "ISV Performance Analytics",
@@ -3212,7 +3356,7 @@
         {
           "name": "Tableau Next",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Tableau%20Next&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Salesforce's agentic analytics platform built on Data 360.",
           "caps": [
             "Semantic layer",
@@ -3233,7 +3377,7 @@
         {
           "name": "Tableau MCP",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Tableau%20MCP&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Server that lets AI tools query Tableau content through MCP.",
           "caps": [
             "Self-hosted server",
@@ -3254,7 +3398,7 @@
         {
           "name": "Tableau Knowledge",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Tableau%20Knowledge&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Adds business meaning to Tableau numbers with unified definitions and documentation.",
           "caps": [
             "Metric definitions",
@@ -3296,7 +3440,9 @@
           "related": [
             "Configure, Price, Quote",
             "ISV / App Packaging"
-          ]
+          ],
+          "source": "https://www.salesforce.com/sales/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Marketing Apps",
@@ -3573,7 +3719,9 @@
           "related": [
             "Dreamforce Annual Salesforce Event",
             "Local User Communities"
-          ]
+          ],
+          "source": "https://www.salesforce.com/life-sciences/cloud/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Dreamforce Annual Salesforce Event",
@@ -3624,7 +3772,9 @@
           "related": [
             "Trailhead",
             "Community Support"
-          ]
+          ],
+          "source": "https://www.salesforce.com/sales/",
+          "verified": "2026-12-22"
         },
         {
           "name": "MyTrailhead Corporate Training",
@@ -3672,7 +3822,9 @@
           "related": [
             "Community Conferences",
             "Community Support"
-          ]
+          ],
+          "source": "https://www.salesforce.com/nonprofit/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Trailblazer User Community",
@@ -3688,7 +3840,9 @@
           "related": [
             "Community Support",
             "User Community"
-          ]
+          ],
+          "source": "https://www.salesforce.com/services/success-plans/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Community Conferences",
@@ -3750,7 +3904,9 @@
             "Headless Toolkit (MCP, API, CLI)"
           ],
           "doc": "https://www.salesforce.com/platform/",
-          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/",
+          "source": "https://www.salesforce.com/platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Auditing and Logging",
@@ -3768,7 +3924,9 @@
             "Security"
           ],
           "doc": "https://www.salesforce.com/platform/shield/",
-          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+          "source": "https://www.salesforce.com/platform/security-privacy-compliance-platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Availability and Scalability",
@@ -3894,7 +4052,9 @@
             "Disaster Recovery"
           ],
           "doc": "https://www.salesforce.com/platform/",
-          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/",
+          "source": "https://www.salesforce.com/platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Disaster Recovery",
@@ -3948,7 +4108,9 @@
             "SaaS Integration"
           ],
           "doc": "https://www.salesforce.com/platform/",
-          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/",
+          "source": "https://www.salesforce.com/mulesoft/anypoint-platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "ISV / App Packaging",
@@ -4020,7 +4182,9 @@
             "Data Governance"
           ],
           "doc": "https://www.salesforce.com/platform/",
-          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/",
+          "source": "https://www.salesforce.com/platform/security-privacy-compliance-platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Salesforce to Salesforce",
@@ -4074,7 +4238,9 @@
             "Security Mesh"
           ],
           "doc": "https://www.salesforce.com/platform/security-privacy-compliance-platform/",
-          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/",
+          "source": "https://www.salesforce.com/platform/security-privacy-compliance-platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Single Sign On",
@@ -4128,12 +4294,14 @@
             "Click Config / Development"
           ],
           "doc": "https://www.salesforce.com/platform/",
-          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/",
+          "source": "https://www.salesforce.com/mulesoft/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Agentforce Vibes",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agentforce%20Vibes&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "AI-assisted development tool for building on Salesforce.",
           "caps": [
             "Natural-language coding",
@@ -4148,12 +4316,14 @@
           ],
           "former": "Agentforce for Developers",
           "doc": "https://www.salesforce.com/platform/",
-          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/",
+          "source": "https://www.salesforce.com/platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Setup with Agentforce",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Setup%20with%20Agentforce&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "AI assistance for administrators in Setup.",
           "caps": [
             "Natural-language configuration",
@@ -4172,7 +4342,7 @@
         {
           "name": "Backup and Recover",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Backup%20and%20Recover&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Salesforce's product for backing up and restoring org data.",
           "caps": [
             "Automated backups",
@@ -4194,7 +4364,7 @@
         {
           "name": "Security Mesh",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Security%20Mesh&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Coordinates security signals across Salesforce and connected security tools.",
           "caps": [
             "Shared threat visibility",
@@ -4290,7 +4460,9 @@
             "Business Automation"
           ],
           "doc": "https://www.salesforce.com/mulesoft/",
-          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/",
+          "source": "https://www.salesforce.com/mulesoft/",
+          "verified": "2026-12-22"
         },
         {
           "name": "App Network Visualisation",
@@ -4344,12 +4516,14 @@
             "Integration"
           ],
           "doc": "https://www.salesforce.com/mulesoft/",
-          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/",
+          "source": "https://www.salesforce.com/mulesoft/anypoint-platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "API Security",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=API%20Security&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Protects APIs from misuse.",
           "caps": [
             "Authentication policies",
@@ -4363,7 +4537,9 @@
             "Security"
           ],
           "doc": "https://www.salesforce.com/mulesoft/",
-          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/",
+          "source": "https://www.salesforce.com/mulesoft/anypoint-platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Reporting and Analytics",
@@ -4386,7 +4562,7 @@
         {
           "name": "API Management",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=API%20Management&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Publishes, governs and monitors APIs.",
           "caps": [
             "API catalogue",
@@ -4400,7 +4576,9 @@
             "Sharing and Discovery APIs"
           ],
           "doc": "https://www.salesforce.com/mulesoft/anypoint-platform/",
-          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/",
+          "source": "https://www.salesforce.com/mulesoft/anypoint-platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Omni-Channel",
@@ -4454,7 +4632,9 @@
             "Systems Integration Agent"
           ],
           "doc": "https://www.salesforce.com/mulesoft/",
-          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/",
+          "source": "https://www.salesforce.com/mulesoft/",
+          "verified": "2026-12-22"
         },
         {
           "name": "SaaS Integration",
@@ -4490,12 +4670,14 @@
             "App Network Visualisation"
           ],
           "doc": "https://www.salesforce.com/mulesoft/",
-          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/",
+          "source": "https://www.salesforce.com/mulesoft/anypoint-platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "MCP Servers",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=MCP%20Servers&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Exposes APIs and systems to AI agents through the Model Context Protocol.",
           "caps": [
             "APIs as agent tools",
@@ -4514,7 +4696,7 @@
         {
           "name": "Third-Party Agent Orchestration (A2A)",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Third-Party%20Agent%20Orchestration%20%28A2A%29&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "Coordinates agents from other vendors using the Agent2Agent protocol.",
           "caps": [
             "Cross-vendor agent collaboration",
@@ -4528,12 +4710,14 @@
             "Agent Fabric"
           ],
           "doc": "https://www.salesforce.com/mulesoft/",
-          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/",
+          "source": "https://www.salesforce.com/agentforce/multi-agent-orchestration/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Systems Integration Agent",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Systems%20Integration%20Agent&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-06",
           "desc": "MuleSoft agent (Bridget) that performs tasks in applications that lack APIs.",
           "caps": [
             "Works through application screens",
@@ -4552,7 +4736,7 @@
         {
           "name": "Agent Fabric",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agent%20Fabric&t=allResultsTab",
-          "new": true,
+          "new": "2026-12-22",
           "desc": "MuleSoft control plane to manage and govern every agent, wherever it was built.",
           "caps": [
             "Agent registry",

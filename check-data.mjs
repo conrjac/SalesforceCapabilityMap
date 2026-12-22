@@ -7,6 +7,7 @@ const icons = readFileSync(new URL('icons.svg', import.meta.url), 'utf8');
 const index = readFileSync(new URL('index.html', import.meta.url), 'utf8');
 assert.ok(updated, 'updated is missing');
 const seen = new Map();
+const slugs = new Set();
 for (const s of sections) {
   assert.match(s.id, /^[a-z0-9]+$/, `bad section id ${s.id}`);
   // section ids become element ids, so they must not clash with the ones in index.html
@@ -28,12 +29,16 @@ for (const s of sections) {
     assert.match(i.url, /^https:\/\//, `${i.name} needs an https url`);
     assert.ok(i.desc, `${i.name} needs a desc`);
     assert.ok(Array.isArray(i.caps) && i.caps.length && i.caps.every(Boolean), `${i.name} needs caps`);
+    if (i.new) assert.match(i.new, /^\d{4}-\d{2}-\d{2}$/, `${i.name}: new must be the date the badge was added`);
     assert.ok(i.status && i.use, `${i.name} needs a status and a use`);
     for (const f of ['doc', 'pricing', 'source']) if (i[f]) assert.match(i[f], /^https:\/\//, `${i.name} ${f} needs https`);
     assert.equal(!!i.source, !!i.verified, `${i.name} needs source and verified together`);
     const key = i.name.toLowerCase();
     assert.ok(!seen.has(key), `"${i.name}" is in both ${seen.get(key)} and ${i.where}`);
     seen.set(key, i.where);
+    const slug = key.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    assert.ok(!slugs.has(slug), `${i.name} has the same card link as another item`);
+    slugs.add(slug);
   }
 }
 for (const i of sections.flatMap((s) => (s.groups ?? [s]).flatMap((g) => g.items)))

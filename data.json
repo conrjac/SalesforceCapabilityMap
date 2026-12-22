@@ -112,6 +112,16 @@
           "name": "Agentic Segmentation and Activation",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agentic%20Segmentation%20and%20Activation&t=allResultsTab",
           "new": true
+        },
+        {
+          "name": "Campaign Agent",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Campaign%20Agent&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "Palmata",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Palmata&t=allResultsTab",
+          "new": true
         }
       ]
     },
@@ -491,6 +501,11 @@
             {
               "name": "Inspection Management",
               "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Government%20Inspection%20Management&t=allResultsTab"
+            },
+            {
+              "name": "Missionforce Foundry",
+              "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Missionforce%20Foundry&t=allResultsTab",
+              "new": true
             }
           ]
         },
@@ -646,6 +661,31 @@
           "name": "Agent Script",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agent%20Script&t=allResultsTab",
           "new": true
+        },
+        {
+          "name": "Agent Identity",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agent%20Identity&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "Agent Memory",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agent%20Memory&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "Intelligent Context",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Intelligent%20Context&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "Context Assembly",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Context%20Assembly&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "Agent Tracing",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agent%20Tracing&t=allResultsTab",
+          "new": true
         }
       ]
     },
@@ -678,13 +718,28 @@
           "new": true
         },
         {
-          "name": "Headless 360 (MCP, API, CLI)",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Headless%20360%20%28MCP%2C%20API%2C%20CLI%29&t=allResultsTab",
+          "name": "Headless Toolkit (MCP, API, CLI)",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Headless%20Toolkit%20%28MCP%2C%20API%2C%20CLI%29&t=allResultsTab",
           "new": true
         },
         {
           "name": "Headless Experience Layer",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Headless%20Experience%20Layer&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "ChatGPTforce (Salesforce in ChatGPT)",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=ChatGPTforce%20%28Salesforce%20in%20ChatGPT%29&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "Geminiforce (Salesforce in Gemini)",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Geminiforce%20%28Salesforce%20in%20Gemini%29&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "Copilotforce (Salesforce in Microsoft Copilot)",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Copilotforce%20%28Salesforce%20in%20Microsoft%20Copilot%29&t=allResultsTab",
           "new": true
         }
       ]
@@ -748,8 +803,13 @@
           "new": true
         },
         {
-          "name": "Informatica Headless",
-          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Informatica%20Headless&t=allResultsTab",
+          "name": "Headless Data Management",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Headless%20Data%20Management&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "Salesforce Catalog",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Salesforce%20Catalog&t=allResultsTab",
           "new": true
         }
       ]
@@ -1136,6 +1196,11 @@
         {
           "name": "Systems Integration Agent",
           "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Systems%20Integration%20Agent&t=allResultsTab",
+          "new": true
+        },
+        {
+          "name": "Agent Fabric",
+          "url": "https://help.salesforce.com/s/search-result?language=en_US#q=Agent%20Fabric&t=allResultsTab",
           "new": true
         }
       ]

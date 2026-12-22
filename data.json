@@ -41,7 +41,9 @@
             "Mobile Messaging",
             "Mobile Applications"
           ],
-          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+          "source": "https://www.salesforce.com/sales/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Email Integration",
@@ -58,7 +60,9 @@
             "Email",
             "Case and Incident Mgmt"
           ],
-          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+          "source": "https://www.salesforce.com/sales/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Telephony Call Centre",
@@ -75,7 +79,9 @@
             "Phone Integration",
             "Agentforce Contact Center"
           ],
-          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+          "source": "https://www.salesforce.com/service/contact-center/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Social Media",
@@ -137,7 +143,9 @@
             "Campaign Management"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/b2b-automation/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Website Integration",
@@ -173,7 +181,9 @@
             "Journey Management"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/b2b-automation/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Campaign Management",
@@ -191,7 +201,9 @@
             "Marketing Analytics"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/agentic-marketing/ai-marketing-agents/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Campaign Testing",
@@ -227,7 +239,9 @@
             "Content Management"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/sales/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Social Media Marketing",
@@ -281,7 +295,9 @@
             "Campaign Management"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/agentic-marketing/ai-marketing-agents/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Marketing Automation",
@@ -299,7 +315,9 @@
             "Lead Management"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/b2b-automation/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Mobile Messaging",
@@ -317,7 +335,9 @@
             "Mobile"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/engagement/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Digital Advertising",
@@ -335,7 +355,9 @@
             "Real-Time Data Activation"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Customer Segmentation",
@@ -353,7 +375,9 @@
             "Unified Customer Profile"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/engagement/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Content Management",
@@ -371,7 +395,9 @@
             "Email Marketing"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Journey Management",
@@ -389,7 +415,9 @@
             "Mobile Messaging"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/engagement/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Marketing Goals Agent",
@@ -408,7 +436,9 @@
             "Agentforce"
           ],
           "doc": "https://www.salesforce.com/marketing/",
-          "pricing": "https://www.salesforce.com/marketing/pricing/"
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/marketing/agentic-marketing/ai-marketing-agents/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Agentic Segmentation and Activation",
@@ -499,7 +529,9 @@
             "Opportunity / Pipeline Mgmt"
           ],
           "doc": "https://www.salesforce.com/sales/",
-          "pricing": "https://www.salesforce.com/sales/pricing/"
+          "pricing": "https://www.salesforce.com/sales/pricing/",
+          "source": "https://www.salesforce.com/sales/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Opportunity / Pipeline Mgmt",
@@ -517,7 +549,9 @@
             "Account Management"
           ],
           "doc": "https://www.salesforce.com/sales/",
-          "pricing": "https://www.salesforce.com/sales/pricing/"
+          "pricing": "https://www.salesforce.com/sales/pricing/",
+          "source": "https://www.salesforce.com/sales/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Account Management",
@@ -535,7 +569,9 @@
             "Opportunity / Pipeline Mgmt"
           ],
           "doc": "https://www.salesforce.com/sales/",
-          "pricing": "https://www.salesforce.com/sales/pricing/"
+          "pricing": "https://www.salesforce.com/sales/pricing/",
+          "source": "https://www.salesforce.com/sales/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Contact Management",
@@ -553,7 +589,9 @@
             "Customer Interactions"
           ],
           "doc": "https://www.salesforce.com/sales/",
-          "pricing": "https://www.salesforce.com/sales/pricing/"
+          "pricing": "https://www.salesforce.com/sales/pricing/",
+          "source": "https://www.salesforce.com/sales/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Configure, Price, Quote",
@@ -572,7 +610,9 @@
           ],
           "former": "Salesforce CPQ",
           "doc": "https://www.salesforce.com/sales/revenue-lifecycle-management/",
-          "pricing": "https://www.salesforce.com/sales/revenue-lifecycle-management/pricing/"
+          "pricing": "https://www.salesforce.com/sales/revenue-lifecycle-management/pricing/",
+          "source": "https://www.salesforce.com/sales/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Social Network Integration",
@@ -608,7 +648,9 @@
             "Lead Management"
           ],
           "doc": "https://www.salesforce.com/sales/",
-          "pricing": "https://www.salesforce.com/sales/pricing/"
+          "pricing": "https://www.salesforce.com/sales/pricing/",
+          "source": "https://www.salesforce.com/sales/",
+          "verified": "2026-12-22"
         },
         {
           "name": "High Velocity Sales",
@@ -663,7 +705,9 @@
             "Geo Data Mapping"
           ],
           "doc": "https://www.salesforce.com/sales/",
-          "pricing": "https://www.salesforce.com/sales/pricing/"
+          "pricing": "https://www.salesforce.com/sales/pricing/",
+          "source": "https://www.salesforce.com/sales/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Forecasting",
@@ -681,7 +725,9 @@
             "Predictive Insight"
           ],
           "doc": "https://www.salesforce.com/sales/",
-          "pricing": "https://www.salesforce.com/sales/pricing/"
+          "pricing": "https://www.salesforce.com/sales/pricing/",
+          "source": "https://www.salesforce.com/sales/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Sales Workspace",
@@ -700,7 +746,9 @@
             "Agentforce Coworker"
           ],
           "doc": "https://www.salesforce.com/sales/",
-          "pricing": "https://www.salesforce.com/sales/pricing/"
+          "pricing": "https://www.salesforce.com/sales/pricing/",
+          "source": "https://www.salesforce.com/sales/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "AI Sales Development Agent",
@@ -719,7 +767,9 @@
             "High Velocity Sales"
           ],
           "doc": "https://www.salesforce.com/sales/",
-          "pricing": "https://www.salesforce.com/sales/pricing/"
+          "pricing": "https://www.salesforce.com/sales/pricing/",
+          "source": "https://www.salesforce.com/sales/ai-sales-agent/outbound",
+          "verified": "2026-12-22"
         },
         {
           "name": "Revenue Management",
@@ -769,7 +819,9 @@
             "Pricing and Promotions"
           ],
           "doc": "https://www.salesforce.com/commerce/",
-          "pricing": "https://www.salesforce.com/commerce/pricing/"
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/commerce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "B2C Commerce",
@@ -787,7 +839,9 @@
             "Cart and Checkout"
           ],
           "doc": "https://www.salesforce.com/commerce/",
-          "pricing": "https://www.salesforce.com/commerce/pricing/"
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/commerce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "D2C Commerce",
@@ -805,7 +859,9 @@
             "Storefront Management"
           ],
           "doc": "https://www.salesforce.com/commerce/",
-          "pricing": "https://www.salesforce.com/commerce/pricing/"
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/commerce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Storefront Management",
@@ -823,7 +879,9 @@
             "Search and Merchandising"
           ],
           "doc": "https://www.salesforce.com/commerce/",
-          "pricing": "https://www.salesforce.com/commerce/pricing/"
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/commerce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Product Catalogue Management",
@@ -895,7 +953,9 @@
             "Shipping Management"
           ],
           "doc": "https://www.salesforce.com/commerce/",
-          "pricing": "https://www.salesforce.com/commerce/pricing/"
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/commerce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Payments",
@@ -913,7 +973,9 @@
             "Order Management"
           ],
           "doc": "https://www.salesforce.com/commerce/",
-          "pricing": "https://www.salesforce.com/commerce/pricing/"
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/commerce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Order Management",
@@ -931,7 +993,9 @@
             "Shipping Management"
           ],
           "doc": "https://www.salesforce.com/commerce/",
-          "pricing": "https://www.salesforce.com/commerce/pricing/"
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/commerce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Omni-Channel Inventory",
@@ -949,7 +1013,9 @@
             "B2C Commerce"
           ],
           "doc": "https://www.salesforce.com/commerce/",
-          "pricing": "https://www.salesforce.com/commerce/pricing/"
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/commerce/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Shipping Management",
@@ -985,7 +1051,9 @@
             "Shopper Agent"
           ],
           "doc": "https://www.salesforce.com/commerce/",
-          "pricing": "https://www.salesforce.com/commerce/pricing/"
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/commerce/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Agentic Commerce Search",
@@ -1055,7 +1123,9 @@
             "Knowledgebase"
           ],
           "doc": "https://www.salesforce.com/service/",
-          "pricing": "https://www.salesforce.com/service/pricing/"
+          "pricing": "https://www.salesforce.com/service/pricing/",
+          "source": "https://www.salesforce.com/service/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Phone Integration",
@@ -1073,7 +1143,9 @@
             "Agentforce Voice"
           ],
           "doc": "https://www.salesforce.com/service/",
-          "pricing": "https://www.salesforce.com/service/pricing/"
+          "pricing": "https://www.salesforce.com/service/pricing/",
+          "source": "https://www.salesforce.com/service/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Knowledgebase",
@@ -1091,7 +1163,9 @@
             "Tableau Knowledge"
           ],
           "doc": "https://www.salesforce.com/service/",
-          "pricing": "https://www.salesforce.com/service/pricing/"
+          "pricing": "https://www.salesforce.com/service/pricing/",
+          "source": "https://www.salesforce.com/service/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Live Website Chat",
@@ -1109,7 +1183,9 @@
             "Omni-Channel Routing"
           ],
           "doc": "https://www.salesforce.com/service/",
-          "pricing": "https://www.salesforce.com/service/pricing/"
+          "pricing": "https://www.salesforce.com/service/pricing/",
+          "source": "https://www.salesforce.com/service/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Social Networks Integration",
@@ -1145,7 +1221,9 @@
             "Agentforce Contact Center"
           ],
           "doc": "https://www.salesforce.com/service/",
-          "pricing": "https://www.salesforce.com/service/pricing/"
+          "pricing": "https://www.salesforce.com/service/pricing/",
+          "source": "https://www.salesforce.com/service/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Macro Automation",
@@ -1181,7 +1259,9 @@
             "Vehicle and Asset Management"
           ],
           "doc": "https://www.salesforce.com/service/",
-          "pricing": "https://www.salesforce.com/service/pricing/"
+          "pricing": "https://www.salesforce.com/service/pricing/",
+          "source": "https://www.salesforce.com/service/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Field Service",
@@ -1200,7 +1280,9 @@
           ],
           "former": "Field Service Lightning",
           "doc": "https://www.salesforce.com/service/field-service-management/",
-          "pricing": "https://www.salesforce.com/service/field-service-management/pricing/"
+          "pricing": "https://www.salesforce.com/service/field-service-management/pricing/",
+          "source": "https://www.salesforce.com/service/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Agentforce Contact Center",
@@ -1219,7 +1301,9 @@
             "Agentforce Voice"
           ],
           "doc": "https://www.salesforce.com/service/contact-center/",
-          "pricing": "https://www.salesforce.com/service/contact-center/"
+          "pricing": "https://www.salesforce.com/service/contact-center/",
+          "source": "https://www.salesforce.com/service/contact-center/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Service Rep Assistant",
@@ -1238,7 +1322,9 @@
             "Knowledgebase"
           ],
           "doc": "https://www.salesforce.com/service/",
-          "pricing": "https://www.salesforce.com/service/pricing/"
+          "pricing": "https://www.salesforce.com/service/pricing/",
+          "source": "https://www.salesforce.com/service/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "AI Customer Service Agent",
@@ -1257,7 +1343,9 @@
             "Agentforce"
           ],
           "doc": "https://www.salesforce.com/service/",
-          "pricing": "https://www.salesforce.com/service/pricing/"
+          "pricing": "https://www.salesforce.com/service/pricing/",
+          "source": "https://www.salesforce.com/service/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Autonomous Scheduling with Voice",
@@ -1304,7 +1392,9 @@
             "CMS"
           ],
           "former": "Community Cloud",
-          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+          "source": "https://www.salesforce.com/service/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Merchant Communities",
@@ -1393,7 +1483,9 @@
             "Content Management",
             "Knowledgebase"
           ],
-          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+          "source": "https://www.salesforce.com/commerce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Mass Collaboration (Slack)",
@@ -1503,7 +1595,9 @@
                 "Dealer Performance Management"
               ],
               "doc": "https://www.salesforce.com/automotive/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/automotive/",
+              "verified": "2026-12-22"
             },
             {
               "name": "Vehicle and Asset Management",
@@ -1521,7 +1615,9 @@
                 "Connected Assets"
               ],
               "doc": "https://www.salesforce.com/automotive/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/automotive/",
+              "verified": "2026-12-22"
             },
             {
               "name": "Stakeholder Management",
@@ -1575,7 +1671,9 @@
                 "Partner Management"
               ],
               "doc": "https://www.salesforce.com/automotive/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/automotive/",
+              "verified": "2026-12-22"
             }
           ]
         },
@@ -1616,7 +1714,9 @@
                 "Medication Management"
               ],
               "doc": "https://www.salesforce.com/healthcare/cloud/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/healthcare/cloud/",
+              "verified": "2026-12-22"
             },
             {
               "name": "Therapy Management",
@@ -1652,7 +1752,9 @@
                 "Care Coordination"
               ],
               "doc": "https://www.salesforce.com/healthcare/cloud/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/healthcare/cloud/",
+              "verified": "2026-12-22"
             },
             {
               "name": "Life Sciences Visit Logging",
@@ -1694,7 +1796,9 @@
                 "Engagement"
               ],
               "doc": "https://www.salesforce.com/financial-services/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/financial-services/",
+              "verified": "2026-12-22"
             },
             {
               "name": "Insurance",
@@ -1712,7 +1816,9 @@
                 "Business Rules Engine"
               ],
               "doc": "https://www.salesforce.com/financial-services/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/financial-services/",
+              "verified": "2026-12-22"
             },
             {
               "name": "Claims Service (FNOL)",
@@ -1749,7 +1855,9 @@
                 "Engagement"
               ],
               "doc": "https://www.salesforce.com/financial-services/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/financial-services/",
+              "verified": "2026-12-22"
             }
           ]
         },
@@ -1772,7 +1880,9 @@
                 "Outcome Management"
               ],
               "doc": "https://www.salesforce.com/nonprofit/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/nonprofit/",
+              "verified": "2026-12-22"
             },
             {
               "name": "Program Management",
@@ -1790,7 +1900,9 @@
                 "Benefit Management"
               ],
               "doc": "https://www.salesforce.com/nonprofit/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/nonprofit/",
+              "verified": "2026-12-22"
             },
             {
               "name": "Outcome Management",
@@ -2073,7 +2185,9 @@
                 "Intelligent Context"
               ],
               "doc": "https://www.salesforce.com/industries/",
-              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/healthcare/cloud/",
+              "verified": "2026-12-22"
             },
             {
               "name": "Intelligent Form Reader",
@@ -2212,7 +2326,9 @@
             "AI Accelerator",
             "Sales AI"
           ],
-          "pricing": "https://www.salesforce.com/agentforce/pricing/"
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/data/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Analytics and Reporting",
@@ -2247,7 +2363,9 @@
             "AI Sales Development Agent"
           ],
           "former": "Sales Cloud Einstein",
-          "pricing": "https://www.salesforce.com/agentforce/pricing/"
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Service AI",
@@ -2265,7 +2383,9 @@
             "Omni-Channel Routing"
           ],
           "former": "Service Cloud Einstein",
-          "pricing": "https://www.salesforce.com/agentforce/pricing/"
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Marketing AI",
@@ -2283,7 +2403,9 @@
             "Email Marketing"
           ],
           "former": "Marketing Cloud Einstein",
-          "pricing": "https://www.salesforce.com/agentforce/pricing/"
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Community AI",
@@ -2318,7 +2440,9 @@
             "Shopper Agent"
           ],
           "former": "Commerce Cloud Einstein",
-          "pricing": "https://www.salesforce.com/agentforce/pricing/"
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Job-Ready Agents",
@@ -2336,7 +2460,9 @@
             "Agentforce",
             "AI Skills"
           ],
-          "pricing": "https://www.salesforce.com/agentforce/pricing/"
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Long-Horizon Agents",
@@ -2437,7 +2563,9 @@
             "AI Skills",
             "Agentforce"
           ],
-          "pricing": "https://www.salesforce.com/agentforce/pricing/"
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Agent Optimizer",
@@ -2839,7 +2967,9 @@
             "Large Scale Ingestion"
           ],
           "doc": "https://www.salesforce.com/data/",
-          "pricing": "https://www.salesforce.com/data/pricing/"
+          "pricing": "https://www.salesforce.com/data/pricing/",
+          "source": "https://www.salesforce.com/data/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Data Harmonisation",
@@ -2858,7 +2988,9 @@
             "FHIR Clinical Data Model"
           ],
           "doc": "https://www.salesforce.com/data/",
-          "pricing": "https://www.salesforce.com/data/pricing/"
+          "pricing": "https://www.salesforce.com/data/pricing/",
+          "source": "https://www.salesforce.com/data/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Identity Resolution",
@@ -2877,7 +3009,9 @@
             "Data Harmonisation"
           ],
           "doc": "https://www.salesforce.com/data/",
-          "pricing": "https://www.salesforce.com/data/pricing/"
+          "pricing": "https://www.salesforce.com/data/pricing/",
+          "source": "https://www.salesforce.com/data/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Unified Customer Profile",
@@ -2896,7 +3030,9 @@
             "Customer Segmentation"
           ],
           "doc": "https://www.salesforce.com/data/",
-          "pricing": "https://www.salesforce.com/data/pricing/"
+          "pricing": "https://www.salesforce.com/data/pricing/",
+          "source": "https://www.salesforce.com/data/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Calculated Insights",
@@ -2934,7 +3070,9 @@
             "Personalisation and Recommendations"
           ],
           "doc": "https://www.salesforce.com/data/",
-          "pricing": "https://www.salesforce.com/data/pricing/"
+          "pricing": "https://www.salesforce.com/data/pricing/",
+          "source": "https://www.salesforce.com/data/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Unstructured Data and Vector Search",
@@ -2972,7 +3110,9 @@
             "Salesforce Catalog"
           ],
           "doc": "https://www.salesforce.com/data/",
-          "pricing": "https://www.salesforce.com/data/pricing/"
+          "pricing": "https://www.salesforce.com/data/pricing/",
+          "source": "https://www.salesforce.com/data/governance/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Data 360 MCP Server",
@@ -3117,7 +3257,9 @@
             "Campaign Management"
           ],
           "doc": "https://www.salesforce.com/analytics/",
-          "pricing": "https://www.salesforce.com/analytics/pricing/"
+          "pricing": "https://www.salesforce.com/analytics/pricing/",
+          "source": "https://www.salesforce.com/analytics/tableau-next/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Security and Auditing Analytics",
@@ -3171,7 +3313,9 @@
             "Reporting and Analytics"
           ],
           "doc": "https://www.salesforce.com/analytics/",
-          "pricing": "https://www.salesforce.com/analytics/pricing/"
+          "pricing": "https://www.salesforce.com/analytics/pricing/",
+          "source": "https://www.salesforce.com/analytics/tableau-next/",
+          "verified": "2026-12-22"
         },
         {
           "name": "ISV Performance Analytics",
@@ -3296,7 +3440,9 @@
           "related": [
             "Configure, Price, Quote",
             "ISV / App Packaging"
-          ]
+          ],
+          "source": "https://www.salesforce.com/sales/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Marketing Apps",
@@ -3573,7 +3719,9 @@
           "related": [
             "Dreamforce Annual Salesforce Event",
             "Local User Communities"
-          ]
+          ],
+          "source": "https://www.salesforce.com/life-sciences/cloud/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Dreamforce Annual Salesforce Event",
@@ -3624,7 +3772,9 @@
           "related": [
             "Trailhead",
             "Community Support"
-          ]
+          ],
+          "source": "https://www.salesforce.com/sales/",
+          "verified": "2026-12-22"
         },
         {
           "name": "MyTrailhead Corporate Training",
@@ -3672,7 +3822,9 @@
           "related": [
             "Community Conferences",
             "Community Support"
-          ]
+          ],
+          "source": "https://www.salesforce.com/nonprofit/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Trailblazer User Community",
@@ -3688,7 +3840,9 @@
           "related": [
             "Community Support",
             "User Community"
-          ]
+          ],
+          "source": "https://www.salesforce.com/services/success-plans/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Community Conferences",
@@ -3750,7 +3904,9 @@
             "Headless Toolkit (MCP, API, CLI)"
           ],
           "doc": "https://www.salesforce.com/platform/",
-          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/",
+          "source": "https://www.salesforce.com/platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Auditing and Logging",
@@ -3768,7 +3924,9 @@
             "Security"
           ],
           "doc": "https://www.salesforce.com/platform/shield/",
-          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+          "source": "https://www.salesforce.com/platform/security-privacy-compliance-platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Availability and Scalability",
@@ -3894,7 +4052,9 @@
             "Disaster Recovery"
           ],
           "doc": "https://www.salesforce.com/platform/",
-          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/",
+          "source": "https://www.salesforce.com/platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Disaster Recovery",
@@ -3948,7 +4108,9 @@
             "SaaS Integration"
           ],
           "doc": "https://www.salesforce.com/platform/",
-          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/",
+          "source": "https://www.salesforce.com/mulesoft/anypoint-platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "ISV / App Packaging",
@@ -4020,7 +4182,9 @@
             "Data Governance"
           ],
           "doc": "https://www.salesforce.com/platform/",
-          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/",
+          "source": "https://www.salesforce.com/platform/security-privacy-compliance-platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Salesforce to Salesforce",
@@ -4074,7 +4238,9 @@
             "Security Mesh"
           ],
           "doc": "https://www.salesforce.com/platform/security-privacy-compliance-platform/",
-          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/",
+          "source": "https://www.salesforce.com/platform/security-privacy-compliance-platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Single Sign On",
@@ -4128,7 +4294,9 @@
             "Click Config / Development"
           ],
           "doc": "https://www.salesforce.com/platform/",
-          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/",
+          "source": "https://www.salesforce.com/mulesoft/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Agentforce Vibes",
@@ -4148,7 +4316,9 @@
           ],
           "former": "Agentforce for Developers",
           "doc": "https://www.salesforce.com/platform/",
-          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/",
+          "source": "https://www.salesforce.com/platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Setup with Agentforce",
@@ -4290,7 +4460,9 @@
             "Business Automation"
           ],
           "doc": "https://www.salesforce.com/mulesoft/",
-          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/",
+          "source": "https://www.salesforce.com/mulesoft/",
+          "verified": "2026-12-22"
         },
         {
           "name": "App Network Visualisation",
@@ -4344,7 +4516,9 @@
             "Integration"
           ],
           "doc": "https://www.salesforce.com/mulesoft/",
-          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/",
+          "source": "https://www.salesforce.com/mulesoft/anypoint-platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "API Security",
@@ -4363,7 +4537,9 @@
             "Security"
           ],
           "doc": "https://www.salesforce.com/mulesoft/",
-          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/",
+          "source": "https://www.salesforce.com/mulesoft/anypoint-platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Reporting and Analytics",
@@ -4400,7 +4576,9 @@
             "Sharing and Discovery APIs"
           ],
           "doc": "https://www.salesforce.com/mulesoft/anypoint-platform/",
-          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/",
+          "source": "https://www.salesforce.com/mulesoft/anypoint-platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Omni-Channel",
@@ -4454,7 +4632,9 @@
             "Systems Integration Agent"
           ],
           "doc": "https://www.salesforce.com/mulesoft/",
-          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/",
+          "source": "https://www.salesforce.com/mulesoft/",
+          "verified": "2026-12-22"
         },
         {
           "name": "SaaS Integration",
@@ -4490,7 +4670,9 @@
             "App Network Visualisation"
           ],
           "doc": "https://www.salesforce.com/mulesoft/",
-          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/",
+          "source": "https://www.salesforce.com/mulesoft/anypoint-platform/",
+          "verified": "2026-12-22"
         },
         {
           "name": "MCP Servers",
@@ -4528,7 +4710,9 @@
             "Agent Fabric"
           ],
           "doc": "https://www.salesforce.com/mulesoft/",
-          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/",
+          "source": "https://www.salesforce.com/agentforce/multi-agent-orchestration/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Systems Integration Agent",

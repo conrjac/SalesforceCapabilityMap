@@ -215,6 +215,17 @@ h4 {
     vertical-align: 1px;
 }
 
+.tag {
+    display: inline-block;
+    margin-left: 4px;
+    padding: 0 4px;
+    border: 1px solid #8a5300;
+    border-radius: 3px;
+    color: #8a5300;
+    font-size: 10px;
+    font-weight: 600;
+}
+
 .item.dim {
     opacity: 0.25;
 }
@@ -252,6 +263,17 @@ h4 {
     display: flex;
     flex-wrap: wrap;
     gap: 16px;
+}
+
+.card-meta {
+    font-size: 13px;
+}
+
+.card button.chip {
+    border: 1px solid #999;
+    color: #0b5cab;
+    font-family: inherit;
+    cursor: pointer;
 }
 
 .card-note {

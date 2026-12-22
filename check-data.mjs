@@ -28,9 +28,14 @@ for (const s of sections) {
     assert.match(i.url, /^https:\/\//, `${i.name} needs an https url`);
     assert.ok(i.desc, `${i.name} needs a desc`);
     assert.ok(Array.isArray(i.caps) && i.caps.length && i.caps.every(Boolean), `${i.name} needs caps`);
+    assert.ok(i.status && i.use, `${i.name} needs a status and a use`);
+    for (const f of ['doc', 'pricing', 'source']) if (i[f]) assert.match(i[f], /^https:\/\//, `${i.name} ${f} needs https`);
+    assert.equal(!!i.source, !!i.verified, `${i.name} needs source and verified together`);
     const key = i.name.toLowerCase();
     assert.ok(!seen.has(key), `"${i.name}" is in both ${seen.get(key)} and ${i.where}`);
     seen.set(key, i.where);
   }
 }
+for (const i of sections.flatMap((s) => (s.groups ?? [s]).flatMap((g) => g.items)))
+  for (const r of i.related) assert.ok(seen.has(r.toLowerCase()), `${i.name}: related "${r}" is not on the map`);
 console.log(`data.json OK: ${sections.length} sections, ${seen.size} unique items`);

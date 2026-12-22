@@ -17,7 +17,14 @@
             "Branded sites and portals",
             "Web forms that create records",
             "Personalised web content"
-          ]
+          ],
+          "status": "Established",
+          "use": "A retailer lets customers check order status on its website without phoning.",
+          "related": [
+            "CMS",
+            "Self-Service Community"
+          ],
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
         },
         {
           "name": "Mobile",
@@ -27,7 +34,14 @@
             "Branded customer apps",
             "Push notifications",
             "On-the-go record access"
-          ]
+          ],
+          "status": "Established",
+          "use": "A utility sends customers an app alert when an engineer is on the way.",
+          "related": [
+            "Mobile Messaging",
+            "Mobile Applications"
+          ],
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
         },
         {
           "name": "Email Integration",
@@ -37,7 +51,14 @@
             "Email and calendar sync",
             "Email-to-Case and lead capture",
             "Templates and tracking"
-          ]
+          ],
+          "status": "Established",
+          "use": "A customer's emailed complaint becomes a case against their account automatically.",
+          "related": [
+            "Email",
+            "Case and Incident Mgmt"
+          ],
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
         },
         {
           "name": "Telephony Call Centre",
@@ -47,7 +68,14 @@
             "Screen pop and click-to-dial",
             "Call logging and recording",
             "Call routing"
-          ]
+          ],
+          "status": "Established",
+          "use": "An agent sees the caller's history before saying hello.",
+          "related": [
+            "Phone Integration",
+            "Agentforce Contact Center"
+          ],
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
         },
         {
           "name": "Social Media",
@@ -57,7 +85,14 @@
             "Publishing and engagement",
             "Social listening",
             "Capturing leads and cases"
-          ]
+          ],
+          "status": "Established",
+          "use": "A brand spots a complaint on social media and responds the same hour.",
+          "related": [
+            "Social Networks Integration",
+            "Social Media Marketing"
+          ],
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
         },
         {
           "name": "Connected Devices / IOT",
@@ -67,7 +102,14 @@
             "Device event ingestion",
             "Alerts and triggered actions",
             "Proactive service"
-          ]
+          ],
+          "status": "Established",
+          "use": "A boiler reports a fault and a service visit is raised before the customer notices.",
+          "related": [
+            "Connected Assets",
+            "Field Service"
+          ],
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
         }
       ]
     },
@@ -87,7 +129,15 @@
             "Forms and landing pages",
             "Lead scoring and grading",
             "Sales handoff"
-          ]
+          ],
+          "status": "Established",
+          "use": "A software firm captures webinar sign-ups and routes the keen ones to sales.",
+          "related": [
+            "Lead Management",
+            "Campaign Management"
+          ],
+          "doc": "https://www.salesforce.com/marketing/",
+          "pricing": "https://www.salesforce.com/marketing/pricing/"
         },
         {
           "name": "Website Integration",
@@ -97,7 +147,15 @@
             "Visitor tracking",
             "Embedded forms",
             "Behaviour-based follow-up"
-          ]
+          ],
+          "status": "Established",
+          "use": "Sales sees that a prospect viewed the pricing page twice this week.",
+          "related": [
+            "Web",
+            "Lead Generation"
+          ],
+          "doc": "https://www.salesforce.com/marketing/",
+          "pricing": "https://www.salesforce.com/marketing/pricing/"
         },
         {
           "name": "Drip Marketing",
@@ -107,7 +165,15 @@
             "Automated sequences",
             "Entry and exit rules",
             "Engagement-based branching"
-          ]
+          ],
+          "status": "Established",
+          "use": "New trial users receive a welcome series over their first two weeks.",
+          "related": [
+            "Marketing Automation",
+            "Journey Management"
+          ],
+          "doc": "https://www.salesforce.com/marketing/",
+          "pricing": "https://www.salesforce.com/marketing/pricing/"
         },
         {
           "name": "Campaign Management",
@@ -117,7 +183,15 @@
             "Campaign planning and hierarchy",
             "Member and response tracking",
             "Return on investment reporting"
-          ]
+          ],
+          "status": "Established",
+          "use": "A marketer compares which event produced the most pipeline.",
+          "related": [
+            "Campaign Optimization",
+            "Marketing Analytics"
+          ],
+          "doc": "https://www.salesforce.com/marketing/",
+          "pricing": "https://www.salesforce.com/marketing/pricing/"
         },
         {
           "name": "Campaign Testing",
@@ -127,7 +201,15 @@
             "A/B testing of content and subject lines",
             "Send-time testing",
             "Results comparison"
-          ]
+          ],
+          "status": "Established",
+          "use": "Two subject lines are tried on a sample before the full send.",
+          "related": [
+            "Campaign Optimization",
+            "Email Marketing"
+          ],
+          "doc": "https://www.salesforce.com/marketing/",
+          "pricing": "https://www.salesforce.com/marketing/pricing/"
         },
         {
           "name": "Email Marketing",
@@ -137,7 +219,15 @@
             "Template and content design",
             "Segmented sends",
             "Deliverability and engagement reporting"
-          ]
+          ],
+          "status": "Established",
+          "use": "A charity sends each donor an appeal matched to their interests.",
+          "related": [
+            "Customer Segmentation",
+            "Content Management"
+          ],
+          "doc": "https://www.salesforce.com/marketing/",
+          "pricing": "https://www.salesforce.com/marketing/pricing/"
         },
         {
           "name": "Social Media Marketing",
@@ -147,7 +237,15 @@
             "Scheduled publishing",
             "Social advertising audiences",
             "Engagement measurement"
-          ]
+          ],
+          "status": "Established",
+          "use": "A launch is scheduled across several social channels from one place.",
+          "related": [
+            "Social Media",
+            "Digital Advertising"
+          ],
+          "doc": "https://www.salesforce.com/marketing/",
+          "pricing": "https://www.salesforce.com/marketing/pricing/"
         },
         {
           "name": "Customer Interactions",
@@ -157,7 +255,15 @@
             "Interaction history",
             "Consent and preferences",
             "Cross-channel consistency"
-          ]
+          ],
+          "status": "Established",
+          "use": "Marketing stops emailing someone who has just opted out by text.",
+          "related": [
+            "Journey Management",
+            "Privacy and Identity"
+          ],
+          "doc": "https://www.salesforce.com/marketing/",
+          "pricing": "https://www.salesforce.com/marketing/pricing/"
         },
         {
           "name": "Campaign Optimization",
@@ -167,7 +273,15 @@
             "Performance analysis",
             "Audience and timing tuning",
             "Budget allocation"
-          ]
+          ],
+          "status": "Established",
+          "use": "Spend moves mid-campaign to the audience that is converting.",
+          "related": [
+            "Campaign Testing",
+            "Campaign Management"
+          ],
+          "doc": "https://www.salesforce.com/marketing/",
+          "pricing": "https://www.salesforce.com/marketing/pricing/"
         },
         {
           "name": "Marketing Automation",
@@ -177,7 +291,15 @@
             "Triggered messaging",
             "Lead nurturing",
             "Scoring and routing"
-          ]
+          ],
+          "status": "Established",
+          "use": "A downloaded guide triggers follow-up and a lead score without manual work.",
+          "related": [
+            "Drip Marketing",
+            "Lead Management"
+          ],
+          "doc": "https://www.salesforce.com/marketing/",
+          "pricing": "https://www.salesforce.com/marketing/pricing/"
         },
         {
           "name": "Mobile Messaging",
@@ -187,7 +309,15 @@
             "SMS and push campaigns",
             "Two-way messaging",
             "Opt-in management"
-          ]
+          ],
+          "status": "Established",
+          "use": "A clinic texts appointment reminders and accepts replies.",
+          "related": [
+            "Journey Management",
+            "Mobile"
+          ],
+          "doc": "https://www.salesforce.com/marketing/",
+          "pricing": "https://www.salesforce.com/marketing/pricing/"
         },
         {
           "name": "Digital Advertising",
@@ -197,7 +327,15 @@
             "Audience activation to ad platforms",
             "Lookalike and suppression lists",
             "Ad performance measurement"
-          ]
+          ],
+          "status": "Established",
+          "use": "Existing customers are excluded from acquisition ads to save spend.",
+          "related": [
+            "Customer Segmentation",
+            "Real-Time Data Activation"
+          ],
+          "doc": "https://www.salesforce.com/marketing/",
+          "pricing": "https://www.salesforce.com/marketing/pricing/"
         },
         {
           "name": "Customer Segmentation",
@@ -207,7 +345,15 @@
             "Segment builder",
             "Dynamic audiences",
             "Segment activation"
-          ]
+          ],
+          "status": "Established",
+          "use": "A retailer targets lapsed high-value shoppers.",
+          "related": [
+            "Agentic Segmentation and Activation",
+            "Unified Customer Profile"
+          ],
+          "doc": "https://www.salesforce.com/marketing/",
+          "pricing": "https://www.salesforce.com/marketing/pricing/"
         },
         {
           "name": "Content Management",
@@ -217,7 +363,15 @@
             "Central asset library",
             "Approval workflows",
             "Multi-channel reuse"
-          ]
+          ],
+          "status": "Established",
+          "use": "One approved product image is reused across email and web.",
+          "related": [
+            "CMS",
+            "Email Marketing"
+          ],
+          "doc": "https://www.salesforce.com/marketing/",
+          "pricing": "https://www.salesforce.com/marketing/pricing/"
         },
         {
           "name": "Journey Management",
@@ -227,7 +381,15 @@
             "Visual journey design",
             "Event-triggered steps",
             "Journey measurement"
-          ]
+          ],
+          "status": "Established",
+          "use": "A bank guides new account holders through onboarding across email and SMS.",
+          "related": [
+            "Marketing Automation",
+            "Mobile Messaging"
+          ],
+          "doc": "https://www.salesforce.com/marketing/",
+          "pricing": "https://www.salesforce.com/marketing/pricing/"
         },
         {
           "name": "Marketing Goals Agent",
@@ -238,7 +400,15 @@
             "Goal definition",
             "Recommended actions",
             "Progress monitoring"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A marketer asks for more renewals and gets a proposed plan to review.",
+          "related": [
+            "Campaign Agent",
+            "Agentforce"
+          ],
+          "doc": "https://www.salesforce.com/marketing/",
+          "pricing": "https://www.salesforce.com/marketing/pricing/"
         },
         {
           "name": "Agentic Segmentation and Activation",
@@ -249,7 +419,17 @@
             "Goal-based segmentation",
             "Agent-driven activation",
             "Audience refinement"
-          ]
+          ],
+          "status": "Announced",
+          "use": "A team states a goal and receives a suggested audience ready to activate.",
+          "related": [
+            "Customer Segmentation",
+            "Real-Time Data Activation"
+          ],
+          "doc": "https://www.salesforce.com/marketing/",
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Campaign Agent",
@@ -260,7 +440,17 @@
             "Campaign planning from goals",
             "Automated build and launch",
             "Behaviour-based adaptation"
-          ]
+          ],
+          "status": "GA",
+          "use": "A small team launches a re-engagement campaign from a written goal.",
+          "related": [
+            "Campaign Management",
+            "Marketing Goals Agent"
+          ],
+          "doc": "https://www.salesforce.com/marketing/",
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Palmata",
@@ -271,7 +461,17 @@
             "AI answer visibility",
             "Brand perception analysis",
             "Competitor comparison"
-          ]
+          ],
+          "status": "GA",
+          "use": "A brand checks whether AI assistants recommend it over a competitor.",
+          "related": [
+            "Marketing Intelligence",
+            "Marketing Analytics"
+          ],
+          "doc": "https://www.salesforce.com/marketing/",
+          "pricing": "https://www.salesforce.com/marketing/pricing/",
+          "source": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+          "verified": "2026-12-22"
         }
       ]
     },
@@ -291,7 +491,15 @@
             "Lead capture and assignment",
             "Qualification and scoring",
             "Conversion to accounts and opportunities"
-          ]
+          ],
+          "status": "Established",
+          "use": "Enquiries are assigned by region so none sit unanswered.",
+          "related": [
+            "Lead Generation",
+            "Opportunity / Pipeline Mgmt"
+          ],
+          "doc": "https://www.salesforce.com/sales/",
+          "pricing": "https://www.salesforce.com/sales/pricing/"
         },
         {
           "name": "Opportunity / Pipeline Mgmt",
@@ -301,7 +509,15 @@
             "Stage and process tracking",
             "Pipeline visibility",
             "Deal collaboration"
-          ]
+          ],
+          "status": "Established",
+          "use": "A sales manager spots stalled deals before quarter end.",
+          "related": [
+            "Forecasting",
+            "Account Management"
+          ],
+          "doc": "https://www.salesforce.com/sales/",
+          "pricing": "https://www.salesforce.com/sales/pricing/"
         },
         {
           "name": "Account Management",
@@ -311,7 +527,15 @@
             "Account hierarchies",
             "Activity history",
             "Account planning"
-          ]
+          ],
+          "status": "Established",
+          "use": "A rep sees all subsidiaries of a global customer together.",
+          "related": [
+            "Contact Management",
+            "Opportunity / Pipeline Mgmt"
+          ],
+          "doc": "https://www.salesforce.com/sales/",
+          "pricing": "https://www.salesforce.com/sales/pricing/"
         },
         {
           "name": "Contact Management",
@@ -321,7 +545,15 @@
             "Contact profiles",
             "Relationship mapping",
             "Activity tracking"
-          ]
+          ],
+          "status": "Established",
+          "use": "A rep knows who the decision maker is before a meeting.",
+          "related": [
+            "Account Management",
+            "Customer Interactions"
+          ],
+          "doc": "https://www.salesforce.com/sales/",
+          "pricing": "https://www.salesforce.com/sales/pricing/"
         },
         {
           "name": "Configure, Price, Quote",
@@ -331,7 +563,16 @@
             "Guided product configuration",
             "Pricing and discount rules",
             "Quote documents and approvals"
-          ]
+          ],
+          "status": "Established",
+          "use": "A manufacturer quotes a configured machine without pricing errors.",
+          "related": [
+            "Revenue Management",
+            "Product Management"
+          ],
+          "former": "Salesforce CPQ",
+          "doc": "https://www.salesforce.com/sales/revenue-lifecycle-management/",
+          "pricing": "https://www.salesforce.com/sales/revenue-lifecycle-management/pricing/"
         },
         {
           "name": "Social Network Integration",
@@ -341,7 +582,15 @@
             "Social profile information",
             "Social selling",
             "Engagement capture"
-          ]
+          ],
+          "status": "Established",
+          "use": "A rep picks up a contact's job change and follows up.",
+          "related": [
+            "Social Media",
+            "Contact Management"
+          ],
+          "doc": "https://www.salesforce.com/sales/",
+          "pricing": "https://www.salesforce.com/sales/pricing/"
         },
         {
           "name": "Partner Management",
@@ -351,7 +600,15 @@
             "Partner portals",
             "Deal registration",
             "Partner performance and incentives"
-          ]
+          ],
+          "status": "Established",
+          "use": "A reseller registers a deal to avoid channel conflict.",
+          "related": [
+            "ISV Community",
+            "Lead Management"
+          ],
+          "doc": "https://www.salesforce.com/sales/",
+          "pricing": "https://www.salesforce.com/sales/pricing/"
         },
         {
           "name": "High Velocity Sales",
@@ -361,7 +618,16 @@
             "Sales cadences",
             "Prioritised work queue",
             "Call and email tracking"
-          ]
+          ],
+          "status": "Established",
+          "use": "An inside sales team works a daily queue of prioritised calls.",
+          "related": [
+            "AI Sales Development Agent",
+            "Sales AI"
+          ],
+          "former": "Sales Cloud Einstein High Velocity Sales",
+          "doc": "https://www.salesforce.com/sales/",
+          "pricing": "https://www.salesforce.com/sales/pricing/"
         },
         {
           "name": "Product Management",
@@ -371,7 +637,15 @@
             "Product catalogue",
             "Price books",
             "Product schedules"
-          ]
+          ],
+          "status": "Established",
+          "use": "A new product is added with regional prices before launch.",
+          "related": [
+            "Configure, Price, Quote",
+            "Product Catalogue Management"
+          ],
+          "doc": "https://www.salesforce.com/sales/",
+          "pricing": "https://www.salesforce.com/sales/pricing/"
         },
         {
           "name": "Territory Management",
@@ -381,7 +655,15 @@
             "Territory models",
             "Rule-based assignment",
             "Coverage analysis"
-          ]
+          ],
+          "status": "Established",
+          "use": "Accounts are rebalanced when a new rep joins.",
+          "related": [
+            "Forecasting",
+            "Geo Data Mapping"
+          ],
+          "doc": "https://www.salesforce.com/sales/",
+          "pricing": "https://www.salesforce.com/sales/pricing/"
         },
         {
           "name": "Forecasting",
@@ -391,7 +673,15 @@
             "Forecast categories and roll-ups",
             "Quota tracking",
             "Adjustments"
-          ]
+          ],
+          "status": "Established",
+          "use": "Leadership sees the committed revenue for the quarter by region.",
+          "related": [
+            "Opportunity / Pipeline Mgmt",
+            "Predictive Insight"
+          ],
+          "doc": "https://www.salesforce.com/sales/",
+          "pricing": "https://www.salesforce.com/sales/pricing/"
         },
         {
           "name": "Sales Workspace",
@@ -402,7 +692,15 @@
             "Prioritised tasks",
             "Pipeline and account context",
             "AI assistance in place"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A rep starts the day with a ranked list of what needs attention.",
+          "related": [
+            "Sales AI",
+            "Agentforce Coworker"
+          ],
+          "doc": "https://www.salesforce.com/sales/",
+          "pricing": "https://www.salesforce.com/sales/pricing/"
         },
         {
           "name": "AI Sales Development Agent",
@@ -413,7 +711,15 @@
             "Autonomous prospect outreach",
             "Qualification",
             "Meeting booking"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "Inbound enquiries are answered and qualified overnight.",
+          "related": [
+            "Lead Management",
+            "High Velocity Sales"
+          ],
+          "doc": "https://www.salesforce.com/sales/",
+          "pricing": "https://www.salesforce.com/sales/pricing/"
         },
         {
           "name": "Revenue Management",
@@ -424,7 +730,18 @@
             "Quote-to-cash",
             "Contract lifecycle",
             "Billing and renewals"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A subscription business amends a contract mid-term and bills correctly.",
+          "related": [
+            "Configure, Price, Quote",
+            "Finance"
+          ],
+          "former": "Agentforce Revenue Management",
+          "doc": "https://www.salesforce.com/sales/revenue-lifecycle-management/",
+          "pricing": "https://www.salesforce.com/sales/revenue-lifecycle-management/pricing/",
+          "source": "https://www.salesforce.com/sales/revenue-lifecycle-management/",
+          "verified": "2026-12-22"
         }
       ]
     },
@@ -444,7 +761,15 @@
             "Negotiated pricing and catalogues",
             "Bulk and repeat ordering",
             "Buyer account self-service"
-          ]
+          ],
+          "status": "Established",
+          "use": "A distributor's buyer reorders last month's stock at contract prices.",
+          "related": [
+            "Order Management",
+            "Pricing and Promotions"
+          ],
+          "doc": "https://www.salesforce.com/commerce/",
+          "pricing": "https://www.salesforce.com/commerce/pricing/"
         },
         {
           "name": "B2C Commerce",
@@ -454,7 +779,15 @@
             "Storefronts across brands and regions",
             "Promotions",
             "Checkout and payments"
-          ]
+          ],
+          "status": "Established",
+          "use": "A fashion brand handles a seasonal sale across several countries.",
+          "related": [
+            "Storefront Management",
+            "Cart and Checkout"
+          ],
+          "doc": "https://www.salesforce.com/commerce/",
+          "pricing": "https://www.salesforce.com/commerce/pricing/"
         },
         {
           "name": "D2C Commerce",
@@ -464,7 +797,15 @@
             "Direct online store",
             "Owned customer data",
             "Fast store launch"
-          ]
+          ],
+          "status": "Established",
+          "use": "A food producer starts selling subscriptions direct to households.",
+          "related": [
+            "Payments",
+            "Storefront Management"
+          ],
+          "doc": "https://www.salesforce.com/commerce/",
+          "pricing": "https://www.salesforce.com/commerce/pricing/"
         },
         {
           "name": "Storefront Management",
@@ -474,7 +815,15 @@
             "Page design",
             "Content and merchandising updates",
             "Multi-site management"
-          ]
+          ],
+          "status": "Established",
+          "use": "A merchandiser updates the home page for a holiday without developers.",
+          "related": [
+            "CMS",
+            "Search and Merchandising"
+          ],
+          "doc": "https://www.salesforce.com/commerce/",
+          "pricing": "https://www.salesforce.com/commerce/pricing/"
         },
         {
           "name": "Product Catalogue Management",
@@ -484,7 +833,15 @@
             "Categories and attributes",
             "Variants and bundles",
             "Catalogue assignment"
-          ]
+          ],
+          "status": "Established",
+          "use": "A new range is grouped and assigned to the right store.",
+          "related": [
+            "Product Management",
+            "Search and Merchandising"
+          ],
+          "doc": "https://www.salesforce.com/commerce/",
+          "pricing": "https://www.salesforce.com/commerce/pricing/"
         },
         {
           "name": "Pricing and Promotions",
@@ -494,7 +851,15 @@
             "Price books",
             "Coupons and promotions",
             "Customer-specific pricing"
-          ]
+          ],
+          "status": "Established",
+          "use": "A weekend discount applies only to loyalty members.",
+          "related": [
+            "Cart and Checkout",
+            "B2C Commerce"
+          ],
+          "doc": "https://www.salesforce.com/commerce/",
+          "pricing": "https://www.salesforce.com/commerce/pricing/"
         },
         {
           "name": "Search and Merchandising",
@@ -504,7 +869,15 @@
             "Site search",
             "Sorting and ranking rules",
             "Search insights"
-          ]
+          ],
+          "status": "Established",
+          "use": "Out-of-stock items are pushed down the search results.",
+          "related": [
+            "Agentic Commerce Search",
+            "Personalisation and Recommendations"
+          ],
+          "doc": "https://www.salesforce.com/commerce/",
+          "pricing": "https://www.salesforce.com/commerce/pricing/"
         },
         {
           "name": "Cart and Checkout",
@@ -514,7 +887,15 @@
             "Persistent cart",
             "Tax and shipping calculation",
             "Guest and account checkout"
-          ]
+          ],
+          "status": "Established",
+          "use": "A shopper resumes a basket on their phone and pays as a guest.",
+          "related": [
+            "Payments",
+            "Shipping Management"
+          ],
+          "doc": "https://www.salesforce.com/commerce/",
+          "pricing": "https://www.salesforce.com/commerce/pricing/"
         },
         {
           "name": "Payments",
@@ -524,7 +905,15 @@
             "Cards and digital wallets",
             "Authorisation and capture",
             "Refunds"
-          ]
+          ],
+          "status": "Established",
+          "use": "A customer pays with a digital wallet and later gets a refund.",
+          "related": [
+            "Cart and Checkout",
+            "Order Management"
+          ],
+          "doc": "https://www.salesforce.com/commerce/",
+          "pricing": "https://www.salesforce.com/commerce/pricing/"
         },
         {
           "name": "Order Management",
@@ -534,7 +923,15 @@
             "Order orchestration",
             "Fulfilment tracking",
             "Returns and exchanges"
-          ]
+          ],
+          "status": "Established",
+          "use": "A split order ships from two warehouses and is tracked as one.",
+          "related": [
+            "Omni-Channel Inventory",
+            "Shipping Management"
+          ],
+          "doc": "https://www.salesforce.com/commerce/",
+          "pricing": "https://www.salesforce.com/commerce/pricing/"
         },
         {
           "name": "Omni-Channel Inventory",
@@ -544,7 +941,15 @@
             "Availability by location",
             "Reservations",
             "Buy online, pick up in store"
-          ]
+          ],
+          "status": "Established",
+          "use": "A shopper reserves online and collects in store.",
+          "related": [
+            "Order Management",
+            "B2C Commerce"
+          ],
+          "doc": "https://www.salesforce.com/commerce/",
+          "pricing": "https://www.salesforce.com/commerce/pricing/"
         },
         {
           "name": "Shipping Management",
@@ -554,7 +959,15 @@
             "Shipping methods and rates",
             "Carrier integration",
             "Shipment tracking"
-          ]
+          ],
+          "status": "Established",
+          "use": "Customers choose next-day delivery and follow the parcel.",
+          "related": [
+            "Order Management",
+            "Cart and Checkout"
+          ],
+          "doc": "https://www.salesforce.com/commerce/",
+          "pricing": "https://www.salesforce.com/commerce/pricing/"
         },
         {
           "name": "Personalisation and Recommendations",
@@ -564,7 +977,15 @@
             "Product recommendations",
             "Behaviour-based content",
             "Testing"
-          ]
+          ],
+          "status": "Established",
+          "use": "A returning shopper is shown accessories for a recent purchase.",
+          "related": [
+            "Commerce AI",
+            "Shopper Agent"
+          ],
+          "doc": "https://www.salesforce.com/commerce/",
+          "pricing": "https://www.salesforce.com/commerce/pricing/"
         },
         {
           "name": "Agentic Commerce Search",
@@ -575,7 +996,17 @@
             "Natural-language search",
             "Product comparison",
             "Conversational discovery"
-          ]
+          ],
+          "status": "GA",
+          "use": "A shopper asks for a waterproof jacket under a budget and compares options.",
+          "related": [
+            "Shopper Agent",
+            "Search and Merchandising"
+          ],
+          "doc": "https://www.salesforce.com/commerce/",
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Shopper Agent",
@@ -586,7 +1017,17 @@
             "Shopping questions and answers",
             "Product comparison",
             "Review summaries"
-          ]
+          ],
+          "status": "GA",
+          "use": "A shopper asks which of two models fits their needs and gets an answer.",
+          "related": [
+            "Agentic Commerce Search",
+            "Commerce AI"
+          ],
+          "doc": "https://www.salesforce.com/commerce/",
+          "pricing": "https://www.salesforce.com/commerce/pricing/",
+          "source": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+          "verified": "2026-12-22"
         }
       ]
     },
@@ -606,7 +1047,15 @@
             "Case capture and assignment",
             "Escalation and SLAs",
             "Incident linking"
-          ]
+          ],
+          "status": "Established",
+          "use": "An outage links hundreds of reports to one incident.",
+          "related": [
+            "Omni-Channel Routing",
+            "Knowledgebase"
+          ],
+          "doc": "https://www.salesforce.com/service/",
+          "pricing": "https://www.salesforce.com/service/pricing/"
         },
         {
           "name": "Phone Integration",
@@ -616,7 +1065,15 @@
             "Caller identification",
             "Call logging",
             "Transfer and routing"
-          ]
+          ],
+          "status": "Established",
+          "use": "A call is logged on the case without the agent typing it.",
+          "related": [
+            "Telephony Call Centre",
+            "Agentforce Voice"
+          ],
+          "doc": "https://www.salesforce.com/service/",
+          "pricing": "https://www.salesforce.com/service/pricing/"
         },
         {
           "name": "Knowledgebase",
@@ -626,7 +1083,15 @@
             "Article authoring and approval",
             "Search",
             "Self-service publishing"
-          ]
+          ],
+          "status": "Established",
+          "use": "Agents and customers use the same approved fix article.",
+          "related": [
+            "Self-Service Community",
+            "Tableau Knowledge"
+          ],
+          "doc": "https://www.salesforce.com/service/",
+          "pricing": "https://www.salesforce.com/service/pricing/"
         },
         {
           "name": "Live Website Chat",
@@ -636,7 +1101,15 @@
             "Web and in-app messaging",
             "Bot to human handoff",
             "Transcripts"
-          ]
+          ],
+          "status": "Established",
+          "use": "A visitor stuck at checkout chats with an agent.",
+          "related": [
+            "AI Customer Service Agent",
+            "Omni-Channel Routing"
+          ],
+          "doc": "https://www.salesforce.com/service/",
+          "pricing": "https://www.salesforce.com/service/pricing/"
         },
         {
           "name": "Social Networks Integration",
@@ -646,7 +1119,15 @@
             "Social case creation",
             "Replies from the console",
             "Conversation history"
-          ]
+          ],
+          "status": "Established",
+          "use": "A direct message on social media becomes a tracked case.",
+          "related": [
+            "Social Media",
+            "Case and Incident Mgmt"
+          ],
+          "doc": "https://www.salesforce.com/service/",
+          "pricing": "https://www.salesforce.com/service/pricing/"
         },
         {
           "name": "Omni-Channel Routing",
@@ -656,7 +1137,15 @@
             "Skills-based routing",
             "Capacity and presence",
             "Queue monitoring"
-          ]
+          ],
+          "status": "Established",
+          "use": "A billing query goes to an available agent with billing skills.",
+          "related": [
+            "Case and Incident Mgmt",
+            "Agentforce Contact Center"
+          ],
+          "doc": "https://www.salesforce.com/service/",
+          "pricing": "https://www.salesforce.com/service/pricing/"
         },
         {
           "name": "Macro Automation",
@@ -666,7 +1155,15 @@
             "Templated replies",
             "Bulk updates",
             "Consistent handling"
-          ]
+          ],
+          "status": "Established",
+          "use": "Closing a routine case sends the reply and updates fields in one click.",
+          "related": [
+            "Workflow Management",
+            "Case and Incident Mgmt"
+          ],
+          "doc": "https://www.salesforce.com/service/",
+          "pricing": "https://www.salesforce.com/service/pricing/"
         },
         {
           "name": "Asset Management",
@@ -676,7 +1173,15 @@
             "Installed base records",
             "Warranties and entitlements",
             "Service history"
-          ]
+          ],
+          "status": "Established",
+          "use": "An agent confirms a customer's device is still under warranty.",
+          "related": [
+            "Field Service",
+            "Vehicle and Asset Management"
+          ],
+          "doc": "https://www.salesforce.com/service/",
+          "pricing": "https://www.salesforce.com/service/pricing/"
         },
         {
           "name": "Field Service",
@@ -686,7 +1191,16 @@
             "Scheduling and dispatch",
             "Mobile app for technicians",
             "Parts and work orders"
-          ]
+          ],
+          "status": "Established",
+          "use": "A technician gets the job, history and parts list on a mobile.",
+          "related": [
+            "Autonomous Scheduling with Voice",
+            "Asset Management"
+          ],
+          "former": "Field Service Lightning",
+          "doc": "https://www.salesforce.com/service/field-service-management/",
+          "pricing": "https://www.salesforce.com/service/field-service-management/pricing/"
         },
         {
           "name": "Agentforce Contact Center",
@@ -697,7 +1211,15 @@
             "Call routing",
             "Customer history in context",
             "Automatic note logging"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A support centre runs voice, chat and AI agents from one console.",
+          "related": [
+            "Omni-Channel Routing",
+            "Agentforce Voice"
+          ],
+          "doc": "https://www.salesforce.com/service/contact-center/",
+          "pricing": "https://www.salesforce.com/service/contact-center/"
         },
         {
           "name": "Service Rep Assistant",
@@ -708,7 +1230,15 @@
             "Suggested replies",
             "Case summaries",
             "Recommended next steps"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A new starter gets a suggested reply and next step on a tricky case.",
+          "related": [
+            "Service AI",
+            "Knowledgebase"
+          ],
+          "doc": "https://www.salesforce.com/service/",
+          "pricing": "https://www.salesforce.com/service/pricing/"
         },
         {
           "name": "AI Customer Service Agent",
@@ -719,7 +1249,15 @@
             "24/7 self-service",
             "Case resolution",
             "Escalation to people"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "Password and delivery questions are resolved without a queue.",
+          "related": [
+            "Self-Service Community",
+            "Agentforce"
+          ],
+          "doc": "https://www.salesforce.com/service/",
+          "pricing": "https://www.salesforce.com/service/pricing/"
         },
         {
           "name": "Autonomous Scheduling with Voice",
@@ -730,7 +1268,15 @@
             "Voice booking",
             "Rescheduling and cancellation",
             "Calendar availability"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A customer rebooks an engineer by phone at midnight.",
+          "related": [
+            "Agentforce Voice",
+            "Field Service"
+          ],
+          "doc": "https://www.salesforce.com/service/",
+          "pricing": "https://www.salesforce.com/service/pricing/"
         }
       ]
     },
@@ -750,7 +1296,15 @@
             "Knowledge search",
             "Case submission and tracking",
             "Peer help"
-          ]
+          ],
+          "status": "Established",
+          "use": "Customers track their cases and find answers themselves.",
+          "related": [
+            "Knowledgebase",
+            "CMS"
+          ],
+          "former": "Community Cloud",
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
         },
         {
           "name": "Merchant Communities",
@@ -760,7 +1314,15 @@
             "Onboarding",
             "Shared records and resources",
             "Support requests"
-          ]
+          ],
+          "status": "Established",
+          "use": "A marketplace onboards sellers and handles their queries in one portal.",
+          "related": [
+            "Sales and Merchant Analytics",
+            "Self-Service Community"
+          ],
+          "former": "Community Cloud",
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
         },
         {
           "name": "Plus Community",
@@ -770,7 +1332,15 @@
             "Role-based sharing",
             "Reports and dashboards",
             "Delegated administration"
-          ]
+          ],
+          "status": "Established",
+          "use": "A dealer manager runs reports on their own team's cases.",
+          "related": [
+            "Self-Service Community",
+            "Partner Management"
+          ],
+          "former": "Community Cloud",
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
         },
         {
           "name": "ISV Community",
@@ -780,7 +1350,15 @@
             "Partner resources",
             "Case support",
             "Co-selling collaboration"
-          ]
+          ],
+          "status": "Established",
+          "use": "A software partner raises a technical case and tracks it.",
+          "related": [
+            "ISV / App Packaging",
+            "Partner Community Support"
+          ],
+          "former": "Community Cloud",
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
         },
         {
           "name": "User Community",
@@ -790,7 +1368,15 @@
             "Discussion and questions",
             "Ideas and feedback",
             "Recognition"
-          ]
+          ],
+          "status": "Established",
+          "use": "Customers answer each other's how-to questions.",
+          "related": [
+            "Trailblazer User Community",
+            "Community AI"
+          ],
+          "former": "Community Cloud",
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
         },
         {
           "name": "CMS",
@@ -800,7 +1386,14 @@
             "Content authoring",
             "Reuse across channels",
             "Publishing workflow"
-          ]
+          ],
+          "status": "Established",
+          "use": "A help article is published once to the portal and the website.",
+          "related": [
+            "Content Management",
+            "Knowledgebase"
+          ],
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
         },
         {
           "name": "Mass Collaboration (Slack)",
@@ -810,7 +1403,15 @@
             "Channels and messaging",
             "Slack Connect with external parties",
             "Workflow and app integration"
-          ]
+          ],
+          "status": "Established",
+          "use": "A deal team works with the customer in a shared channel.",
+          "related": [
+            "Slackbot",
+            "Slackforce (Salesforce in Slack)"
+          ],
+          "doc": "https://www.salesforce.com/slack/",
+          "pricing": "https://www.salesforce.com/slack/pricing/"
         },
         {
           "name": "Slackbot",
@@ -821,7 +1422,17 @@
             "Ask questions of work content",
             "Summaries and drafting",
             "Actions on request"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "Someone asks for a summary of a channel they missed.",
+          "related": [
+            "Mass Collaboration (Slack)",
+            "Agentforce Coworker"
+          ],
+          "doc": "https://www.salesforce.com/slack/slackbot/",
+          "pricing": "https://www.salesforce.com/slack/pricing/",
+          "source": "https://www.salesforce.com/slack/slackbot/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Slack Code",
@@ -832,7 +1443,15 @@
             "Code tasks from a channel",
             "Team review in thread",
             "Developer collaboration"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A developer asks for a bug fix from the thread where it was reported.",
+          "related": [
+            "Agentforce Vibes",
+            "Mass Collaboration (Slack)"
+          ],
+          "doc": "https://www.salesforce.com/slack/",
+          "pricing": "https://www.salesforce.com/slack/pricing/"
         },
         {
           "name": "Slack Frontline",
@@ -843,7 +1462,17 @@
             "Mobile-first communication",
             "Shift and task updates",
             "Access to guidance"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "Store staff receive shift updates on their phones.",
+          "related": [
+            "Mass Collaboration (Slack)",
+            "Mobile"
+          ],
+          "doc": "https://www.salesforce.com/slack/",
+          "pricing": "https://www.salesforce.com/slack/pricing/",
+          "source": "https://www.salesforce.com/slack/",
+          "verified": "2026-12-22"
         }
       ]
     },
@@ -866,7 +1495,15 @@
                 "Lead capture and routing",
                 "Test drive follow-up",
                 "Dealer handoff"
-              ]
+              ],
+              "status": "Established",
+              "use": "A website enquiry reaches the nearest dealer for a test drive.",
+              "related": [
+                "Lead Management",
+                "Dealer Performance Management"
+              ],
+              "doc": "https://www.salesforce.com/automotive/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Vehicle and Asset Management",
@@ -876,7 +1513,15 @@
                 "Vehicle records",
                 "Ownership history",
                 "Service and recall tracking"
-              ]
+              ],
+              "status": "Established",
+              "use": "A recall identifies every affected vehicle and owner.",
+              "related": [
+                "Asset Management",
+                "Connected Assets"
+              ],
+              "doc": "https://www.salesforce.com/automotive/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Stakeholder Management",
@@ -886,7 +1531,15 @@
                 "Relationship mapping",
                 "Household and fleet views",
                 "Interaction history"
-              ]
+              ],
+              "status": "Established",
+              "use": "A fleet manager and their drivers are linked to the same vehicles.",
+              "related": [
+                "Contact Management",
+                "Vehicle and Asset Management"
+              ],
+              "doc": "https://www.salesforce.com/automotive/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Customer Service Management",
@@ -896,7 +1549,15 @@
                 "Vehicle-aware cases",
                 "Appointments",
                 "Recall communication"
-              ]
+              ],
+              "status": "Established",
+              "use": "A driver books a service and the agent sees the vehicle history.",
+              "related": [
+                "Case and Incident Mgmt",
+                "Vehicle and Asset Management"
+              ],
+              "doc": "https://www.salesforce.com/automotive/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Dealer Performance Management",
@@ -906,7 +1567,15 @@
                 "Targets and scorecards",
                 "Sales and service metrics",
                 "Visit planning"
-              ]
+              ],
+              "status": "Established",
+              "use": "A manufacturer compares dealers against targets before a visit.",
+              "related": [
+                "Forecasting",
+                "Partner Management"
+              ],
+              "doc": "https://www.salesforce.com/automotive/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             }
           ]
         },
@@ -921,7 +1590,15 @@
                 "Medication history",
                 "Reconciliation",
                 "Adherence follow-up"
-              ]
+              ],
+              "status": "Established",
+              "use": "A pharmacist reconciles a patient's medicines after discharge.",
+              "related": [
+                "Care Coordination",
+                "FHIR Clinical Data Model"
+              ],
+              "doc": "https://www.salesforce.com/healthcare/cloud/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Care Coordination",
@@ -931,7 +1608,15 @@
                 "Care plans and tasks",
                 "Care team collaboration",
                 "Referrals"
-              ]
+              ],
+              "status": "Established",
+              "use": "A nurse and social worker share one plan for a patient.",
+              "related": [
+                "Therapy Management",
+                "Medication Management"
+              ],
+              "doc": "https://www.salesforce.com/healthcare/cloud/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Therapy Management",
@@ -941,7 +1626,15 @@
                 "Programme enrolment",
                 "Progress tracking",
                 "Patient outreach"
-              ]
+              ],
+              "status": "Established",
+              "use": "A patient starting a specialist drug is enrolled and followed up.",
+              "related": [
+                "Care Coordination",
+                "Program Management"
+              ],
+              "doc": "https://www.salesforce.com/healthcare/cloud/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "FHIR Clinical Data Model",
@@ -951,7 +1644,15 @@
                 "Clinical records",
                 "Interoperability",
                 "Health data integration"
-              ]
+              ],
+              "status": "Established",
+              "use": "Clinical records from another system load in a standard shape.",
+              "related": [
+                "Data Harmonisation",
+                "Care Coordination"
+              ],
+              "doc": "https://www.salesforce.com/healthcare/cloud/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Life Sciences Visit Logging",
@@ -962,7 +1663,15 @@
                 "Fast visit capture",
                 "Compliance records",
                 "Follow-up actions"
-              ]
+              ],
+              "status": "Not confirmed",
+              "use": "A representative records a doctor visit from the car park.",
+              "related": [
+                "Engagement",
+                "Mobile"
+              ],
+              "doc": "https://www.salesforce.com/life-sciences/cloud/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             }
           ]
         },
@@ -977,7 +1686,15 @@
                 "Client and household profiles",
                 "Onboarding",
                 "Service processes"
-              ]
+              ],
+              "status": "Established",
+              "use": "A relationship manager sees a household's accounts before a review.",
+              "related": [
+                "Wealth Management",
+                "Engagement"
+              ],
+              "doc": "https://www.salesforce.com/financial-services/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Insurance",
@@ -987,7 +1704,15 @@
                 "Policy administration support",
                 "Quoting and underwriting",
                 "Claims"
-              ]
+              ],
+              "status": "Established",
+              "use": "A broker views a client's policies and renewal dates together.",
+              "related": [
+                "Claims Service (FNOL)",
+                "Business Rules Engine"
+              ],
+              "doc": "https://www.salesforce.com/financial-services/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Claims Service (FNOL)",
@@ -998,7 +1723,15 @@
                 "Guided claim intake",
                 "Policy verification",
                 "Triage and assignment"
-              ]
+              ],
+              "status": "Not confirmed",
+              "use": "A policyholder reports a car accident and the claim opens at once.",
+              "related": [
+                "Insurance",
+                "Intelligent Document Reader"
+              ],
+              "doc": "https://www.salesforce.com/financial-services/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Wealth Management",
@@ -1008,7 +1741,15 @@
                 "Financial accounts and goals",
                 "Household view",
                 "Client reviews"
-              ]
+              ],
+              "status": "Established",
+              "use": "An adviser checks progress against a client's retirement goal.",
+              "related": [
+                "Banking",
+                "Engagement"
+              ],
+              "doc": "https://www.salesforce.com/financial-services/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             }
           ]
         },
@@ -1023,7 +1764,15 @@
                 "Donor relationships",
                 "Gift processing",
                 "Campaign tracking"
-              ]
+              ],
+              "status": "Established",
+              "use": "A charity follows up major donors before year end.",
+              "related": [
+                "Email Marketing",
+                "Outcome Management"
+              ],
+              "doc": "https://www.salesforce.com/nonprofit/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Program Management",
@@ -1033,7 +1782,15 @@
                 "Enrolment",
                 "Service delivery tracking",
                 "Caseload management"
-              ]
+              ],
+              "status": "Established",
+              "use": "A youth programme tracks who attended which sessions.",
+              "related": [
+                "Outcome Management",
+                "Benefit Management"
+              ],
+              "doc": "https://www.salesforce.com/nonprofit/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Outcome Management",
@@ -1043,7 +1800,15 @@
                 "Outcome and indicator definition",
                 "Results tracking",
                 "Funder reporting"
-              ]
+              ],
+              "status": "Established",
+              "use": "A charity shows funders how many participants found work.",
+              "related": [
+                "Program Management",
+                "Analytics and Reporting"
+              ],
+              "doc": "https://www.salesforce.com/nonprofit/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             }
           ]
         },
@@ -1058,7 +1823,15 @@
                 "Online applications",
                 "Review workflow",
                 "Fees and renewals"
-              ]
+              ],
+              "status": "Established",
+              "use": "A business applies for a trading licence online and tracks it.",
+              "related": [
+                "Inspection Management",
+                "Business Rules Engine"
+              ],
+              "doc": "https://www.salesforce.com/government/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Grants Management",
@@ -1068,7 +1841,15 @@
                 "Application intake and review",
                 "Award and budget tracking",
                 "Compliance reporting"
-              ]
+              ],
+              "status": "Established",
+              "use": "A council scores applications and monitors how awards are spent.",
+              "related": [
+                "Fundraising",
+                "Program Management"
+              ],
+              "doc": "https://www.salesforce.com/government/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Benefit Management",
@@ -1078,7 +1859,15 @@
                 "Eligibility assessment",
                 "Enrolment",
                 "Disbursement tracking"
-              ]
+              ],
+              "status": "Established",
+              "use": "An applicant's eligibility is checked consistently.",
+              "related": [
+                "Business Rules Engine",
+                "Program Management"
+              ],
+              "doc": "https://www.salesforce.com/government/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Inspection Management",
@@ -1088,7 +1877,15 @@
                 "Scheduling",
                 "Mobile checklists",
                 "Violations and enforcement"
-              ]
+              ],
+              "status": "Established",
+              "use": "An inspector completes a checklist on site and records violations.",
+              "related": [
+                "Licensing and Permitting",
+                "Field Service"
+              ],
+              "doc": "https://www.salesforce.com/government/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Missionforce Foundry",
@@ -1099,7 +1896,17 @@
                 "Own model training",
                 "Classified and air-gapped deployment",
                 "Agent and app building"
-              ]
+              ],
+              "status": "GA",
+              "use": "An agency builds agents in an environment it controls.",
+              "related": [
+                "Agentforce",
+                "Security"
+              ],
+              "doc": "https://www.salesforce.com/government/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/",
+              "source": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/",
+              "verified": "2026-12-22"
             }
           ]
         },
@@ -1114,7 +1921,15 @@
                 "Prebuilt use-case templates",
                 "Model scores in records",
                 "Recommended actions"
-              ]
+              ],
+              "status": "Established",
+              "use": "A case is scored for escalation risk as it arrives.",
+              "related": [
+                "Predictive Insight",
+                "Decision"
+              ],
+              "doc": "https://www.salesforce.com/industries/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Action Launcher",
@@ -1124,7 +1939,15 @@
                 "Quick action search",
                 "Guided processes",
                 "Role-specific actions"
-              ]
+              ],
+              "status": "Established",
+              "use": "A branch worker finds \"replace card\" without hunting through menus.",
+              "related": [
+                "Discovery Framework",
+                "Click Config / Development"
+              ],
+              "doc": "https://www.salesforce.com/industries/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Data Processing Engine",
@@ -1134,7 +1957,15 @@
                 "Batch calculations",
                 "Data roll-ups",
                 "Writeback to records"
-              ]
+              ],
+              "status": "Established",
+              "use": "Nightly totals of each household's balances are refreshed.",
+              "related": [
+                "Calculated Insights",
+                "Scheduled Jobs"
+              ],
+              "doc": "https://www.salesforce.com/industries/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Business Rules Engine",
@@ -1144,7 +1975,15 @@
                 "Decision tables",
                 "Expression sets",
                 "Reusable rules"
-              ]
+              ],
+              "status": "Established",
+              "use": "An underwriting team changes an eligibility threshold without code.",
+              "related": [
+                "Decision",
+                "Rules Based Actions"
+              ],
+              "doc": "https://www.salesforce.com/industries/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Decision",
@@ -1154,7 +1993,15 @@
                 "Consistent outcomes",
                 "Explainable decisions",
                 "Audit trail"
-              ]
+              ],
+              "status": "Established",
+              "use": "An applicant is told why they did not qualify.",
+              "related": [
+                "Business Rules Engine",
+                "Benefit Management"
+              ],
+              "doc": "https://www.salesforce.com/industries/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Discovery Framework",
@@ -1164,7 +2011,15 @@
                 "Reusable questions",
                 "Guided data capture",
                 "Response storage"
-              ]
+              ],
+              "status": "Established",
+              "use": "A needs assessment is filled in during a client meeting.",
+              "related": [
+                "Engagement",
+                "Surveys"
+              ],
+              "doc": "https://www.salesforce.com/industries/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Engagement",
@@ -1174,7 +2029,15 @@
                 "Meeting preparation",
                 "Interaction notes",
                 "Follow-up actions"
-              ]
+              ],
+              "status": "Established",
+              "use": "An adviser prepares an agenda and records follow-ups.",
+              "related": [
+                "Wealth Management",
+                "Banking"
+              ],
+              "doc": "https://www.salesforce.com/industries/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Identity Verification",
@@ -1184,7 +2047,15 @@
                 "Verification steps in the console",
                 "Configurable methods",
                 "Verification records"
-              ]
+              ],
+              "status": "Established",
+              "use": "A caller is verified before account details are discussed.",
+              "related": [
+                "Privacy and Identity",
+                "Phone Integration"
+              ],
+              "doc": "https://www.salesforce.com/industries/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Intelligent Document Reader",
@@ -1194,7 +2065,15 @@
                 "Document capture",
                 "Field extraction",
                 "Record updates"
-              ]
+              ],
+              "status": "Established",
+              "use": "Details from a payslip are pulled into an application.",
+              "related": [
+                "Intelligent Form Reader",
+                "Intelligent Context"
+              ],
+              "doc": "https://www.salesforce.com/industries/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             },
             {
               "name": "Intelligent Form Reader",
@@ -1204,7 +2083,15 @@
                 "Form text extraction",
                 "Field mapping",
                 "Less manual entry"
-              ]
+              ],
+              "status": "Established",
+              "use": "Paper claim forms become records without retyping.",
+              "related": [
+                "Intelligent Document Reader",
+                "Claims Service (FNOL)"
+              ],
+              "doc": "https://www.salesforce.com/industries/",
+              "pricing": "https://www.salesforce.com/editions-pricing/overview/"
             }
           ]
         }
@@ -1226,7 +2113,18 @@
             "Agent building",
             "Actions across apps",
             "Guardrails and oversight"
-          ]
+          ],
+          "status": "Established",
+          "use": "A company launches an agent that resolves order queries.",
+          "related": [
+            "Agent Script",
+            "Agent Observability and Testing"
+          ],
+          "former": "Einstein Copilot",
+          "doc": "https://www.salesforce.com/agentforce/",
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Marketing Intelligence",
@@ -1236,7 +2134,17 @@
             "Cross-channel data",
             "Performance dashboards",
             "AI insights"
-          ]
+          ],
+          "status": "Established",
+          "use": "A marketer sees return across all ad platforms in one view.",
+          "related": [
+            "Marketing Analytics",
+            "Palmata"
+          ],
+          "doc": "https://www.salesforce.com/marketing/pricing/",
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/marketing/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Connected Assets",
@@ -1246,7 +2154,14 @@
             "Asset telemetry",
             "Health monitoring",
             "Triggered service"
-          ]
+          ],
+          "status": "Established",
+          "use": "A lift's sensor readings trigger maintenance.",
+          "related": [
+            "Connected Devices / IOT",
+            "Field Service"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/"
         },
         {
           "name": "Large Scale Ingestion",
@@ -1256,7 +2171,14 @@
             "Bulk and streaming intake",
             "Connectors",
             "Processing at scale"
-          ]
+          ],
+          "status": "Established",
+          "use": "Millions of meter readings load each day.",
+          "related": [
+            "Data Ingestion and Zero Copy",
+            "Big Data"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/"
         },
         {
           "name": "Rules Based Actions",
@@ -1266,7 +2188,14 @@
             "Condition rules",
             "Automated tasks and cases",
             "Real-time response"
-          ]
+          ],
+          "status": "Established",
+          "use": "A temperature breach creates a case automatically.",
+          "related": [
+            "Business Rules Engine",
+            "Connected Assets"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/"
         },
         {
           "name": "Predictive Insight",
@@ -1276,7 +2205,14 @@
             "Scoring",
             "Churn and conversion predictions",
             "Recommendations"
-          ]
+          ],
+          "status": "Established",
+          "use": "Customers likely to leave are flagged for a call.",
+          "related": [
+            "AI Accelerator",
+            "Sales AI"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/"
         },
         {
           "name": "Analytics and Reporting",
@@ -1286,7 +2222,14 @@
             "Operational reporting",
             "Trend analysis",
             "Dashboards"
-          ]
+          ],
+          "status": "Established",
+          "use": "Operations tracks device faults by model.",
+          "related": [
+            "Dashboard and Reporting",
+            "Tableau Next"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/"
         },
         {
           "name": "Sales AI",
@@ -1296,7 +2239,15 @@
             "Lead and opportunity scoring",
             "Drafted emails",
             "Call summaries"
-          ]
+          ],
+          "status": "Established",
+          "use": "A rep gets a call summary and a drafted follow-up.",
+          "related": [
+            "Sales Workspace",
+            "AI Sales Development Agent"
+          ],
+          "former": "Sales Cloud Einstein",
+          "pricing": "https://www.salesforce.com/agentforce/pricing/"
         },
         {
           "name": "Service AI",
@@ -1306,7 +2257,15 @@
             "Case classification",
             "Reply recommendations",
             "Summaries"
-          ]
+          ],
+          "status": "Established",
+          "use": "Incoming cases are categorised without manual triage.",
+          "related": [
+            "Service Rep Assistant",
+            "Omni-Channel Routing"
+          ],
+          "former": "Service Cloud Einstein",
+          "pricing": "https://www.salesforce.com/agentforce/pricing/"
         },
         {
           "name": "Marketing AI",
@@ -1316,7 +2275,15 @@
             "Engagement scoring",
             "Send-time optimisation",
             "Content generation"
-          ]
+          ],
+          "status": "Established",
+          "use": "Each contact receives email at the time they usually open it.",
+          "related": [
+            "Campaign Optimization",
+            "Email Marketing"
+          ],
+          "former": "Marketing Cloud Einstein",
+          "pricing": "https://www.salesforce.com/agentforce/pricing/"
         },
         {
           "name": "Community AI",
@@ -1326,7 +2293,14 @@
             "Content recommendations",
             "Search relevance",
             "Automated answers"
-          ]
+          ],
+          "status": "Established",
+          "use": "A portal suggests the article that answers a question.",
+          "related": [
+            "User Community",
+            "Self-Service Community"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/"
         },
         {
           "name": "Commerce AI",
@@ -1336,7 +2310,15 @@
             "Product recommendations",
             "Predictive sorting",
             "Merchandising insight"
-          ]
+          ],
+          "status": "Established",
+          "use": "Product order changes to suit each shopper.",
+          "related": [
+            "Personalisation and Recommendations",
+            "Shopper Agent"
+          ],
+          "former": "Commerce Cloud Einstein",
+          "pricing": "https://www.salesforce.com/agentforce/pricing/"
         },
         {
           "name": "Job-Ready Agents",
@@ -1347,7 +2329,14 @@
             "Job-specific subagents",
             "Prebuilt actions",
             "Faster deployment"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "An HR team deploys a prebuilt agent for leave questions.",
+          "related": [
+            "Agentforce",
+            "AI Skills"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/"
         },
         {
           "name": "Long-Horizon Agents",
@@ -1358,7 +2347,17 @@
             "Retained context",
             "Adapting plans",
             "Human checkpoints"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "An agent works a renewal over several weeks, checking in with the owner.",
+          "related": [
+            "Agent Memory",
+            "Multi-Agent Orchestration"
+          ],
+          "doc": "https://www.salesforce.com/agentforce/",
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Multi-Agent Orchestration",
@@ -1369,7 +2368,17 @@
             "Task delegation",
             "Shared context",
             "Coordinated outcomes"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A billing agent and a shipping agent solve one query together.",
+          "related": [
+            "Third-Party Agent Orchestration (A2A)",
+            "Agent Fabric"
+          ],
+          "doc": "https://www.salesforce.com/agentforce/multi-agent-orchestration/",
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/multi-agent-orchestration/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Koa CRM Reasoning Model",
@@ -1380,7 +2389,16 @@
             "CRM-specific reasoning",
             "Agent decision quality",
             "Salesforce-hosted model"
-          ]
+          ],
+          "status": "Pilot",
+          "use": "A pilot team compares agent decisions on CRM tasks.",
+          "related": [
+            "Agentforce",
+            "Sales AI"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/news/press-releases/2026/09/15/koa-reasoning-model/",
+          "verified": "2026-12-22"
         },
         {
           "name": "AI Skills",
@@ -1391,7 +2409,17 @@
             "Skill creation",
             "Reuse across teams",
             "Consistent execution"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A good account-review routine is saved and reused by the team.",
+          "related": [
+            "Agentforce Coworker",
+            "Prompt Builder"
+          ],
+          "doc": "https://www.salesforce.com/agentforce/",
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Prompt Builder",
@@ -1402,7 +2430,14 @@
             "Prompt templates",
             "Data grounding",
             "Testing and versioning"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A team standardises how follow-up emails are drafted.",
+          "related": [
+            "AI Skills",
+            "Agentforce"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/"
         },
         {
           "name": "Agent Optimizer",
@@ -1413,7 +2448,17 @@
             "Bottleneck detection",
             "Performance reporting",
             "Tuning recommendations"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A slow agent step is identified and tuned.",
+          "related": [
+            "Agent Observability and Testing",
+            "Agent Tracing"
+          ],
+          "doc": "https://www.salesforce.com/agentforce/agent-builder/",
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/agent-builder/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Agent Observability and Testing",
@@ -1424,7 +2469,17 @@
             "Test cases at scale",
             "Session traces",
             "Quality and usage metrics"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "Hundreds of test questions are run before go-live.",
+          "related": [
+            "Agent Tracing",
+            "Agent Optimizer"
+          ],
+          "doc": "https://www.salesforce.com/agentforce/observability/",
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/observability/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Agentforce Voice",
@@ -1435,7 +2490,17 @@
             "Natural voice conversations",
             "Phone and digital channels",
             "Handoff to people"
-          ]
+          ],
+          "status": "GA",
+          "use": "A caller changes a booking by talking to an agent.",
+          "related": [
+            "Autonomous Scheduling with Voice",
+            "Agentforce Contact Center"
+          ],
+          "doc": "https://www.salesforce.com/agentforce/voice/",
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/voice/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Agent Script",
@@ -1446,7 +2511,17 @@
             "Deterministic steps",
             "Blend of rules and reasoning",
             "Predictable outcomes"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A refund agent must always verify identity first.",
+          "related": [
+            "Agentforce",
+            "Business Rules Engine"
+          ],
+          "doc": "https://www.salesforce.com/agentforce/script/",
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/agentforce/script/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Agent Identity",
@@ -1457,7 +2532,16 @@
             "Per-agent identity",
             "Least-privilege access",
             "Accountability for actions"
-          ]
+          ],
+          "status": "GA",
+          "use": "An audit shows which agent changed a record.",
+          "related": [
+            "Single Sign On",
+            "Auditing and Logging"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Agent Memory",
@@ -1468,7 +2552,16 @@
             "Persistent memory",
             "Knowledge graph",
             "Governed access"
-          ]
+          ],
+          "status": "GA",
+          "use": "An agent remembers a customer prefers email.",
+          "related": [
+            "Context Assembly",
+            "Intelligent Context"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Intelligent Context",
@@ -1479,7 +2572,16 @@
             "Document processing",
             "Content structuring",
             "Better agent grounding"
-          ]
+          ],
+          "status": "GA",
+          "use": "Policy documents are prepared so agents answer from them.",
+          "related": [
+            "Unstructured Data and Vector Search",
+            "Agent Memory"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Context Assembly",
@@ -1490,7 +2592,16 @@
             "Task-specific context",
             "Permission-aware retrieval",
             "Less noise for agents"
-          ]
+          ],
+          "status": "GA",
+          "use": "An agent pulls only the records its task and permissions allow.",
+          "related": [
+            "Agent Memory",
+            "Data Governance"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Agent Tracing",
@@ -1501,7 +2612,16 @@
             "Step-by-step trace",
             "Troubleshooting",
             "Audit of actions"
-          ]
+          ],
+          "status": "Beta",
+          "use": "An admin checks why an agent gave a wrong answer.",
+          "related": [
+            "Agent Observability and Testing",
+            "Agent Optimizer"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+          "verified": "2026-12-22"
         }
       ]
     },
@@ -1522,7 +2642,16 @@
             "CRM work from Claude",
             "Sales, marketing, revenue and commerce skills",
             "Permission-aware access"
-          ]
+          ],
+          "status": "GA",
+          "use": "A rep updates an opportunity while drafting in Claude.",
+          "related": [
+            "Salesforce Skills for Claude",
+            "Headless Toolkit (MCP, API, CLI)"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Salesforce Skills for Claude",
@@ -1533,7 +2662,14 @@
             "Sales tasks",
             "Marketing and commerce tasks",
             "Revenue tasks"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A rep runs a meeting-preparation skill in Claude.",
+          "related": [
+            "Claudeforce (Salesforce in Claude)",
+            "AI Skills"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/"
         },
         {
           "name": "Slackforce (Salesforce in Slack)",
@@ -1544,7 +2680,15 @@
             "Records in conversations",
             "Visualisations and surfaces",
             "Actions from Slack"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A manager approves a discount without leaving Slack.",
+          "related": [
+            "Mass Collaboration (Slack)",
+            "Slackbot"
+          ],
+          "doc": "https://www.salesforce.com/slack/",
+          "pricing": "https://www.salesforce.com/slack/pricing/"
         },
         {
           "name": "Agentforce Coworker",
@@ -1555,7 +2699,16 @@
             "Ask and act from search",
             "Conversation history",
             "Task completion"
-          ]
+          ],
+          "status": "GA",
+          "use": "A user asks the search bar to prepare an account summary.",
+          "related": [
+            "AI Skills",
+            "Agent Memory"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Headless Toolkit (MCP, API, CLI)",
@@ -1566,7 +2719,18 @@
             "Salesforce MCP Server",
             "APIs and command line",
             "Metadata and identity grounding"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A company builds its own app that uses Salesforce behind the scenes.",
+          "related": [
+            "API",
+            "Headless Experience Layer"
+          ],
+          "former": "Headless 360",
+          "doc": "https://www.salesforce.com/headless/",
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/headless/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Headless Experience Layer",
@@ -1577,7 +2741,16 @@
             "Interactive widgets",
             "Consistent UI across assistants",
             "Partner widgets expected 2027"
-          ]
+          ],
+          "status": "Announced",
+          "use": "A quote approval form appears inside an AI assistant.",
+          "related": [
+            "Headless Toolkit (MCP, API, CLI)",
+            "ChatGPTforce (Salesforce in ChatGPT)"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/",
+          "verified": "2026-12-22"
         },
         {
           "name": "ChatGPTforce (Salesforce in ChatGPT)",
@@ -1588,7 +2761,16 @@
             "CRM data and actions in ChatGPT",
             "Sales, marketing and revenue skills",
             "Voice interaction"
-          ]
+          ],
+          "status": "GA",
+          "use": "A seller asks ChatGPT for their open deals.",
+          "related": [
+            "Claudeforce (Salesforce in Claude)",
+            "Geminiforce (Salesforce in Gemini)"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Geminiforce (Salesforce in Gemini)",
@@ -1599,7 +2781,16 @@
             "CRM work from Gemini",
             "Slack access",
             "Tableau insight"
-          ]
+          ],
+          "status": "Beta",
+          "use": "A seller prepares a pitch from Gemini using CRM data.",
+          "related": [
+            "Copilotforce (Salesforce in Microsoft Copilot)",
+            "Tableau MCP"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Copilotforce (Salesforce in Microsoft Copilot)",
@@ -1610,7 +2801,16 @@
             "CRM work from Copilot",
             "Teams integration (pilot)",
             "Zero-copy data with Microsoft Fabric"
-          ]
+          ],
+          "status": "Beta",
+          "use": "A user checks an account from Microsoft Copilot.",
+          "related": [
+            "Geminiforce (Salesforce in Gemini)",
+            "Data Ingestion and Zero Copy"
+          ],
+          "pricing": "https://www.salesforce.com/agentforce/pricing/",
+          "source": "https://www.salesforce.com/news/stories/copilotforce-announcement/",
+          "verified": "2026-12-22"
         }
       ]
     },
@@ -1631,7 +2831,15 @@
             "Prebuilt connectors",
             "Streaming and batch",
             "Zero-copy federation"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "Warehouse data is queried without copying it.",
+          "related": [
+            "Data Harmonisation",
+            "Large Scale Ingestion"
+          ],
+          "doc": "https://www.salesforce.com/data/",
+          "pricing": "https://www.salesforce.com/data/pricing/"
         },
         {
           "name": "Data Harmonisation",
@@ -1642,7 +2850,15 @@
             "Data mapping",
             "Transformations",
             "Standard data model"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "Two systems' customer fields are mapped to one model.",
+          "related": [
+            "Identity Resolution",
+            "FHIR Clinical Data Model"
+          ],
+          "doc": "https://www.salesforce.com/data/",
+          "pricing": "https://www.salesforce.com/data/pricing/"
         },
         {
           "name": "Identity Resolution",
@@ -1653,7 +2869,15 @@
             "Match rules",
             "Reconciliation rules",
             "Unified identifiers"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "Three records for the same person are matched.",
+          "related": [
+            "Unified Customer Profile",
+            "Data Harmonisation"
+          ],
+          "doc": "https://www.salesforce.com/data/",
+          "pricing": "https://www.salesforce.com/data/pricing/"
         },
         {
           "name": "Unified Customer Profile",
@@ -1664,7 +2888,15 @@
             "360-degree view",
             "Profile access in CRM",
             "Basis for segmentation"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "An agent sees purchases, cases and web visits together.",
+          "related": [
+            "Identity Resolution",
+            "Customer Segmentation"
+          ],
+          "doc": "https://www.salesforce.com/data/",
+          "pricing": "https://www.salesforce.com/data/pricing/"
         },
         {
           "name": "Calculated Insights",
@@ -1675,7 +2907,15 @@
             "Lifetime value and scores",
             "Reusable measures",
             "Use in segments"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "Lifetime value is calculated and used to prioritise service.",
+          "related": [
+            "Data Processing Engine",
+            "Customer Segmentation"
+          ],
+          "doc": "https://www.salesforce.com/data/",
+          "pricing": "https://www.salesforce.com/data/pricing/"
         },
         {
           "name": "Real-Time Data Activation",
@@ -1686,7 +2926,15 @@
             "Real-time triggers",
             "Activation targets",
             "Live personalisation"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "An abandoned basket triggers a message within minutes.",
+          "related": [
+            "Journey Management",
+            "Personalisation and Recommendations"
+          ],
+          "doc": "https://www.salesforce.com/data/",
+          "pricing": "https://www.salesforce.com/data/pricing/"
         },
         {
           "name": "Unstructured Data and Vector Search",
@@ -1697,7 +2945,15 @@
             "Vector and hybrid search",
             "Retrieval for agents",
             "Document indexing"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "An agent finds the right clause in thousands of contracts.",
+          "related": [
+            "Intelligent Context",
+            "Knowledgebase"
+          ],
+          "doc": "https://www.salesforce.com/data/",
+          "pricing": "https://www.salesforce.com/data/pricing/"
         },
         {
           "name": "Data Governance",
@@ -1708,7 +2964,15 @@
             "Classification and tagging",
             "Access policies",
             "Lineage"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "Sensitive fields are tagged and hidden from most users.",
+          "related": [
+            "Privacy and Identity",
+            "Salesforce Catalog"
+          ],
+          "doc": "https://www.salesforce.com/data/",
+          "pricing": "https://www.salesforce.com/data/pricing/"
         },
         {
           "name": "Data 360 MCP Server",
@@ -1719,7 +2983,15 @@
             "Data access for agents",
             "Standard protocol",
             "Governed queries"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "An AI tool queries customer data under existing controls.",
+          "related": [
+            "MCP Servers",
+            "Headless Toolkit (MCP, API, CLI)"
+          ],
+          "doc": "https://www.salesforce.com/data/",
+          "pricing": "https://www.salesforce.com/data/pricing/"
         },
         {
           "name": "Informatica Data Management",
@@ -1730,7 +3002,17 @@
             "Data integration",
             "Data quality and master data",
             "Catalogue and governance"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "Duplicate supplier records are cleaned across systems.",
+          "related": [
+            "Data Governance",
+            "Headless Data Management"
+          ],
+          "doc": "https://www.salesforce.com/informatica/",
+          "pricing": "https://www.salesforce.com/data/pricing/",
+          "source": "https://www.salesforce.com/informatica/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Headless Data Management",
@@ -1741,7 +3023,16 @@
             "Agentic data workflows",
             "API and MCP access",
             "Automation of data tasks"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A developer's agent builds a data pipeline on request.",
+          "related": [
+            "Informatica Data Management",
+            "Data 360 MCP Server"
+          ],
+          "former": "Informatica Headless",
+          "doc": "https://www.salesforce.com/informatica/",
+          "pricing": "https://www.salesforce.com/data/pricing/"
         },
         {
           "name": "Salesforce Catalog",
@@ -1752,7 +3043,17 @@
             "Data discovery",
             "Shared definitions",
             "Context for agents"
-          ]
+          ],
+          "status": "GA",
+          "use": "An analyst finds the agreed definition of \"active customer\".",
+          "related": [
+            "Data Governance",
+            "Tableau Knowledge"
+          ],
+          "doc": "https://www.salesforce.com/data/",
+          "pricing": "https://www.salesforce.com/data/pricing/",
+          "source": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+          "verified": "2026-12-22"
         }
       ]
     },
@@ -1772,7 +3073,15 @@
             "Pipeline and revenue dashboards",
             "Merchant metrics",
             "Trend analysis"
-          ]
+          ],
+          "status": "Established",
+          "use": "A manager compares merchant sales by month.",
+          "related": [
+            "Forecasting",
+            "Merchant Communities"
+          ],
+          "doc": "https://www.salesforce.com/analytics/",
+          "pricing": "https://www.salesforce.com/analytics/pricing/"
         },
         {
           "name": "Analytics Templating",
@@ -1782,7 +3091,15 @@
             "Ready-made dashboards",
             "Guided setup",
             "Reusable designs"
-          ]
+          ],
+          "status": "Established",
+          "use": "A new team starts with a ready-made pipeline dashboard.",
+          "related": [
+            "Dashboard and Reporting",
+            "Analytics Apps"
+          ],
+          "doc": "https://www.salesforce.com/analytics/",
+          "pricing": "https://www.salesforce.com/analytics/pricing/"
         },
         {
           "name": "Marketing Analytics",
@@ -1792,7 +3109,15 @@
             "Campaign performance",
             "Channel attribution",
             "Engagement trends"
-          ]
+          ],
+          "status": "Established",
+          "use": "A marketer sees which channel drives conversions.",
+          "related": [
+            "Marketing Intelligence",
+            "Campaign Management"
+          ],
+          "doc": "https://www.salesforce.com/analytics/",
+          "pricing": "https://www.salesforce.com/analytics/pricing/"
         },
         {
           "name": "Security and Auditing Analytics",
@@ -1802,7 +3127,15 @@
             "Event monitoring",
             "Usage anomalies",
             "Audit dashboards"
-          ]
+          ],
+          "status": "Established",
+          "use": "An unusual bulk export is spotted.",
+          "related": [
+            "Auditing and Logging",
+            "Security Mesh"
+          ],
+          "doc": "https://www.salesforce.com/analytics/",
+          "pricing": "https://www.salesforce.com/analytics/pricing/"
         },
         {
           "name": "Finance",
@@ -1812,7 +3145,15 @@
             "Revenue reporting",
             "Forecast analysis",
             "Profitability views"
-          ]
+          ],
+          "status": "Established",
+          "use": "Finance reconciles booked revenue against forecast.",
+          "related": [
+            "Revenue Management",
+            "Finance Apps"
+          ],
+          "doc": "https://www.salesforce.com/analytics/",
+          "pricing": "https://www.salesforce.com/analytics/pricing/"
         },
         {
           "name": "Service Analytics",
@@ -1822,7 +3163,15 @@
             "Case volume and resolution",
             "SLA performance",
             "Agent productivity"
-          ]
+          ],
+          "status": "Established",
+          "use": "A service lead finds why resolution times rose.",
+          "related": [
+            "Case and Incident Mgmt",
+            "Reporting and Analytics"
+          ],
+          "doc": "https://www.salesforce.com/analytics/",
+          "pricing": "https://www.salesforce.com/analytics/pricing/"
         },
         {
           "name": "ISV Performance Analytics",
@@ -1832,7 +3181,15 @@
             "Usage metrics",
             "Subscriber insight",
             "Adoption trends"
-          ]
+          ],
+          "status": "Established",
+          "use": "A partner sees which features subscribers use.",
+          "related": [
+            "ISV / App Packaging",
+            "ISV Community"
+          ],
+          "doc": "https://www.salesforce.com/analytics/",
+          "pricing": "https://www.salesforce.com/analytics/pricing/"
         },
         {
           "name": "Geo Data Mapping",
@@ -1842,7 +3199,15 @@
             "Map charts",
             "Territory views",
             "Location analysis"
-          ]
+          ],
+          "status": "Established",
+          "use": "Sales coverage gaps are shown on a map.",
+          "related": [
+            "Territory Management",
+            "Dashboard and Reporting"
+          ],
+          "doc": "https://www.salesforce.com/analytics/",
+          "pricing": "https://www.salesforce.com/analytics/pricing/"
         },
         {
           "name": "Tableau Next",
@@ -1853,7 +3218,17 @@
             "Semantic layer",
             "Conversational analysis",
             "Insights in the flow of work"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "An executive asks a question in plain English and gets a chart.",
+          "related": [
+            "Tableau Knowledge",
+            "Tableau MCP"
+          ],
+          "doc": "https://www.salesforce.com/analytics/tableau-next/",
+          "pricing": "https://www.salesforce.com/analytics/pricing/",
+          "source": "https://www.salesforce.com/analytics/tableau-next/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Tableau MCP",
@@ -1864,7 +3239,17 @@
             "Self-hosted server",
             "Access from AI assistants",
             "Governed data queries"
-          ]
+          ],
+          "status": "GA",
+          "use": "An AI assistant answers from a governed dashboard.",
+          "related": [
+            "Tableau Next",
+            "MCP Servers"
+          ],
+          "doc": "https://www.salesforce.com/analytics/",
+          "pricing": "https://www.salesforce.com/analytics/pricing/",
+          "source": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Tableau Knowledge",
@@ -1875,7 +3260,17 @@
             "Metric definitions",
             "Knowledge graph",
             "Consistent answers"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "Two teams get the same figure for churn.",
+          "related": [
+            "Salesforce Catalog",
+            "Tableau Next"
+          ],
+          "doc": "https://www.salesforce.com/analytics/",
+          "pricing": "https://www.salesforce.com/analytics/pricing/",
+          "source": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+          "verified": "2026-12-22"
         }
       ]
     },
@@ -1895,6 +3290,12 @@
             "Sales productivity tools",
             "Document and quote apps",
             "Prebuilt integrations"
+          ],
+          "status": "Established",
+          "use": "A team adds an e-signature app to close deals.",
+          "related": [
+            "Configure, Price, Quote",
+            "ISV / App Packaging"
           ]
         },
         {
@@ -1905,6 +3306,12 @@
             "Event and campaign tools",
             "Data enrichment",
             "Channel connectors"
+          ],
+          "status": "Established",
+          "use": "An event platform feeds attendees into campaigns.",
+          "related": [
+            "Campaign Management",
+            "Connector APIs"
           ]
         },
         {
@@ -1915,6 +3322,12 @@
             "Telephony and messaging",
             "Surveys and feedback",
             "Support tools"
+          ],
+          "status": "Established",
+          "use": "A survey app gathers feedback after each case.",
+          "related": [
+            "Surveys",
+            "Service Analytics"
           ]
         },
         {
@@ -1925,6 +3338,12 @@
             "Deployment and backup",
             "Data tools",
             "Admin utilities"
+          ],
+          "status": "Established",
+          "use": "An admin installs a tool to compare org configurations.",
+          "related": [
+            "Development Management",
+            "Backup and Recover"
           ]
         },
         {
@@ -1935,6 +3354,12 @@
             "Recruiting",
             "Onboarding",
             "Employee service"
+          ],
+          "status": "Established",
+          "use": "New joiners complete onboarding tasks on the platform.",
+          "related": [
+            "Workflow Management",
+            "MyTrailhead Corporate Training"
           ]
         },
         {
@@ -1945,6 +3370,12 @@
             "Invoicing and billing",
             "Accounting",
             "Expense handling"
+          ],
+          "status": "Established",
+          "use": "Invoices are raised from closed opportunities.",
+          "related": [
+            "Revenue Management",
+            "Enterprise Resource Planning"
           ]
         },
         {
@@ -1955,6 +3386,12 @@
             "Inventory and supply",
             "Financials",
             "Order processing"
+          ],
+          "status": "Established",
+          "use": "Stock and order data sit alongside customer records.",
+          "related": [
+            "Order Management",
+            "eCommerce"
           ]
         },
         {
@@ -1965,6 +3402,12 @@
             "Project management",
             "Document collaboration",
             "Messaging integrations"
+          ],
+          "status": "Established",
+          "use": "Project tasks are created when a deal closes.",
+          "related": [
+            "Mass Collaboration (Slack)",
+            "Workflow Management"
           ]
         },
         {
@@ -1975,6 +3418,12 @@
             "Specialised dashboards",
             "Data preparation",
             "Visualisation"
+          ],
+          "status": "Established",
+          "use": "A specialist dashboard app is added for a sales process.",
+          "related": [
+            "Analytics Templating",
+            "Tableau Next"
           ]
         },
         {
@@ -1985,6 +3434,12 @@
             "Prebuilt data models",
             "Sector processes",
             "Faster implementation"
+          ],
+          "status": "Established",
+          "use": "An insurer starts from a packaged claims solution.",
+          "related": [
+            "Insurance",
+            "AI Accelerator"
           ]
         }
       ]
@@ -2005,7 +3460,14 @@
             "Help documentation",
             "Trailhead and community",
             "Online case support"
-          ]
+          ],
+          "status": "Established",
+          "use": "A small business logs a case online.",
+          "related": [
+            "Salesforce Premier Success",
+            "Trailhead"
+          ],
+          "pricing": "https://www.salesforce.com/services/pricing/"
         },
         {
           "name": "Salesforce Premier Success",
@@ -2015,7 +3477,17 @@
             "Priority support",
             "Expert guidance",
             "Proactive resources"
-          ]
+          ],
+          "status": "Established",
+          "use": "A growing company gets faster help with a production issue.",
+          "related": [
+            "Salesforce Basic Success",
+            "Salesforce Signature Success"
+          ],
+          "doc": "https://www.salesforce.com/services/success-plans/overview/premier-success-plans/",
+          "pricing": "https://www.salesforce.com/services/pricing/",
+          "source": "https://www.salesforce.com/services/success-plans/overview/premier-success-plans/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Salesforce Signature Success",
@@ -2025,7 +3497,17 @@
             "Named technical contacts",
             "Proactive monitoring",
             "Fastest response"
-          ]
+          ],
+          "status": "Established",
+          "use": "A bank has proactive monitoring through its peak season.",
+          "related": [
+            "Salesforce Premier Success",
+            "Advisory Services"
+          ],
+          "doc": "https://www.salesforce.com/services/pricing/",
+          "pricing": "https://www.salesforce.com/services/pricing/",
+          "source": "https://www.salesforce.com/services/pricing/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Advisory Services",
@@ -2035,6 +3517,12 @@
             "Architecture advice",
             "Roadmapping",
             "Adoption planning"
+          ],
+          "status": "Established",
+          "use": "An architect reviews the design before a major rollout.",
+          "related": [
+            "Salesforce Signature Success",
+            "Trailblazer User Community"
           ]
         },
         {
@@ -2045,7 +3533,15 @@
             "Guided learning paths",
             "Hands-on practice",
             "Badges and certification preparation"
-          ]
+          ],
+          "status": "Established",
+          "use": "A new admin learns the basics before go-live.",
+          "related": [
+            "Trailhead Classroom Training",
+            "MyTrailhead Corporate Training"
+          ],
+          "source": "https://trailhead.salesforce.com/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Trailhead Classroom Training",
@@ -2055,6 +3551,12 @@
             "Role-based courses",
             "Live instruction",
             "Certification preparation"
+          ],
+          "status": "Established",
+          "use": "A team takes an instructor-led developer course.",
+          "related": [
+            "Trailhead",
+            "Webinars"
           ]
         },
         {
@@ -2065,6 +3567,12 @@
             "Product announcements",
             "Demos",
             "Networking"
+          ],
+          "status": "Established",
+          "use": "A customer sees new features at a local event.",
+          "related": [
+            "Dreamforce Annual Salesforce Event",
+            "Local User Communities"
           ]
         },
         {
@@ -2075,7 +3583,16 @@
             "Keynotes and launches",
             "Training sessions",
             "Networking"
-          ]
+          ],
+          "status": "Established",
+          "use": "A team plans its roadmap around the annual announcements.",
+          "related": [
+            "Global World Tour Events",
+            "Community Conferences"
+          ],
+          "doc": "https://www.salesforce.com/dreamforce/",
+          "source": "https://www.salesforce.com/dreamforce/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Partner Community Support",
@@ -2085,6 +3602,12 @@
             "Partner cases",
             "Enablement material",
             "Collaboration"
+          ],
+          "status": "Established",
+          "use": "A consulting partner gets help with a client issue.",
+          "related": [
+            "ISV Community",
+            "Partner Management"
           ]
         },
         {
@@ -2095,6 +3618,12 @@
             "Live and recorded sessions",
             "Release updates",
             "Questions and answers"
+          ],
+          "status": "Established",
+          "use": "An admin watches a release readiness session.",
+          "related": [
+            "Trailhead",
+            "Community Support"
           ]
         },
         {
@@ -2105,6 +3634,12 @@
             "Custom content",
             "Onboarding paths",
             "Progress tracking"
+          ],
+          "status": "Established",
+          "use": "A company trains new reps on its own sales process.",
+          "related": [
+            "Trailhead",
+            "Human Resources Apps"
           ]
         },
         {
@@ -2115,6 +3650,12 @@
             "Questions and answers",
             "Shared solutions",
             "Expert members"
+          ],
+          "status": "Established",
+          "use": "An admin gets a formula fix from a peer.",
+          "related": [
+            "Trailblazer User Community",
+            "Local User Communities"
           ]
         },
         {
@@ -2125,6 +3666,12 @@
             "Meetups",
             "Knowledge sharing",
             "Local networking"
+          ],
+          "status": "Established",
+          "use": "Admins meet monthly to share what worked.",
+          "related": [
+            "Community Conferences",
+            "Community Support"
           ]
         },
         {
@@ -2135,6 +3682,12 @@
             "Groups and forums",
             "Ideas",
             "Recognition"
+          ],
+          "status": "Established",
+          "use": "A user posts an idea and others support it.",
+          "related": [
+            "Community Support",
+            "User Community"
           ]
         },
         {
@@ -2145,6 +3698,12 @@
             "Peer-led sessions",
             "Regional networking",
             "Practical learning"
+          ],
+          "status": "Established",
+          "use": "A team attends a regional community-run event.",
+          "related": [
+            "Local User Communities",
+            "Dreamforce Annual Salesforce Event"
           ]
         }
       ]
@@ -2165,7 +3724,15 @@
             "Model and prompt tools",
             "Agent building",
             "Trust controls"
-          ]
+          ],
+          "status": "Established",
+          "use": "Developers add a summarising feature to a custom app.",
+          "related": [
+            "Prompt Builder",
+            "Agentforce"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "API",
@@ -2175,7 +3742,15 @@
             "REST, SOAP and Bulk APIs",
             "Streaming",
             "Secure access"
-          ]
+          ],
+          "status": "Established",
+          "use": "A website creates cases directly in Salesforce.",
+          "related": [
+            "Integration",
+            "Headless Toolkit (MCP, API, CLI)"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Auditing and Logging",
@@ -2185,7 +3760,15 @@
             "Field history",
             "Setup audit trail",
             "Event logs"
-          ]
+          ],
+          "status": "Established",
+          "use": "An admin finds who changed a permission.",
+          "related": [
+            "Security and Auditing Analytics",
+            "Security"
+          ],
+          "doc": "https://www.salesforce.com/platform/shield/",
+          "pricing": "https://www.salesforce.com/editions-pricing/overview/"
         },
         {
           "name": "Availability and Scalability",
@@ -2195,7 +3778,15 @@
             "Managed capacity",
             "Trust status reporting",
             "Hyperforce regions"
-          ]
+          ],
+          "status": "Established",
+          "use": "A retailer's peak traffic is absorbed without new hardware.",
+          "related": [
+            "Disaster Recovery",
+            "Big Data"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Big Data",
@@ -2205,7 +3796,15 @@
             "Big objects",
             "Large-volume queries",
             "Data 360 integration"
-          ]
+          ],
+          "status": "Established",
+          "use": "Years of transaction history are kept queryable.",
+          "related": [
+            "Large Scale Ingestion",
+            "File and Record Storage"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Block Chain",
@@ -2215,7 +3814,15 @@
             "Shared records",
             "Verification",
             "Multi-party processes"
-          ]
+          ],
+          "status": "Established",
+          "use": "Partners verify a shared record of credentials.",
+          "related": [
+            "Integration",
+            "Auditing and Logging"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Click Config / Development",
@@ -2225,7 +3832,15 @@
             "Custom objects and fields",
             "Lightning App Builder",
             "Flow Builder"
-          ]
+          ],
+          "status": "Established",
+          "use": "An admin adds a field and screen flow in an afternoon.",
+          "related": [
+            "Workflow Management",
+            "Setup with Agentforce"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Coding and Unit Testing",
@@ -2235,7 +3850,15 @@
             "Apex and Lightning Web Components",
             "Unit tests",
             "Code coverage"
-          ]
+          ],
+          "status": "Established",
+          "use": "A developer writes pricing logic and tests it before release.",
+          "related": [
+            "Development Management",
+            "Agentforce Vibes"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Dashboard and Reporting",
@@ -2245,7 +3868,15 @@
             "Custom report types",
             "Dashboards",
             "Subscriptions"
-          ]
+          ],
+          "status": "Established",
+          "use": "A manager gets a weekly pipeline dashboard by email.",
+          "related": [
+            "Tableau Next",
+            "Analytics Templating"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Development Management",
@@ -2255,7 +3886,15 @@
             "Sandboxes",
             "DevOps Center",
             "Source control and deployment"
-          ]
+          ],
+          "status": "Established",
+          "use": "A change is tested in a sandbox before production.",
+          "related": [
+            "Coding and Unit Testing",
+            "Disaster Recovery"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Disaster Recovery",
@@ -2265,7 +3904,15 @@
             "Data replication",
             "Recovery procedures",
             "Service continuity"
-          ]
+          ],
+          "status": "Established",
+          "use": "Service resumes from another site after an outage.",
+          "related": [
+            "Backup and Recover",
+            "Availability and Scalability"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "File and Record Storage",
@@ -2275,7 +3922,15 @@
             "Record storage",
             "Salesforce Files",
             "Storage monitoring"
-          ]
+          ],
+          "status": "Established",
+          "use": "Contracts are attached to their accounts.",
+          "related": [
+            "External Files",
+            "Big Data"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Integration",
@@ -2285,7 +3940,15 @@
             "APIs and callouts",
             "External objects",
             "Events"
-          ]
+          ],
+          "status": "Established",
+          "use": "Orders from an ERP appear on the account.",
+          "related": [
+            "API",
+            "SaaS Integration"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "ISV / App Packaging",
@@ -2295,7 +3958,15 @@
             "Managed packages",
             "AgentExchange listing",
             "Licence management"
-          ]
+          ],
+          "status": "Established",
+          "use": "A software company sells its app to other Salesforce customers.",
+          "related": [
+            "ISV Community",
+            "Sales Apps"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Multi-Language",
@@ -2305,7 +3976,15 @@
             "Translation Workbench",
             "Localised formats",
             "Multiple currencies"
-          ]
+          ],
+          "status": "Established",
+          "use": "One org serves teams in French and Japanese.",
+          "related": [
+            "Self-Service Community",
+            "CMS"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Platform Events",
@@ -2315,7 +3994,15 @@
             "Publish and subscribe",
             "Real-time processing",
             "Triggers and flows"
-          ]
+          ],
+          "status": "Established",
+          "use": "A shipped order notifies several systems at once.",
+          "related": [
+            "Process Orchestration",
+            "API"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Privacy and Identity",
@@ -2325,7 +4012,15 @@
             "Identity services",
             "Consent management",
             "Data masking"
-          ]
+          ],
+          "status": "Established",
+          "use": "A customer's consent choices are honoured everywhere.",
+          "related": [
+            "Single Sign On",
+            "Data Governance"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Salesforce to Salesforce",
@@ -2335,7 +4030,15 @@
             "Org-to-org sharing",
             "Partner collaboration",
             "Plan migration"
-          ]
+          ],
+          "status": "Retiring (unconfirmed)",
+          "use": "Two companies share leads between their orgs, and need to plan a replacement.",
+          "related": [
+            "Partner Management",
+            "Integration"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Scheduled Jobs",
@@ -2345,7 +4048,15 @@
             "Scheduled Apex",
             "Scheduled flows",
             "Batch processing"
-          ]
+          ],
+          "status": "Established",
+          "use": "Stale records are cleaned up every night.",
+          "related": [
+            "Data Processing Engine",
+            "Workflow Management"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Security",
@@ -2355,7 +4066,15 @@
             "Profiles and permission sets",
             "Sharing rules",
             "Multi-factor authentication"
-          ]
+          ],
+          "status": "Established",
+          "use": "A rep sees only their own region's accounts.",
+          "related": [
+            "Single Sign On",
+            "Security Mesh"
+          ],
+          "doc": "https://www.salesforce.com/platform/security-privacy-compliance-platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Single Sign On",
@@ -2365,7 +4084,15 @@
             "SAML and OpenID Connect",
             "Identity provider or service provider",
             "Central access control"
-          ]
+          ],
+          "status": "Established",
+          "use": "Staff log in once with their company account.",
+          "related": [
+            "Privacy and Identity",
+            "Security"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Surveys",
@@ -2375,7 +4102,15 @@
             "Survey builder",
             "Distribution",
             "Response reporting"
-          ]
+          ],
+          "status": "Established",
+          "use": "A satisfaction survey goes out after a case closes.",
+          "related": [
+            "Customer Service Apps",
+            "Discovery Framework"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Workflow Management",
@@ -2385,7 +4120,15 @@
             "Flow automation",
             "Approvals",
             "Orchestration"
-          ]
+          ],
+          "status": "Established",
+          "use": "Large discounts go to a director for approval.",
+          "related": [
+            "Process Orchestration",
+            "Click Config / Development"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Agentforce Vibes",
@@ -2396,7 +4139,16 @@
             "Natural-language coding",
             "Code generation and testing",
             "Org-aware assistance"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A developer describes a component and reviews the generated code.",
+          "related": [
+            "Coding and Unit Testing",
+            "Slack Code"
+          ],
+          "former": "Agentforce for Developers",
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Setup with Agentforce",
@@ -2407,7 +4159,15 @@
             "Natural-language configuration",
             "Guided changes",
             "Troubleshooting"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "An admin asks for a new permission set and reviews the change.",
+          "related": [
+            "Click Config / Development",
+            "Agentforce"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         },
         {
           "name": "Backup and Recover",
@@ -2418,7 +4178,18 @@
             "Automated backups",
             "Restore of records",
             "Retention"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "Records deleted by a bad data load are restored.",
+          "related": [
+            "Disaster Recovery",
+            "IT and Administration Apps"
+          ],
+          "former": "Own Recover",
+          "doc": "https://www.salesforce.com/platform/data-backup-recovery/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/",
+          "source": "https://www.salesforce.com/platform/data-backup-recovery/",
+          "verified": "2026-12-22"
         },
         {
           "name": "Security Mesh",
@@ -2429,7 +4200,15 @@
             "Shared threat visibility",
             "Partner integrations",
             "Coordinated response"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A threat seen by a security tool is surfaced against Salesforce users.",
+          "related": [
+            "Security",
+            "Security and Auditing Analytics"
+          ],
+          "doc": "https://www.salesforce.com/platform/",
+          "pricing": "https://www.salesforce.com/platform/enterprise-app-development/pricing/"
         }
       ]
     },
@@ -2449,7 +4228,15 @@
             "Inbound and outbound services",
             "Sync with mail providers",
             "Automation on messages"
-          ]
+          ],
+          "status": "Established",
+          "use": "Order confirmations are sent through the company's mail service.",
+          "related": [
+            "Email Integration",
+            "eCommerce"
+          ],
+          "doc": "https://www.salesforce.com/mulesoft/",
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
         },
         {
           "name": "External Files",
@@ -2459,7 +4246,15 @@
             "Files Connect",
             "Search external content",
             "Link to records"
-          ]
+          ],
+          "status": "Established",
+          "use": "A rep searches files held in another repository.",
+          "related": [
+            "File and Record Storage",
+            "Connector APIs"
+          ],
+          "doc": "https://www.salesforce.com/mulesoft/",
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
         },
         {
           "name": "Mobile Applications",
@@ -2469,7 +4264,15 @@
             "Mobile SDK",
             "Secure APIs",
             "Offline support"
-          ]
+          ],
+          "status": "Established",
+          "use": "A field app reads and updates records offline.",
+          "related": [
+            "Mobile",
+            "API"
+          ],
+          "doc": "https://www.salesforce.com/mulesoft/",
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
         },
         {
           "name": "Process Orchestration",
@@ -2479,7 +4282,15 @@
             "Stages and steps",
             "Human tasks",
             "Automation hand-offs"
-          ]
+          ],
+          "status": "Established",
+          "use": "Onboarding runs across sales, finance and IT in order.",
+          "related": [
+            "Workflow Management",
+            "Business Automation"
+          ],
+          "doc": "https://www.salesforce.com/mulesoft/",
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
         },
         {
           "name": "App Network Visualisation",
@@ -2489,7 +4300,15 @@
             "Dependency mapping",
             "Impact analysis",
             "Network view"
-          ]
+          ],
+          "status": "Established",
+          "use": "A team checks what breaks if an old API is retired.",
+          "related": [
+            "Runtime Management",
+            "Sharing and Discovery APIs"
+          ],
+          "doc": "https://www.salesforce.com/mulesoft/",
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
         },
         {
           "name": "Runtime Management",
@@ -2499,7 +4318,15 @@
             "Deployment options",
             "Monitoring",
             "Scaling"
-          ]
+          ],
+          "status": "Established",
+          "use": "Operations restarts and scales a busy integration.",
+          "related": [
+            "App Network Visualisation",
+            "API Management"
+          ],
+          "doc": "https://www.salesforce.com/mulesoft/",
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
         },
         {
           "name": "Connector APIs",
@@ -2509,7 +4336,15 @@
             "SaaS and database connectors",
             "Reusable assets",
             "Faster integration"
-          ]
+          ],
+          "status": "Established",
+          "use": "An ERP is connected without building from scratch.",
+          "related": [
+            "SaaS Integration",
+            "Integration"
+          ],
+          "doc": "https://www.salesforce.com/mulesoft/",
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
         },
         {
           "name": "API Security",
@@ -2520,7 +4355,15 @@
             "Authentication policies",
             "Rate limiting",
             "Threat protection"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A partner is limited to a set number of calls.",
+          "related": [
+            "API Management",
+            "Security"
+          ],
+          "doc": "https://www.salesforce.com/mulesoft/",
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
         },
         {
           "name": "Reporting and Analytics",
@@ -2530,7 +4373,15 @@
             "API usage metrics",
             "Error reporting",
             "Dashboards"
-          ]
+          ],
+          "status": "Established",
+          "use": "A team sees which integrations are failing.",
+          "related": [
+            "Runtime Management",
+            "Service Analytics"
+          ],
+          "doc": "https://www.salesforce.com/mulesoft/",
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
         },
         {
           "name": "API Management",
@@ -2541,7 +4392,15 @@
             "API catalogue",
             "Policies and gateways",
             "Lifecycle management"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "APIs are published with one policy for access.",
+          "related": [
+            "API Security",
+            "Sharing and Discovery APIs"
+          ],
+          "doc": "https://www.salesforce.com/mulesoft/anypoint-platform/",
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
         },
         {
           "name": "Omni-Channel",
@@ -2551,7 +4410,15 @@
             "Consistent customer data",
             "Cross-channel processes",
             "Shared services"
-          ]
+          ],
+          "status": "Established",
+          "use": "A store associate sees an online order.",
+          "related": [
+            "eCommerce",
+            "Omni-Channel Inventory"
+          ],
+          "doc": "https://www.salesforce.com/mulesoft/",
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
         },
         {
           "name": "eCommerce",
@@ -2561,7 +4428,15 @@
             "Order and inventory sync",
             "Catalogue feeds",
             "Payment connections"
-          ]
+          ],
+          "status": "Established",
+          "use": "Web orders flow to the warehouse system.",
+          "related": [
+            "Order Management",
+            "Enterprise Resource Planning"
+          ],
+          "doc": "https://www.salesforce.com/mulesoft/",
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
         },
         {
           "name": "Business Automation",
@@ -2571,7 +4446,15 @@
             "Low-code flows",
             "Robotic process automation",
             "Document processing"
-          ]
+          ],
+          "status": "Established",
+          "use": "Invoice data is keyed into a legacy system by a bot.",
+          "related": [
+            "Process Orchestration",
+            "Systems Integration Agent"
+          ],
+          "doc": "https://www.salesforce.com/mulesoft/",
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
         },
         {
           "name": "SaaS Integration",
@@ -2581,7 +4464,15 @@
             "Prebuilt connectors",
             "Data sync",
             "Event triggers"
-          ]
+          ],
+          "status": "Established",
+          "use": "A new hire in HR software is created in other apps.",
+          "related": [
+            "Connector APIs",
+            "Integration"
+          ],
+          "doc": "https://www.salesforce.com/mulesoft/",
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
         },
         {
           "name": "Sharing and Discovery APIs",
@@ -2591,7 +4482,15 @@
             "Exchange catalogue",
             "Documentation",
             "Reuse tracking"
-          ]
+          ],
+          "status": "Established",
+          "use": "A developer finds an existing customer API and reuses it.",
+          "related": [
+            "API Management",
+            "App Network Visualisation"
+          ],
+          "doc": "https://www.salesforce.com/mulesoft/",
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
         },
         {
           "name": "MCP Servers",
@@ -2602,7 +4501,15 @@
             "APIs as agent tools",
             "Governed connections",
             "Standard protocol"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "An agent checks stock through an existing API.",
+          "related": [
+            "Agent Fabric",
+            "Data 360 MCP Server"
+          ],
+          "doc": "https://www.salesforce.com/mulesoft/",
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
         },
         {
           "name": "Third-Party Agent Orchestration (A2A)",
@@ -2613,7 +4520,15 @@
             "Cross-vendor agent collaboration",
             "Task delegation",
             "Governance"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "A Salesforce agent hands a task to a supplier's agent.",
+          "related": [
+            "Multi-Agent Orchestration",
+            "Agent Fabric"
+          ],
+          "doc": "https://www.salesforce.com/mulesoft/",
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
         },
         {
           "name": "Systems Integration Agent",
@@ -2624,7 +4539,15 @@
             "Works through application screens",
             "Automates legacy steps",
             "Fits into integrations"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "An agent enters data into an old system with no API.",
+          "related": [
+            "Business Automation",
+            "MCP Servers"
+          ],
+          "doc": "https://www.salesforce.com/mulesoft/",
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/"
         },
         {
           "name": "Agent Fabric",
@@ -2635,7 +4558,17 @@
             "Agent registry",
             "Policy and governance",
             "Orchestration and observability"
-          ]
+          ],
+          "status": "Not confirmed",
+          "use": "IT keeps one register of every agent in the company.",
+          "related": [
+            "Third-Party Agent Orchestration (A2A)",
+            "MCP Servers"
+          ],
+          "doc": "https://www.salesforce.com/mulesoft/agent-fabric/",
+          "pricing": "https://www.salesforce.com/mulesoft/pricing/",
+          "source": "https://www.salesforce.com/mulesoft/agent-fabric/",
+          "verified": "2026-12-22"
         }
       ]
     }

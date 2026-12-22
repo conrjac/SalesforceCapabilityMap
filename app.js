@@ -18,11 +18,28 @@ const icon = (name) => {
   return svg;
 };
 
+const showCard = (i, href) => {
+  $('card-title').textContent = i.name;
+  $('card-desc').textContent = i.desc;
+  $('card-caps').replaceChildren(...i.caps.map((c) => el('li', '', c)));
+  $('card-help').href = href;
+  $('card-trailhead').href = `https://trailhead.salesforce.com/search?keywords=${encodeURIComponent(i.name)}`;
+  $('card').showModal();
+};
+// a click on the backdrop targets the dialog itself
+$('card').addEventListener('click', (e) => e.target === e.currentTarget && e.currentTarget.close());
+
 const item = (i) => {
   const a = el('a', 'item', i.name);
   if (/^https:\/\//.test(i.url)) a.href = i.url; // only trust https links from the data file
   a.target = '_blank';
   a.rel = 'noopener';
+  // plain click opens the card; modified clicks still follow the Help link
+  a.addEventListener('click', (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    showCard(i, a.href);
+  });
   if (i.new) a.append(el('span', 'badge', 'New'));
   return a;
 };

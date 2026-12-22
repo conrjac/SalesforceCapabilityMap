@@ -223,6 +223,46 @@ h4 {
     outline: 2px solid #0b5cab;
 }
 
+.card {
+    width: min(460px, calc(100% - 32px));
+    border: 0;
+    border-top: 5px solid #0b5cab;
+    border-radius: 8px;
+    padding: 0;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.card::backdrop {
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.card > * {
+    margin: 12px 20px;
+}
+
+.card h2 {
+    font-size: 20px;
+}
+
+.card h3 {
+    font-size: 14px;
+}
+
+.card-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.card-note {
+    font-size: 12px;
+    color: #555;
+}
+
+.card form {
+    text-align: right;
+}
+
 @media (max-width: 800px) {
     .maincontainer {
         padding: 0 10px;

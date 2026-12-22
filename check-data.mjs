@@ -26,6 +26,8 @@ for (const s of sections) {
   for (const i of items) {
     assert.ok(i.name, `item without name in ${i.where}`);
     assert.match(i.url, /^https:\/\//, `${i.name} needs an https url`);
+    assert.ok(i.desc, `${i.name} needs a desc`);
+    assert.ok(Array.isArray(i.caps) && i.caps.length && i.caps.every(Boolean), `${i.name} needs caps`);
     const key = i.name.toLowerCase();
     assert.ok(!seen.has(key), `"${i.name}" is in both ${seen.get(key)} and ${i.where}`);
     seen.set(key, i.where);

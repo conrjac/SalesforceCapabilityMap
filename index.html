@@ -22,6 +22,27 @@
       <a href="https://github.com/conrjac/SalesforceCapabilityMap/issues/new">Suggest a capability</a>
     </div>
     <main class="maincontainer" id="map"></main>
+    <dialog id="card" class="card" aria-labelledby="card-title">
+      <h2 id="card-title"></h2>
+      <p class="card-meta">Availability: <strong id="card-status"></strong></p>
+      <p class="card-meta" id="card-former"></p>
+      <p id="card-desc"></p>
+      <h3>Example use case</h3>
+      <p id="card-use"></p>
+      <h3>Key business capabilities</h3>
+      <ul id="card-caps"></ul>
+      <h3>Related capabilities</h3>
+      <p class="card-links" id="card-related"></p>
+      <h3>Salesforce documentation</h3>
+      <p class="card-links"><a id="card-doc" target="_blank" rel="noopener">Salesforce product page</a><a id="card-help" target="_blank" rel="noopener">Search Salesforce Help</a><a id="card-trailhead" target="_blank" rel="noopener">Search Trailhead</a></p>
+      <div id="card-licence">
+        <h3>Licensing and editions</h3>
+        <p class="card-links"><a id="card-pricing" target="_blank" rel="noopener">See related Salesforce pricing</a></p>
+        <p class="card-note">What you need depends on your edition and add-ons. Confirm with Salesforce.</p>
+      </div>
+      <p class="card-note"><span id="card-verified"></span> <a id="card-source" target="_blank" rel="noopener">Source</a></p>
+      <form method="dialog"><button>Close</button></form>
+    </dialog>
     <footer class="footer">
       <p>
         Created by Connor Jackson -

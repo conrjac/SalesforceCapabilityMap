@@ -29,7 +29,7 @@ You can preview the current version, from this repository using the following li
 - **AIforce row** covering Salesforce's 2026 AI surfaces: Claudeforce (Salesforce in Claude), Slackforce, Agentforce Coworker, ChatGPTforce, Geminiforce, Copilotforce and Headless Toolkit.
 - **Search** - type in the box at the top to highlight matching capabilities and see how many match.
 - **New badges** mark capabilities Salesforce released in the last year.
-- **Documentation links** - click any capability to open a Salesforce Help search for it in a new tab.
+- **Capability cards** - click any capability for its availability, former names, description, example use case, key business capabilities, related capabilities, documentation and pricing links, and when it was last checked. Search also matches former names. Ctrl or Cmd click goes straight to Help.
 - **Works on phones** - the grid collapses to a single column on small screens.
 - **Header** with live counts, jump-to-section buttons, a "Show only New" filter, a Print button and a link to suggest a capability.
 - **Prints cleanly** on A3 landscape, without the search bar and with sections kept whole.
@@ -38,7 +38,7 @@ If you have any ideas how I can improve this, or if I've made any mistakes, then
 
 ## Editing the map
 
-All capabilities live in `data.json`. Sections appear in the order they are listed. Each section has an `id`, a `title`, a `layer` (the heading it sits under), an `icon` (a symbol id in `icons.svg`, taken from [Lucide](https://lucide.dev)), a `color`, `wide` (true to span the full width) and either `items` or `groups` of items. Each item has a `name`, a `url` (a Salesforce Help search by default; replace it with a direct article link when you have one) and optionally `"new": true` to show the New badge.
+All capabilities live in `data.json`. Sections appear in the order they are listed. Each section has an `id`, a `title`, a `layer` (the heading it sits under), an `icon` (a symbol id in `icons.svg`, taken from [Lucide](https://lucide.dev)), a `color`, `wide` (true to span the full width) and either `items` or `groups` of items. Each item has a `name`, a `desc`, `caps` (a list of key business capabilities), a `status`, a `use` case, `related` item names, optionally `former`, `doc`, `pricing`, and `source` with `verified` (the date it was checked), a `url` (a Salesforce Help search by default; replace it with a direct article link when you have one) and optionally `"new": true` to show the New badge.
 
 Check the data before you commit (GitHub runs the same check on every push and pull request):
 

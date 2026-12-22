@@ -18,12 +18,61 @@ const icon = (name) => {
   return svg;
 };
 
+const byName = new Map(); // name -> [item, help link]
+
+// sets a link from the data file, hiding it when there is none or it is not https
+const link = (id, url) => {
+  const ok = /^https:\/\//.test(url);
+  $(id).hidden = !ok;
+  if (ok) $(id).href = url;
+};
+
+const showCard = (i, href) => {
+  $('card-status').textContent = i.status;
+  $('card-former').textContent = i.former ? `Formerly or also known as: ${i.former}` : '';
+  $('card-former').hidden = !i.former;
+  $('card-use').textContent = i.use;
+  $('card-related').replaceChildren(
+    ...i.related.filter((n) => byName.has(n)).map((n) => {
+      const b = el('button', 'chip', n);
+      b.type = 'button';
+      b.addEventListener('click', () => showCard(...byName.get(n)));
+      return b;
+    })
+  );
+  link('card-doc', i.doc);
+  link('card-pricing', i.pricing);
+  $('card-licence').hidden = !i.pricing;
+  link('card-source', i.source);
+  $('card-verified').textContent = i.verified
+    ? `Checked ${i.verified} against a Salesforce page.`
+    : 'Not checked against a Salesforce page. Summary written for this map.';
+  $('card-title').textContent = i.name;
+  $('card-desc').textContent = i.desc;
+  $('card-caps').replaceChildren(...i.caps.map((c) => el('li', '', c)));
+  $('card-help').href = href;
+  $('card-trailhead').href = `https://trailhead.salesforce.com/search?keywords=${encodeURIComponent(i.name)}`;
+  if (!$('card').open) $('card').showModal();
+  $('card').scrollTop = 0;
+};
+// a click on the backdrop targets the dialog itself
+$('card').addEventListener('click', (e) => e.target === e.currentTarget && e.currentTarget.close());
+
 const item = (i) => {
   const a = el('a', 'item', i.name);
   if (/^https:\/\//.test(i.url)) a.href = i.url; // only trust https links from the data file
   a.target = '_blank';
   a.rel = 'noopener';
+  // plain click opens the card; modified clicks still follow the Help link
+  a.addEventListener('click', (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    showCard(i, a.href);
+  });
   if (i.new) a.append(el('span', 'badge', 'New'));
+  if (['Beta', 'Pilot', 'Announced'].includes(i.status)) a.append(el('span', 'tag', i.status));
+  a.dataset.search = `${i.name} ${i.former ?? ''}`.toLowerCase();
+  byName.set(i.name, [i, a.href]);
   return a;
 };
 
@@ -74,7 +123,7 @@ const filter = () => {
   const items = document.querySelectorAll('.item');
   let hits = 0;
   for (const a of items) {
-    const hit = (!q || a.firstChild.textContent.toLowerCase().includes(q)) && (!onlyNew || !!a.querySelector('.badge'));
+    const hit = (!q || a.dataset.search.includes(q)) && (!onlyNew || !!a.querySelector('.badge'));
     a.classList.toggle('dim', !hit);
     a.classList.toggle('match', !!q && hit);
     hits += hit;

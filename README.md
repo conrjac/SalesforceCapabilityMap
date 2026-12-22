@@ -26,7 +26,7 @@ You can preview the current version, from this repository using the following li
 ## Features
 
 - **15 capability areas**, from Channels and AI through Sales, Service, Commerce, Data 360 and Analytics to Platform and Integration, plus an Industries section grouped by sector.
-- **AIforce row** covering Salesforce's 2026 AI surfaces: Claudeforce (Salesforce in Claude), Slackforce, Agentforce Coworker and Headless 360.
+- **AIforce row** covering Salesforce's 2026 AI surfaces: Claudeforce (Salesforce in Claude), Slackforce, Agentforce Coworker, ChatGPTforce, Geminiforce, Copilotforce and Headless Toolkit.
 - **Search** - type in the box at the top to highlight matching capabilities and see how many match.
 - **New badges** mark capabilities Salesforce released in the last year.
 - **Documentation links** - click any capability to open a Salesforce Help search for it in a new tab.
